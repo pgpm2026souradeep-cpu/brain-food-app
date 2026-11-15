@@ -266,7 +266,7 @@ footer.note{display:block;text-align:center;color:var(--fg-muted);font-size:12px
         if(it.summary){
           var summary = document.createElement("div");
           summary.className = "item-summary";
-          summary.textContent = it.summary;
+          summary.textContent = (it.aiSummary ? "✨ " : "") + it.summary;
           body.appendChild(summary);
         }
 
@@ -444,7 +444,7 @@ footer.note{display:block;text-align:center;color:var(--fg-muted);font-size:12px
         if(it.summary){
           var summary = document.createElement("div");
           summary.className = "item-summary";
-          summary.textContent = it.summary;
+          summary.textContent = (it.aiSummary ? "✨ " : "") + it.summary;
           body.appendChild(summary);
         }
 

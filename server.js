@@ -3,10 +3,13 @@ const Parser = require("rss-parser");
 const path = require("path");
 const fs = require("fs");
 const content = require("./lib/content");
+const { enrichWithAiSummaries } = require("./lib/gemini-summarize");
 
 const app = express();
 const PORT = process.env.PORT || 3077;
 const DATA_FILE = path.join(__dirname, "data", "state.json");
+const SUMMARY_CACHE_FILE = path.join(__dirname, "data", "summary-cache.json");
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
 
 // ---- optional password gate (set APP_PASSWORD env var to require it) ----
 const APP_PASSWORD = process.env.APP_PASSWORD || "";
@@ -27,10 +30,26 @@ app.use(express.json());
 let headlineCache = { fetchedAt: null, items: [] };
 let todayListCache = null;
 
+function readJson(file) {
+  try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { return null; }
+}
+
 async function refreshHeadlines() {
-  headlineCache = await content.fetchHeadlines(Parser);
+  const fetched = await content.fetchHeadlines(Parser);
+  const summaryCache = readJson(SUMMARY_CACHE_FILE) || {};
+  const { items, cache: nextCache, used } = await enrichWithAiSummaries(fetched.items, {
+    apiKey: GEMINI_API_KEY,
+    cache: summaryCache,
+    maxNew: 20
+  });
+  fetched.items = items;
+  if (GEMINI_API_KEY) {
+    fs.mkdirSync(path.dirname(SUMMARY_CACHE_FILE), { recursive: true });
+    fs.writeFileSync(SUMMARY_CACHE_FILE, JSON.stringify(nextCache, null, 2));
+  }
+  headlineCache = fetched;
   todayListCache = null; // invalidate so it's rebuilt with fresh headlines
-  console.log(`[brain-food] refreshed headlines: ${headlineCache.items.length} items, ${headlineCache.failed} feeds failed, at ${headlineCache.fetchedAt}`);
+  console.log(`[brain-food] refreshed headlines: ${headlineCache.items.length} items, ${headlineCache.failed} feeds failed` + (GEMINI_API_KEY ? `, ${used} new AI summaries` : "") + `, at ${headlineCache.fetchedAt}`);
 }
 refreshHeadlines().catch((e) => console.error("initial fetch failed", e));
 setInterval(() => refreshHeadlines().catch((e) => console.error("refresh failed", e)), 20 * 60 * 1000);
@@ -55,15 +74,12 @@ app.post("/api/refresh", async (req, res) => {
 });
 
 // ---- tiny server-side state store, so your checklist/book follow you across devices ----
-function readState() {
-  try { return JSON.parse(fs.readFileSync(DATA_FILE, "utf8")); } catch (e) { return null; }
-}
 function writeState(s) {
   fs.mkdirSync(path.dirname(DATA_FILE), { recursive: true });
   fs.writeFileSync(DATA_FILE, JSON.stringify(s, null, 2));
 }
 
-app.get("/api/state", (req, res) => res.json(readState() || null));
+app.get("/api/state", (req, res) => res.json(readJson(DATA_FILE)));
 app.post("/api/state", (req, res) => {
   try {
     writeState(req.body || {});

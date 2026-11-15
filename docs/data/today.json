@@ -18,6 +18,7 @@
       "hue": 190,
       "text": "Read: “Kenyan doomsday sect leader jailed for 200 years for murder of 190 children”",
       "summary": "Paul Mackenzie convicted over deaths of children and one adult after followers were ordered to starve themselves and their families The leader of a Kenyan doomsday sect has been sentenced to 200 years in prison for the…",
+      "aiSummary": false,
       "source": {
         "n": "The Guardian",
         "u": "https://www.theguardian.com/world/2026/nov/06/kenyan-doomsday-sect-leader-jailed-murders-paul-mackenzie"
@@ -41,6 +42,7 @@
       "hue": 205,
       "text": "Read: “FAA has lifted its third-ever nationwide ground stop”",
       "summary": "Secretary of Transportation Sean Duffy blamed obsolete equipment for the outage.",
+      "aiSummary": false,
       "source": {
         "n": "Ars Technica",
         "u": "https://arstechnica.com/tech-policy/2026/11/faa-orders-third-nationwide-ground-stop-in-its-history/"
@@ -70,5 +72,5 @@
       "isLive": false
     }
   ],
-  "fetchedAt": "2026-11-15T05:27:41.493Z"
+  "fetchedAt": "2026-11-15T05:46:32.970Z"
 }

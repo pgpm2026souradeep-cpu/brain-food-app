@@ -7,10 +7,14 @@ const fs = require("fs");
 const path = require("path");
 const Parser = require("rss-parser");
 const content = require("../lib/content");
+const { enrichWithAiSummaries } = require("../lib/gemini-summarize");
 
 const OUT_DIR = path.join(__dirname, "..", "docs", "data");
 const HEADLINES_FILE = path.join(OUT_DIR, "headlines.json");
 const TODAY_FILE = path.join(OUT_DIR, "today.json");
+const CACHE_FILE = path.join(OUT_DIR, "summary-cache.json");
+
+const MAX_NEW_AI_SUMMARIES_PER_RUN = 20; // keeps API usage bounded even on busy refreshes
 
 function readJson(file) {
   try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { return null; }
@@ -20,6 +24,24 @@ async function main() {
   fs.mkdirSync(OUT_DIR, { recursive: true });
 
   const headlines = await content.fetchHeadlines(Parser);
+
+  const apiKey = process.env.GEMINI_API_KEY || "";
+  const cache = readJson(CACHE_FILE) || {};
+  const { items: enrichedItems, cache: nextCache, used } = await enrichWithAiSummaries(headlines.items, {
+    apiKey,
+    cache,
+    maxNew: MAX_NEW_AI_SUMMARIES_PER_RUN
+  });
+  headlines.items = enrichedItems;
+
+  // always written (even empty) so the path exists for git to add in the workflow
+  fs.writeFileSync(CACHE_FILE, JSON.stringify(nextCache, null, 2));
+  if (apiKey) {
+    console.log(`gemini: ${used} new summar${used === 1 ? "y" : "ies"} generated, ${Object.keys(nextCache).length} cached total`);
+  } else {
+    console.log("gemini: no GEMINI_API_KEY set, using RSS teasers only");
+  }
+
   fs.writeFileSync(HEADLINES_FILE, JSON.stringify(headlines, null, 2));
   console.log(`headlines: ${headlines.items.length} items, ${headlines.failed} feed(s) failed`);
 
