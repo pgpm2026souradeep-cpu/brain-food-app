@@ -1,6 +1,15 @@
 {
-  "fetchedAt": "2026-11-15T07:08:14.821Z",
+  "fetchedAt": "2026-11-15T07:42:34.186Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Copper wire upgrade behind US flight suspension, transport secretary says",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy9lynq4qno?at_medium=RSS&at_campaign=rss",
+      "summary": "The US government is trying to find out whether the chaos was caused by \"incompetence\" or faulty equipment.",
+      "published": "2026-11-15T07:10:31.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
@@ -90,15 +99,6 @@
       "link": "https://www.npr.org/2026/11/14/nx-s1-6040379/commerce-department-under-pressure-for-delaying-export-controls-on-nvidia-chips",
       "summary": "The U.S. Commerce Department is under scrutiny for clearing Chinese companies to handle Nvidia chips, despite national security concerns from cabinet officials and U.S. intelligence agencies.",
       "published": "2026-11-14T22:21:07.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Copper wire upgrade caused nationwide flight suspension, US transport secretary says",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy9lynq4qno?at_medium=RSS&at_campaign=rss",
-      "summary": "The US government is trying to find out whether the chaos was caused by \"incompetence\" or faulty equipment.",
-      "published": "2026-11-14T19:12:25.000Z"
     },
     {
       "cat": "World",
