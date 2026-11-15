@@ -14,7 +14,7 @@ const HEADLINES_FILE = path.join(OUT_DIR, "headlines.json");
 const TODAY_FILE = path.join(OUT_DIR, "today.json");
 const CACHE_FILE = path.join(OUT_DIR, "summary-cache.json");
 
-const MAX_NEW_AI_SUMMARIES_PER_RUN = 20; // keeps API usage bounded even on busy refreshes
+const MAX_NEW_AI_SUMMARIES_PER_RUN = 12; // keeps API usage bounded even on busy refreshes
 
 function readJson(file) {
   try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { return null; }
@@ -27,7 +27,7 @@ async function main() {
 
   const apiKey = process.env.GEMINI_API_KEY || "";
   const cache = readJson(CACHE_FILE) || {};
-  const { items: enrichedItems, cache: nextCache, used } = await enrichWithAiSummaries(headlines.items, {
+  const { items: enrichedItems, cache: nextCache, attempted, succeeded } = await enrichWithAiSummaries(headlines.items, {
     apiKey,
     cache,
     maxNew: MAX_NEW_AI_SUMMARIES_PER_RUN
@@ -37,7 +37,7 @@ async function main() {
   // always written (even empty) so the path exists for git to add in the workflow
   fs.writeFileSync(CACHE_FILE, JSON.stringify(nextCache, null, 2));
   if (apiKey) {
-    console.log(`gemini: ${used} new summar${used === 1 ? "y" : "ies"} generated, ${Object.keys(nextCache).length} cached total`);
+    console.log(`gemini: ${succeeded}/${attempted} new summaries succeeded, ${Object.keys(nextCache).length} cached total`);
   } else {
     console.log("gemini: no GEMINI_API_KEY set, using RSS teasers only");
   }

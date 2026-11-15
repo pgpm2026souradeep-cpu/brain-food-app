@@ -37,10 +37,10 @@ function readJson(file) {
 async function refreshHeadlines() {
   const fetched = await content.fetchHeadlines(Parser);
   const summaryCache = readJson(SUMMARY_CACHE_FILE) || {};
-  const { items, cache: nextCache, used } = await enrichWithAiSummaries(fetched.items, {
+  const { items, cache: nextCache, attempted, succeeded } = await enrichWithAiSummaries(fetched.items, {
     apiKey: GEMINI_API_KEY,
     cache: summaryCache,
-    maxNew: 20
+    maxNew: 12
   });
   fetched.items = items;
   if (GEMINI_API_KEY) {
@@ -49,7 +49,7 @@ async function refreshHeadlines() {
   }
   headlineCache = fetched;
   todayListCache = null; // invalidate so it's rebuilt with fresh headlines
-  console.log(`[brain-food] refreshed headlines: ${headlineCache.items.length} items, ${headlineCache.failed} feeds failed` + (GEMINI_API_KEY ? `, ${used} new AI summaries` : "") + `, at ${headlineCache.fetchedAt}`);
+  console.log(`[brain-food] refreshed headlines: ${headlineCache.items.length} items, ${headlineCache.failed} feeds failed` + (GEMINI_API_KEY ? `, ${succeeded}/${attempted} new AI summaries` : "") + `, at ${headlineCache.fetchedAt}`);
 }
 refreshHeadlines().catch((e) => console.error("initial fetch failed", e));
 setInterval(() => refreshHeadlines().catch((e) => console.error("refresh failed", e)), 20 * 60 * 1000);
