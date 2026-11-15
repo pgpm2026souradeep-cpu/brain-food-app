@@ -1,32 +1,41 @@
 {
-  "fetchedAt": "2026-11-15T19:01:08.788Z",
+  "fetchedAt": "2026-11-15T23:27:12.069Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
+      "source": "Ars Technica",
+      "title": "Vulcan rocket fails during launch, dealing major blow to SpaceX competitors",
+      "link": "https://arstechnica.com/space/2026/11/vulcan-rocket-fails-during-launch-dealing-major-blow-to-spacex-competitors/",
+      "summary": "This was the first total mission failure in United Launch Alliance's 20-year history.",
+      "published": "2026-11-15T23:11:54.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
       "source": "Hacker News",
-      "title": "A short explainer on how El Niño works [video]",
-      "link": "https://www.youtube.com/watch?v=7_JF3etiAv8",
+      "title": "Preserving 30 Years of Salon Journalism",
+      "link": "https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/",
       "summary": "",
-      "published": "2026-11-15T18:23:21.000Z"
+      "published": "2026-11-15T23:00:11.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Zelensky urges US and Musk to lift Starlink restrictions and be on 'right side of history'",
-      "link": "https://www.bbc.co.uk/news/articles/c6m25zg88k45o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president says restrictions are still in place and making it difficult to stop Russian attacks.",
-      "published": "2026-11-15T18:08:20.000Z"
+      "title": "'Steering casualty' preceded New Orleans cruise ship collision, says NTSB",
+      "link": "https://www.bbc.co.uk/news/articles/c65y131w1534o?at_medium=RSS&at_campaign=rss",
+      "summary": "Preliminary findings by National Transportation Safety Board investigators suggest the tanker suffered a steering failure before colliding with the cruise ship on Friday.",
+      "published": "2026-11-15T22:57:27.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Emacs Is My Browser",
-      "link": "https://joshblais.com/blog/emacs-as-my-browser/",
+      "title": "The Hofmann Wobble: Wikipedia and the problem of historical memory",
+      "link": "https://harpers.org/archive/2023/12/the-hofmann-wobble-wikipedia-and-the-problem-of-historical-memory/",
       "summary": "",
-      "published": "2026-11-15T15:21:21.000Z"
+      "published": "2026-11-15T22:26:33.000Z"
     },
     {
       "cat": "World",
@@ -35,43 +44,52 @@
       "title": "Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says",
       "link": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&at_campaign=rss",
       "summary": "The Nvidia scandal has raised questions over whether advanced AI chips ended up in China, despite US restrictions.",
-      "published": "2026-11-15T14:56:21.000Z"
+      "published": "2026-11-15T22:24:20.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "All AI-generated code should be Open Source",
-      "link": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+      "title": "Old Bitly Links Are Being Hijacked",
+      "link": "https://ransomnews.com/burger-king-tweet-bitly-link-hijack-2026/",
       "summary": "",
-      "published": "2026-11-15T14:46:58.000Z"
+      "published": "2026-11-15T22:11:43.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "The Hypertext Transfer Protocol Status Code 483 (I'm Not a Freezer)",
-      "link": "https://datatracker.ietf.org/doc/draft-banffy-httpbis-not-a-freezer/",
+      "title": "Boeing-Lockheed rocket fails mid-flight, destroys payload of Amazon satellites",
+      "link": "https://www.reuters.com/business/aerospace-defense/us-rocket-fails-after-launch-payload-amazon-internet-satellites-destroyed-2026-11-15/",
       "summary": "",
-      "published": "2026-11-15T14:31:52.000Z"
+      "published": "2026-11-15T21:38:11.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Show HN: db-branch – database branches in seconds for AI agents and CI, via ZFS",
-      "link": "https://github.com/db-branch/db-branch",
+      "title": "Your Agent Will Pick the Hackable One",
+      "link": "https://geoffstearns.com/blog/your-agent-will-pick-the-hackable-one/",
       "summary": "",
-      "published": "2026-11-15T13:50:51.000Z"
+      "published": "2026-11-15T21:10:39.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Iran targets US military base in Bahrain with drone attack",
-      "link": "https://www.bbc.co.uk/news/articles/cqn4e2py48kwo?at_medium=RSS&at_campaign=rss",
-      "summary": "It marks the second attack on the country in three days and comes as the US and Iran remain locked in a stand-off over the Strait of Hormuz.",
-      "published": "2026-11-15T13:42:58.000Z"
+      "title": "Zelensky urges US and Musk to lift Starlink restrictions and be on 'right side of history'",
+      "link": "https://www.bbc.co.uk/news/articles/c6m25zg88k45o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Ukrainian president says the slowed-down internet is making it difficult to stop Russian attacks.",
+      "published": "2026-11-15T19:32:39.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Pope Leo rides in helicopter cockpit during Peru trip",
+      "link": "https://www.bbc.co.uk/news/videos/c6pw4rl00lrjo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Pope took to the skies before arriving in Cusco on the penultimate day of his Latin America tour.",
+      "published": "2026-11-15T18:38:11.000Z"
     },
     {
       "cat": "World",
@@ -90,15 +108,6 @@
       "link": "https://arstechnica.com/science/2026/11/how-the-worlds-fires-changed-while-humanity-hit-pause/",
       "summary": "COVID-19 lockdowns cut global fire activity by 12.3 percent.",
       "published": "2026-11-15T12:07:34.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Three men sentenced to death in Jordan over fatal church mass shooting",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrg9xgqlwpo?at_medium=RSS&at_campaign=rss",
-      "summary": "The attack on funeral at a Greek Orthodox church killed nine and injured 34 others last month.",
-      "published": "2026-11-15T11:06:32.000Z"
     },
     {
       "cat": "Tech",
@@ -144,15 +153,6 @@
       "link": "https://arstechnica.com/science/2026/11/winemakers-are-learning-that-conservation-can-be-good-for-business/",
       "summary": "Healthy soils, native plants, and fewer chemicals are helping vineyards adapt.",
       "published": "2026-11-14T12:05:51.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Starship flight 15 powers to orbit—setting up a possible catch on Saturday",
-      "link": "https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
-      "summary": "One way or another, the company will get some more data on Saturday.",
-      "published": "2026-11-14T00:49:13.000Z"
     },
     {
       "cat": "Business",
