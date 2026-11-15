@@ -40,7 +40,7 @@ async function refreshHeadlines() {
   const { items, cache: nextCache, attempted, succeeded } = await enrichWithAiSummaries(fetched.items, {
     apiKey: GEMINI_API_KEY,
     cache: summaryCache,
-    maxNew: 12
+    maxNew: 5
   });
   fetched.items = items;
   if (GEMINI_API_KEY) {

@@ -14,7 +14,7 @@ const HEADLINES_FILE = path.join(OUT_DIR, "headlines.json");
 const TODAY_FILE = path.join(OUT_DIR, "today.json");
 const CACHE_FILE = path.join(OUT_DIR, "summary-cache.json");
 
-const MAX_NEW_AI_SUMMARIES_PER_RUN = 12; // keeps API usage bounded even on busy refreshes
+const MAX_NEW_AI_SUMMARIES_PER_RUN = 5; // keeps API usage bounded even on busy refreshes
 
 function readJson(file) {
   try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { return null; }

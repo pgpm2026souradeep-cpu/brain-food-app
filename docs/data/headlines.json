@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-15T07:42:34.186Z",
+  "fetchedAt": "2026-11-15T07:49:21.482Z",
   "items": [
     {
       "cat": "World",
@@ -9,6 +9,15 @@
       "link": "https://www.bbc.co.uk/news/articles/c6wy9lynq4qno?at_medium=RSS&at_campaign=rss",
       "summary": "The US government is trying to find out whether the chaos was caused by \"incompetence\" or faulty equipment.",
       "published": "2026-11-15T07:10:31.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Disk encryption on NetBSD – achieving secrecy",
+      "link": "https://netbsd.org/~nia/disk-encrypt/",
+      "summary": "",
+      "published": "2026-11-15T05:29:54.000Z"
     },
     {
       "cat": "Tech",
@@ -63,15 +72,6 @@
       "link": "https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches",
       "summary": "",
       "published": "2026-11-15T02:00:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Court denies motion to dismiss DRAM price fixing case",
-      "link": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
-      "summary": "",
-      "published": "2026-11-15T01:18:36.000Z"
     },
     {
       "cat": "Tech",
