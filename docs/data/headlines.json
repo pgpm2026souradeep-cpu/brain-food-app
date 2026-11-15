@@ -1,6 +1,51 @@
 {
-  "fetchedAt": "2026-11-15T07:49:51.194Z",
+  "fetchedAt": "2026-11-15T12:26:10.232Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "How the world’s fires changed while humanity hit pause",
+      "link": "https://arstechnica.com/science/2026/11/how-the-worlds-fires-changed-while-humanity-hit-pause/",
+      "summary": "COVID-19 lockdowns cut global fire activity by 12.3 percent.",
+      "published": "2026-11-15T12:07:34.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Three men sentenced to death in Jordan over fatal church mass shooting",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrg9xgqlwpo?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack on funeral at a Greek Orthodox church killed nine and injured 34 others last month.",
+      "published": "2026-11-15T11:06:32.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Fifth Canadian soldier dies from injuries caused by large fire at military base",
+      "link": "https://www.bbc.co.uk/news/articles/cmrlgn4x2xw8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Pte William Douglas Dal Bianco died from his injuries on Friday, a month after a fire that tore through CFB Wainwright.",
+      "published": "2026-11-15T09:26:37.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Why did some Apollo missions carry a grenade launcher?",
+      "link": "https://space.stackexchange.com/questions/37775",
+      "summary": "",
+      "published": "2026-11-15T09:06:43.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Israel kills Hamas commander in strike on Gaza camp, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkg4r6mg7xo?at_medium=RSS&at_campaign=rss",
+      "summary": "Both Hamas and IDF officials confirm the death of Samir Abu Younis, commander of the Rafah Brigade.",
+      "published": "2026-11-15T08:17:41.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -9,6 +54,15 @@
       "link": "https://www.bbc.co.uk/news/articles/c6wy9lynq4qno?at_medium=RSS&at_campaign=rss",
       "summary": "The US government is trying to find out whether the chaos was caused by \"incompetence\" or faulty equipment.",
       "published": "2026-11-15T07:10:31.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Book list for streetfighting computer scientists",
+      "link": "https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists",
+      "summary": "",
+      "published": "2026-11-15T07:08:50.000Z"
     },
     {
       "cat": "Tech",
@@ -23,6 +77,15 @@
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
+      "title": "Kiri – The Modern Container Runtime",
+      "link": "https://runkiri.com/",
+      "summary": "",
+      "published": "2026-11-15T04:40:41.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
       "title": "Show HN: Gawain – Require type hints on all Python variables",
       "link": "https://github.com/matheuzgomes/gawain",
       "summary": "",
@@ -31,53 +94,8 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: Turbo-Browser-MCP – Batch forms, DOM deltas and submit guards for MCP",
-      "link": "https://github.com/Tthanh2k6/turbo-browser-mcp",
-      "summary": "",
-      "published": "2026-11-15T04:09:11.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Judge temporarily blocks Trump from closing Washington DC golf course for renovation",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mn7l14y0o?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the latest development in a months-long challenge to the president's plans for East Potomac Golf Links.",
-      "published": "2026-11-15T03:21:04.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Pope Leo speaks of community 'suffering' on visit to remote Andes town",
-      "link": "https://www.bbc.co.uk/news/articles/cr4gnz0lv2vlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Santa Cruz de Succhabamba is part of the Diocese of Chiclayo, where the pope served as bishop from 2015 to 2023.",
-      "published": "2026-11-15T02:49:45.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "My favourite modern NES games",
-      "link": "https://jordi.inversethought.com/blog/25-of-my-favourite-modern-nes-games/",
-      "summary": "",
-      "published": "2026-11-15T02:41:25.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "We're Asking an Appeals Court to Require a Warrant for ALPR Searches",
-      "link": "https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches",
-      "summary": "",
-      "published": "2026-11-15T02:00:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
-      "title": "With Starship catch, SpaceX still shows it can dazzle the world",
+      "title": "SpaceX returned its Starship rocket on Saturday—but there's a catch",
       "link": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
       "summary": "It felt like stepping into the future.",
       "published": "2026-11-15T00:40:59.000Z"
@@ -99,15 +117,6 @@
       "link": "https://www.npr.org/2026/11/14/nx-s1-6040379/commerce-department-under-pressure-for-delaying-export-controls-on-nvidia-chips",
       "summary": "The U.S. Commerce Department is under scrutiny for clearing Chinese companies to handle Nvidia chips, despite national security concerns from cabinet officials and U.S. intelligence agencies.",
       "published": "2026-11-14T22:21:07.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Italy fines Meta €805m over accessing users' photos",
-      "link": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o?at_medium=RSS&at_campaign=rss",
-      "summary": "The social media giant is accused of not informing 20 million users it had access to their photos.",
-      "published": "2026-11-14T18:28:06.000Z"
     },
     {
       "cat": "Business",
@@ -144,15 +153,6 @@
       "link": "https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
       "summary": "One way or another, the company will get some more data on Saturday.",
       "published": "2026-11-14T00:49:13.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "FAA has lifted its third-ever nationwide ground stop",
-      "link": "https://arstechnica.com/tech-policy/2026/11/faa-orders-third-nationwide-ground-stop-in-its-history/",
-      "summary": "Secretary of Transportation Sean Duffy blamed obsolete equipment for the outage.",
-      "published": "2026-11-13T23:17:38.000Z"
     },
     {
       "cat": "Business",
