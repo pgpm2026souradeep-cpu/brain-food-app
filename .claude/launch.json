@@ -4,8 +4,14 @@
     {
       "name": "brain-food",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["start"],
+      "runtimeArgs": ["start", "--prefix", "brain-food-app"],
       "port": 3077
+    },
+    {
+      "name": "brain-food-pages",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["brain-food-app/scripts/serve-docs.js"],
+      "port": 4178
     }
   ]
 }

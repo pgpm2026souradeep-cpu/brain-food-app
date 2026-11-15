@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-15",
+  "items": [
+    {
+      "id": "fb_0_1gnedp5",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Read one article from MIT Technology Review's AI coverage on a recent development.",
+      "source": {
+        "n": "MIT Tech Review",
+        "u": "https://www.technologyreview.com/topic/artificial-intelligence/"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_1_1nm1qe9",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “Kenyan doomsday sect leader jailed for 200 years for murder of 190 children”",
+      "source": {
+        "n": "The Guardian",
+        "u": "https://www.theguardian.com/world/2026/nov/06/kenyan-doomsday-sect-leader-jailed-murders-paul-mackenzie"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_2_1pesh10",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
+      "source": {
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_3_u62syq",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “FAA has lifted its third-ever nationwide ground stop”",
+      "source": {
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/tech-policy/2026/11/faa-orders-third-nationwide-ground-stop-in-its-history/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_1dk0ror",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read one feature on a current storyline in a sport you actually follow.",
+      "source": {
+        "n": "ESPN",
+        "u": "https://www.espn.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_5_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    }
+  ],
+  "fetchedAt": "2026-11-15T04:34:32.139Z"
+}
