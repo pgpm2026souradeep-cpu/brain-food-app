@@ -1,0 +1,14 @@
+{
+  "name": "Brain Food",
+  "short_name": "Brain Food",
+  "description": "A daily do-this-instead list, with live headlines from free news sources.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f1ede3",
+  "theme_color": "#1f5c52",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

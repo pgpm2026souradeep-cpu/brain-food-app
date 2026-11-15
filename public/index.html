@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brain Food</title>
+<meta name="description" content="A daily do-this-instead list, with live headlines from free news sources.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="theme-color" content="#1f5c52">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f1ede3; --surface:#ffffff; --surface-2:#e8e2d2;
+  --fg:#2a2520; --fg-muted:#6b6355;
+  --accent:#1f5c52; --accent-ink:#143d36; --warm:#b5651d;
+  --border:#d8d0bc; --done:#8a9a7e;
+  --font-display:'Fraunces',Georgia,'Times New Roman',serif;
+  --font-body:'Work Sans',system-ui,-apple-system,Segoe UI,sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#1b1c18; --surface:#242620; --surface-2:#2d2f27;
+    --fg:#e9e4d6; --fg-muted:#a39d8c;
+    --accent:#6fb8a8; --accent-ink:#8fcdbe; --warm:#d99a56;
+    --border:#3b3d33; --done:#5d6b54;
+    color-scheme: dark;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:var(--bg); color:var(--fg); font-family:var(--font-body);
+  padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px));
+}
+.wrap{max-width:680px;margin:0 auto;padding-top:24px}
+
+header{margin-bottom:22px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-muted);font-variant-numeric:tabular-nums;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.live-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{font-family:var(--font-display);font-weight:600;font-size:clamp(32px,8vw,42px);margin:4px 0 6px;text-wrap:balance}
+.tagline{color:var(--fg-muted);font-size:15px;line-height:1.5;max-width:50ch}
+
+.progress-row{display:flex;align-items:center;gap:10px;margin-top:18px}
+.progress-track{flex:1;height:8px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.progress-fill{height:100%;background:var(--accent);border-radius:99px;transition:width .4s ease}
+.progress-label{font-size:13px;color:var(--fg-muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:6px;margin-bottom:18px}
+
+.item{display:flex;align-items:flex-start;gap:12px;padding:14px 12px;border-radius:12px}
+.item + .item{border-top:1px solid var(--border)}
+.check{flex:none;width:22px;height:22px;margin-top:2px;border-radius:7px;border:1.5px solid var(--border);background:var(--surface);cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--surface);transition:background .15s,border-color .15s}
+.check svg{width:13px;height:13px;opacity:0;transition:opacity .1s}
+.item.done .check{background:var(--done);border-color:var(--done)}
+.item.done .check svg{opacity:1}
+.item-body{flex:1;min-width:0}
+.item-text{font-size:15px;line-height:1.45;cursor:pointer}
+.item.done .item-text{color:var(--fg-muted);text-decoration:line-through;text-decoration-color:var(--border)}
+.item-meta{display:flex;align-items:center;gap:8px;margin-top:6px;flex-wrap:wrap}
+.tag{font-size:11px;letter-spacing:.03em;text-transform:uppercase;padding:2px 8px;border-radius:99px;display:inline-flex;align-items:center;gap:5px;color:var(--fg);background:var(--surface-2)}
+.dot{width:7px;height:7px;border-radius:50%;flex:none}
+.source-link{font-size:12.5px;color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}
+.source-link:hover{border-bottom-color:var(--accent)}
+.remove-btn{flex:none;background:none;border:none;color:var(--fg-muted);font-size:18px;line-height:1;cursor:pointer;padding:4px;margin-top:-2px;opacity:.6}
+.remove-btn:hover{opacity:1}
+
+.section-label{font-family:var(--font-display);font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--fg-muted);margin:26px 0 10px 4px;display:flex;align-items:center;justify-content:space-between}
+.section-label .refresh-btn{font-family:var(--font-body);text-transform:none;letter-spacing:0;font-size:12.5px;background:none;border:none;color:var(--accent);cursor:pointer;padding:0}
+
+.add-row{display:flex;gap:8px;padding:10px}
+.add-row input{flex:1;min-width:0;background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:10px 12px;font-size:14px;color:var(--fg);font-family:var(--font-body)}
+.add-row input::placeholder{color:var(--fg-muted)}
+.add-row button{flex:none;background:var(--accent);color:var(--surface);border:none;border-radius:10px;padding:0 16px;font-size:14px;font-weight:600;cursor:pointer}
+
+.book-card{padding:16px}
+.book-fields{display:flex;flex-direction:column;gap:8px}
+.book-fields input{background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:9px 11px;font-size:14px;color:var(--fg);font-family:var(--font-body);width:100%}
+.book-read-row{display:flex;align-items:center;gap:10px;margin-top:4px}
+.book-read-row label{font-size:14px;color:var(--fg-muted);cursor:pointer}
+
+.footer-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.ghost-btn{background:none;border:1px solid var(--border);color:var(--fg-muted);border-radius:10px;padding:9px 14px;font-size:13px;cursor:pointer;font-family:var(--font-body)}
+.ghost-btn:hover{color:var(--fg);border-color:var(--fg-muted)}
+
+.launch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.launch-tile{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:14px;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--fg)}
+.launch-tile:hover{border-color:var(--accent)}
+.launch-tile .lt-name{font-family:var(--font-display);font-weight:600;font-size:15px}
+.launch-tile .lt-note{font-size:12px;color:var(--fg-muted)}
+
+.empty-state{text-align:center;padding:32px 20px;color:var(--fg-muted)}
+.empty-state .big{font-family:var(--font-display);font-size:18px;color:var(--fg);margin-bottom:4px}
+
+footer.note{display:block;text-align:center;color:var(--fg-muted);font-size:12px;margin-top:28px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow"><span id="dateLabel">—</span> <span id="liveStatus" style="display:none"><span class="live-dot"></span> live headlines</span></div>
+    <h1>Brain Food</h1>
+    <p class="tagline">Don't know what to do? Start at the top and work down. Each one leaves you with something to actually say to someone.</p>
+    <div class="progress-row">
+      <div class="progress-track"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+      <div class="progress-label" id="progressLabel">0 / 0</div>
+    </div>
+  </header>
+
+  <div class="section-label">Today, top to bottom</div>
+  <div class="card" id="listCard"></div>
+
+  <div class="add-row card" style="margin-top:-8px">
+    <input id="customInput" type="text" placeholder="Add your own thing for today…" maxlength="140">
+    <button id="addBtn">Add</button>
+  </div>
+
+  <div class="footer-row">
+    <button class="ghost-btn" id="resetBtn">Uncheck all</button>
+  </div>
+
+  <div class="section-label">
+    Live headlines
+    <button class="refresh-btn" id="refreshHeadlinesBtn">Refresh now</button>
+  </div>
+  <div class="card" id="headlinesCard">
+    <div class="empty-state"><div class="big">Loading…</div>Pulling from free public feeds.</div>
+  </div>
+  <div class="eyebrow" id="headlinesMeta" style="margin-top:-8px;margin-bottom:18px"></div>
+
+  <div class="section-label">Quick launch</div>
+  <div class="launch-grid" style="margin-bottom:18px">
+    <a class="launch-tile" href="https://epaper.livemint.com" target="_blank" rel="noopener noreferrer">
+      <span class="lt-name">Mint ePaper</span>
+      <span class="lt-note">Opens in your browser — sign in there</span>
+    </a>
+    <a class="launch-tile" href="https://the-ken.com" target="_blank" rel="noopener noreferrer">
+      <span class="lt-name">The Ken</span>
+      <span class="lt-note">Opens in your browser — sign in there</span>
+    </a>
+  </div>
+
+  <div class="section-label">Currently reading</div>
+  <div class="card book-card">
+    <div class="book-fields">
+      <input id="bookTitle" type="text" placeholder="Book title (e.g. Sapiens)" maxlength="80">
+      <input id="bookNote" type="text" placeholder="Where you left off / a line worth remembering" maxlength="140">
+    </div>
+    <div class="book-read-row">
+      <div class="check" id="bookCheck" style="width:20px;height:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 12l6 6L20 6"/></svg></div>
+      <label id="bookLabel" for="bookCheck">Read a bit today</label>
+    </div>
+  </div>
+
+  <footer class="note">Resets itself tomorrow morning. Checklist and book notes sync across every device that opens this app.</footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function(){
+      navigator.serviceWorker.register("sw.js").catch(function(){});
+    });
+  }
+
+  function hslFor(hue, dark){
+    return "hsl(" + hue + "," + (dark? "38%":"52%") + "," + (dark? "62%":"42%") + ")";
+  }
+  function isDark(){
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  function todayKey(){
+    var d = new Date();
+    return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
+  }
+  function todayLabel(){
+    var d = new Date();
+    return d.toLocaleDateString(undefined,{weekday:"long", month:"long", day:"numeric"});
+  }
+
+  var STORE_KEY = "brainfood_v1";
+  function loadLocal(){
+    try{
+      var raw = localStorage.getItem(STORE_KEY);
+      if(raw) return JSON.parse(raw);
+    }catch(e){}
+    return null;
+  }
+  function saveLocal(s){
+    try{ localStorage.setItem(STORE_KEY, JSON.stringify(s)); }catch(e){}
+  }
+  var pushTimer = null;
+  function pushRemote(){
+    clearTimeout(pushTimer);
+    pushTimer = setTimeout(function(){
+      fetch("/api/state", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify(state)
+      }).catch(function(){ /* offline is fine, localStorage still has it */ });
+    }, 300);
+  }
+
+  function blankState(today){
+    return { date: today, checked: {}, custom: [], book: {title:"", note:""}, bookReadToday: false };
+  }
+
+  var today = todayKey();
+  var state = loadLocal() || blankState(today);
+  if(state.date !== today){ state = blankState(today); }
+  if(!state.custom) state.custom = [];
+  if(!state.checked) state.checked = {};
+  if(!state.book) state.book = {title:"", note:""};
+  saveLocal(state);
+
+  var picks = []; // filled once /api/today responds
+  function customItems(){
+    return state.custom.map(function(c){
+      return {id:c.id, cat:"Yours", hue:0, text:c.text, source:null, custom:true};
+    });
+  }
+  function allItems(){ return picks.concat(customItems()); }
+
+  var listCard = document.getElementById("listCard");
+  var progressFill = document.getElementById("progressFill");
+  var progressLabel = document.getElementById("progressLabel");
+
+  function render(){
+    var items = allItems();
+    listCard.innerHTML = "";
+    if(items.length === 0){
+      var empty = document.createElement("div");
+      empty.className = "empty-state";
+      empty.innerHTML = '<div class="big">Loading today’s list…</div>';
+      listCard.appendChild(empty);
+    } else {
+      items.forEach(function(it){
+        var done = !!state.checked[it.id];
+        var row = document.createElement("div");
+        row.className = "item" + (done ? " done" : "");
+
+        var check = document.createElement("div");
+        check.className = "check";
+        check.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 12l6 6L20 6"/></svg>';
+        check.addEventListener("click", function(){ toggle(it.id); });
+
+        var body = document.createElement("div");
+        body.className = "item-body";
+
+        var text = document.createElement("div");
+        text.className = "item-text";
+        text.textContent = it.text;
+        text.addEventListener("click", function(){ toggle(it.id); });
+
+        var meta = document.createElement("div");
+        meta.className = "item-meta";
+
+        var tag = document.createElement("span");
+        tag.className = "tag";
+        var dot = document.createElement("span");
+        dot.className = "dot";
+        dot.style.background = hslFor(it.hue, isDark());
+        tag.appendChild(dot);
+        tag.appendChild(document.createTextNode(it.cat + (it.isLive ? " · live" : "")));
+        meta.appendChild(tag);
+
+        if(it.source){
+          var link = document.createElement("a");
+          link.className = "source-link";
+          link.href = it.source.u;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = it.isLive ? "Open article ->" : "Open " + it.source.n + " ->";
+          meta.appendChild(link);
+        }
+
+        body.appendChild(text);
+        body.appendChild(meta);
+        row.appendChild(check);
+        row.appendChild(body);
+
+        if(it.custom){
+          var rm = document.createElement("button");
+          rm.className = "remove-btn";
+          rm.setAttribute("aria-label","Remove");
+          rm.textContent = "×";
+          rm.addEventListener("click", function(){ removeCustom(it.id); });
+          row.appendChild(rm);
+        }
+        listCard.appendChild(row);
+      });
+    }
+
+    var total = items.length;
+    var doneCount = items.filter(function(it){ return state.checked[it.id]; }).length;
+    var pct = total ? Math.round((doneCount/total)*100) : 0;
+    progressFill.style.width = pct + "%";
+    progressLabel.textContent = doneCount + " / " + total;
+  }
+
+  function toggle(id){
+    state.checked[id] = !state.checked[id];
+    saveLocal(state); pushRemote();
+    render();
+  }
+  function removeCustom(id){
+    state.custom = state.custom.filter(function(c){ return c.id !== id; });
+    delete state.checked[id];
+    saveLocal(state); pushRemote();
+    render();
+  }
+
+  document.getElementById("dateLabel").textContent = todayLabel();
+
+  document.getElementById("resetBtn").addEventListener("click", function(){
+    state.checked = {};
+    saveLocal(state); pushRemote();
+    render();
+  });
+
+  var customInput = document.getElementById("customInput");
+  var addBtn = document.getElementById("addBtn");
+  function addCustom(){
+    var val = customInput.value.trim();
+    if(!val) return;
+    var id = "c" + Date.now();
+    state.custom.push({id:id, text:val});
+    customInput.value = "";
+    saveLocal(state); pushRemote();
+    render();
+  }
+  addBtn.addEventListener("click", addCustom);
+  customInput.addEventListener("keydown", function(e){ if(e.key === "Enter") addCustom(); });
+
+  var bookTitle = document.getElementById("bookTitle");
+  var bookNote = document.getElementById("bookNote");
+  var bookCheck = document.getElementById("bookCheck");
+  var bookLabel = document.getElementById("bookLabel");
+  bookTitle.value = state.book.title || "";
+  bookNote.value = state.book.note || "";
+  function renderBookCheck(){
+    if(state.bookReadToday){ bookCheck.classList.add("done"); } else { bookCheck.classList.remove("done"); }
+  }
+  renderBookCheck();
+  bookTitle.addEventListener("input", function(){ state.book.title = bookTitle.value; saveLocal(state); pushRemote(); });
+  bookNote.addEventListener("input", function(){ state.book.note = bookNote.value; saveLocal(state); pushRemote(); });
+  function toggleBook(){
+    state.bookReadToday = !state.bookReadToday;
+    saveLocal(state); pushRemote();
+    renderBookCheck();
+  }
+  bookCheck.addEventListener("click", toggleBook);
+  bookLabel.addEventListener("click", toggleBook);
+
+  render();
+
+  // pull server state (another device may have updated it) — server wins when dates match
+  fetch("/api/state").then(function(r){ return r.json(); }).then(function(remote){
+    if(remote && remote.date === today){
+      state = remote;
+      if(!state.custom) state.custom = [];
+      if(!state.checked) state.checked = {};
+      if(!state.book) state.book = {title:"", note:""};
+      saveLocal(state);
+      bookTitle.value = state.book.title || "";
+      bookNote.value = state.book.note || "";
+      renderBookCheck();
+      render();
+    } else if(remote && remote.date !== today){
+      pushRemote(); // our fresh blank state becomes the new server record
+    }
+  }).catch(function(){ /* offline: local state is still usable */ });
+
+  // pull today's checklist (server-built, mixes live headlines + curated fallbacks)
+  fetch("/api/today").then(function(r){ return r.json(); }).then(function(data){
+    picks = (data && data.items) || [];
+    render();
+  }).catch(function(){
+    listCard.innerHTML = '<div class="empty-state"><div class="big">Can\'t reach the server.</div>Make sure the app is running and you\'re connected.</div>';
+  });
+
+  // ---- Live headlines ----
+  var headlinesCard = document.getElementById("headlinesCard");
+  var headlinesMeta = document.getElementById("headlinesMeta");
+  var liveStatus = document.getElementById("liveStatus");
+  var refreshBtn = document.getElementById("refreshHeadlinesBtn");
+
+  function timeAgo(iso){
+    if(!iso) return "";
+    var diffMin = Math.round((Date.now() - new Date(iso).getTime())/60000);
+    if(diffMin < 1) return "just now";
+    if(diffMin < 60) return diffMin + "m ago";
+    var h = Math.round(diffMin/60);
+    if(h < 24) return h + "h ago";
+    return Math.round(h/24) + "d ago";
+  }
+
+  function renderHeadlines(data){
+    var items = (data && data.items) || [];
+    headlinesCard.innerHTML = "";
+    if(items.length === 0){
+      headlinesCard.innerHTML = '<div class="empty-state"><div class="big">No headlines yet.</div>The server may still be fetching, or your feeds are offline.</div>';
+    } else {
+      items.slice(0, 12).forEach(function(it){
+        var row = document.createElement("div");
+        row.className = "item";
+        var dotWrap = document.createElement("div");
+        dotWrap.style.cssText = "flex:none;width:8px;margin-top:8px";
+        var dot = document.createElement("span");
+        dot.className = "dot";
+        dot.style.display = "block";
+        dot.style.background = hslFor(it.hue, isDark());
+        dotWrap.appendChild(dot);
+
+        var body = document.createElement("div");
+        body.className = "item-body";
+        var link = document.createElement("a");
+        link.className = "item-text";
+        link.style.textDecoration = "none";
+        link.style.color = "var(--fg)";
+        link.href = it.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = it.title;
+        var meta = document.createElement("div");
+        meta.className = "item-meta";
+        var tag = document.createElement("span");
+        tag.className = "tag";
+        tag.textContent = it.source + (it.published ? " · " + timeAgo(it.published) : "");
+        meta.appendChild(tag);
+
+        body.appendChild(link);
+        body.appendChild(meta);
+        row.appendChild(dotWrap);
+        row.appendChild(body);
+        headlinesCard.appendChild(row);
+      });
+    }
+    if(data && data.fetchedAt){
+      liveStatus.style.display = "inline-flex";
+      headlinesMeta.textContent = "Updated " + timeAgo(data.fetchedAt) + (data.failed ? " · " + data.failed + " feed(s) unreachable" : "");
+    }
+  }
+
+  function loadHeadlines(){
+    fetch("/api/headlines").then(function(r){ return r.json(); }).then(renderHeadlines).catch(function(){
+      headlinesCard.innerHTML = '<div class="empty-state"><div class="big">Can\'t reach the local server.</div>Make sure the app is running.</div>';
+    });
+  }
+  refreshBtn.addEventListener("click", function(){
+    refreshBtn.textContent = "Refreshing…";
+    fetch("/api/refresh", {method:"POST"}).then(function(){ loadHeadlines(); }).finally(function(){
+      refreshBtn.textContent = "Refresh now";
+    });
+  });
+
+  loadHeadlines();
+  setInterval(loadHeadlines, 15 * 60 * 1000);
+})();
+</script>
+</body>
+</html>
