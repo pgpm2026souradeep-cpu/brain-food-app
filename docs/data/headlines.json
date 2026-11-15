@@ -1,6 +1,33 @@
 {
-  "fetchedAt": "2026-11-15T05:28:08.145Z",
+  "fetchedAt": "2026-11-15T05:29:45.228Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: Gawain – Require type hints on all Python variables",
+      "link": "https://github.com/matheuzgomes/gawain",
+      "summary": "",
+      "published": "2026-11-15T04:39:25.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: Turbo-Browser-MCP – Batch forms, DOM deltas and submit guards for MCP",
+      "link": "https://github.com/Tthanh2k6/turbo-browser-mcp",
+      "summary": "",
+      "published": "2026-11-15T04:09:11.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Osint Case Studies",
+      "link": "https://osintsearch.org/blog/osint-case-studies",
+      "summary": "",
+      "published": "2026-11-15T03:33:41.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -22,8 +49,26 @@
     {
       "cat": "Tech",
       "hue": 205,
+      "source": "Hacker News",
+      "title": "My favourite modern NES games",
+      "link": "https://jordi.inversethought.com/blog/25-of-my-favourite-modern-nes-games/",
+      "summary": "",
+      "published": "2026-11-15T02:41:25.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "We're Asking an Appeals Court to Require a Warrant for ALPR Searches",
+      "link": "https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches",
+      "summary": "",
+      "published": "2026-11-15T02:00:54.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
       "source": "Ars Technica",
-      "title": "With Starship catch, SpaceX still shows it can dazzle the world",
+      "title": "SpaceX returned its Starship rocket on Saturday—but there's a catch",
       "link": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
       "summary": "It felt like stepping into the future.",
       "published": "2026-11-15T00:40:59.000Z"
@@ -317,5 +362,5 @@
       "published": "2026-10-26T10:00:00.000Z"
     }
   ],
-  "failed": 1
+  "failed": 0
 }
