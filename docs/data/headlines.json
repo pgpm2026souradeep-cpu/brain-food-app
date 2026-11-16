@@ -1,23 +1,86 @@
 {
-  "fetchedAt": "2026-11-16T02:56:43.590Z",
+  "fetchedAt": "2026-11-16T10:37:30.616Z",
   "items": [
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Universal XSS in uBlock Origin from website-driven element picker",
-      "link": "https://iter.ca/post/ubo-uxss/",
-      "summary": "",
-      "published": "2026-11-16T02:04:48.000Z"
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "UK and allies call on Israel to allow rapid humanitarian access to Gaza",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2mllj1pp8o?at_medium=RSS&at_campaign=rss",
+      "summary": "The UK, Australia, Canada and Italy say Israeli authorities are holding back vital supplies at the borders, including 150,00 tents.",
+      "published": "2026-11-16T08:56:04.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Australian MP who lost both legs in alleged car attack discharged from hospital",
+      "title": "Yemeni forces' retreat leaves Houthis in control of key area on coast of Red Sea waterway",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2xgyvnjpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Saudi-backed forces say they are moving troops from the Bab al-Mandab Strait to defend the interim capital Aden.",
+      "published": "2026-11-16T07:23:23.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "How to make almost anything",
+      "link": "https://pub.cba.mit.edu/863.26/site/",
+      "summary": "",
+      "published": "2026-11-16T05:50:37.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Did the Apollo Guidance Computer use 60% of the ICs in 1963?",
+      "link": "https://retrocomputing.stackexchange.com/questions/12158/did-the-apollo-guidance-computer-really-use-60-of-the-worlds-ics-in-1963",
+      "summary": "",
+      "published": "2026-11-16T05:05:54.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Debian Becomes Unresponsive after 6.1.0-55 Kernel Update",
+      "link": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1154101",
+      "summary": "",
+      "published": "2026-11-16T04:53:06.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Stop Filming in Log",
+      "link": "https://digitalfilms.wordpress.com/2026/11/15/stop-filming-in-log/",
+      "summary": "",
+      "published": "2026-11-16T04:37:03.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Mexican drug lord Miguel Ángel Félix Gallardo dies age 80",
+      "link": "https://www.bbc.co.uk/news/articles/c51k9nkwrndxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Known as the 'Boss of Bosses', he was the head of all-powerful Guadalajara Cartel in the 1980s before his arrest broke up his drug organisation.",
+      "published": "2026-11-16T03:21:56.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Australian MP 'full of gratitude' upon leaving hospital after alleged car attack",
       "link": "https://www.bbc.co.uk/news/articles/cmpqr9j81888o?at_medium=RSS&at_campaign=rss",
-      "summary": "The MP was allegedly run down by a car outside her electorate office four weeks ago.",
-      "published": "2026-11-16T01:53:19.000Z"
+      "summary": "The MP lost both of her legs after the alleged attack outside her electorate office four weeks ago.",
+      "published": "2026-11-16T03:09:49.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Qwen4-Max",
+      "link": "https://qwen.ai/blog?id=qwen4-max",
+      "summary": "",
+      "published": "2026-11-16T02:14:44.000Z"
     },
     {
       "cat": "World",
@@ -31,74 +94,11 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs",
-      "link": "https://www.hntrends.com/2026/november.html",
-      "summary": "",
-      "published": "2026-11-16T01:31:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Coles hit by a cybersecurity incident",
-      "link": "https://www.colesgroup.com.au/updates/",
-      "summary": "",
-      "published": "2026-11-16T01:14:35.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Tor Project Issues Rapid-Response DoS-Defense Fix Amid Sustained DDoS Attack",
-      "link": "https://forum.torproject.org/t/security-release-0-4-9-17/22454",
-      "summary": "",
-      "published": "2026-11-16T00:21:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Skydio's asymmetrical F10 Lightrunner solves a problem with fixed-wing drones",
-      "link": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
-      "summary": "",
-      "published": "2026-11-16T00:03:12.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Mexican drug lord Miguel Angel Felix Gallardo dies age 80",
-      "link": "https://www.bbc.co.uk/news/articles/c51k9nkwrndxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Known as the 'Boss of Bosses', he was the head of all-powerful Guadalajara Cartel in the 1980s before his arrest broke up his drug organisation.",
-      "published": "2026-11-15T23:52:10.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "Vulcan rocket fails during launch, dealing major blow to SpaceX competitors",
       "link": "https://arstechnica.com/space/2026/11/vulcan-rocket-fails-during-launch-dealing-major-blow-to-spacex-competitors/",
       "summary": "This was the first total mission failure in United Launch Alliance's 20-year history.",
       "published": "2026-11-15T23:11:54.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Prince Harry praises war veterans on surprise visit to Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/c60evn992jq8o?at_medium=RSS&at_campaign=rss",
-      "summary": "He has been showing support for injured veterans in Ukraine and praising the country's resilience.",
-      "published": "2026-11-15T22:00:13.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Zelensky urges US and Musk to lift Starlink restrictions and be on 'right side of history'",
-      "link": "https://www.bbc.co.uk/news/articles/c6m25zg88k45o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president says the slowed-down internet is making it difficult to stop Russian attacks.",
-      "published": "2026-11-15T19:32:39.000Z"
     },
     {
       "cat": "Tech",
