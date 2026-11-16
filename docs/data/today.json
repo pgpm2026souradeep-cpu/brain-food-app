@@ -1,59 +1,24 @@
 {
-  "date": "2026-11-15",
+  "date": "2026-11-16",
   "items": [
     {
-      "id": "fb_0_zgdio6",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
-      "source": {
-        "n": "The Batch",
-        "u": "https://www.deeplearning.ai/the-batch/"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_1_1nm1qe9",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “Kenyan doomsday sect leader jailed for 200 years for murder of 190 children”",
-      "summary": "Paul Mackenzie convicted over deaths of children and one adult after followers were ordered to starve themselves and their families The leader of a Kenyan doomsday sect has been sentenced to 200 years in prison for the…",
+      "id": "live_0_1515y60",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “This African Prophet Was Burned at the Stake 320 Years Ago. Today, Kimpa Vita Is Celebrated as the 'Kongolese Joan of Arc'”",
+      "summary": "Dona Beatriz Kimpa Vita believed herself to be possessed by the spirit of St. Anthony. The movement she led in the early 1700s promoted an Indigenous African form of the Christian faith",
       "aiSummary": false,
       "source": {
-        "n": "The Guardian",
-        "u": "https://www.theguardian.com/world/2026/nov/06/kenyan-doomsday-sect-leader-jailed-murders-paul-mackenzie"
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/this-african-prophet-was-burned-at-the-stake-320-years-ago-today-kimpa-vita-is-celebrated-as-the-kongolese-joan-of-arc-180989820/"
       },
       "isLive": true
     },
     {
-      "id": "fb_2_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_3_u62syq",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “FAA has lifted its third-ever nationwide ground stop”",
-      "summary": "Secretary of Transportation Sean Duffy blamed obsolete equipment for the outage.",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/tech-policy/2026/11/faa-orders-third-nationwide-ground-stop-in-its-history/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_4_1dk0ror",
+      "id": "fb_1_52cf02",
       "cat": "Sports",
       "hue": 220,
-      "text": "Read one feature on a current storyline in a sport you actually follow.",
+      "text": "Read about a legendary rivalry or record in sports history.",
       "source": {
         "n": "ESPN",
         "u": "https://www.espn.com"
@@ -61,16 +26,57 @@
       "isLive": false
     },
     {
-      "id": "fb_5_1aqqjjn",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
+      "id": "live_2_1l5px91",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “The wholehearted life”",
+      "summary": "Roshi Joan Halifax is an original, generous, gritty and profound Buddhist teacher. How does she look back on her life? - by Ben Daitz Read on Aeon",
+      "aiSummary": false,
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "Aeon",
+        "u": "https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life"
       },
-      "isLive": false
+      "isLive": true
+    },
+    {
+      "id": "live_3_5t19rl",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “Prince Harry praises war veterans on surprise visit to Ukraine”",
+      "summary": "He has been showing support for injured veterans in Ukraine and praising the country's resilience.",
+      "aiSummary": false,
+      "source": {
+        "n": "BBC World",
+        "u": "https://www.bbc.co.uk/news/articles/c60evn992jq8o?at_medium=RSS&at_campaign=rss"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_4_12a2jb0",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “How a Metabolic Spark Could Have Jump-Started Life”",
+      "summary": "Energetic pathways that make and break complex molecules are critical to all life. It’s even possible that these self-sustaining cycles could have been key at life’s beginning. The post How a Metabolic Spark Could Have…",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_5_1x3tuoj",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Universal XSS in uBlock Origin from website-driven element picker”",
+      "summary": "",
+      "aiSummary": false,
+      "source": {
+        "n": "Hacker News",
+        "u": "https://iter.ca/post/ubo-uxss/"
+      },
+      "isLive": true
     }
   ],
-  "fetchedAt": "2026-11-15T07:49:21.482Z"
+  "fetchedAt": "2026-11-16T02:56:43.590Z"
 }
