@@ -1,122 +1,203 @@
 {
-  "fetchedAt": "2026-11-16T10:37:30.616Z",
+  "fetchedAt": "2026-11-16T20:46:20.309Z",
   "items": [
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "UK and allies call on Israel to allow rapid humanitarian access to Gaza",
-      "link": "https://www.bbc.co.uk/news/articles/cwm2mllj1pp8o?at_medium=RSS&at_campaign=rss",
-      "summary": "The UK, Australia, Canada and Italy say Israeli authorities are holding back vital supplies at the borders, including 150,00 tents.",
-      "published": "2026-11-16T08:56:04.000Z"
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Shareholders sue Intel, its CEO and CFO after stock drops 28.6 percent in one day",
+      "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+      "summary": "The PC sales slump \"more than offset” AI boom gains, shareholders say.",
+      "published": "2026-11-16T20:37:47.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Launch HN: Axonnic (YC F26) – Sleeves that track fingers and estimate force",
+      "link": "https://news.ycombinator.com/item?id=50522776",
+      "summary": "",
+      "published": "2026-11-16T20:29:48.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Comcast's \"fiber-powered Wi-Fi\" is just cable, AT&T says in false advertising case",
+      "link": "https://arstechnica.com/tech-policy/2026/11/comcast-falsely-advertises-cable-internet-as-fiber-powered-att-lawsuit-says/",
+      "summary": "AT&T demands Comcast give AT&T profits it made from advertising cable as fiber.",
+      "published": "2026-11-16T20:27:58.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Supreme Court keeps injunction against DEI grant defunding in place",
+      "link": "https://arstechnica.com/science/2026/11/supreme-court-keeps-injunction-against-dei-grant-defunding-in-place/",
+      "summary": "Appeals court ruling rejected grant cancellations on First Amendment grounds.",
+      "published": "2026-11-16T19:54:21.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "When will humans actually fly on Starship?",
+      "link": "https://arstechnica.com/space/2026/11/when-will-humans-actually-fly-on-starship/",
+      "summary": "All estimates of human spaceflight on Starship should be taken with a gigantic grain of salt.",
+      "published": "2026-11-16T19:46:08.000Z"
+    },
+    {
+      "cat": "History",
+      "hue": 30,
+      "source": "Smithsonian",
+      "title": "A 16th-Century Castle in England Is Falling Into the Ocean, Sparking a Debate Over Whether It Should Be Saved or Allowed to Disintegrate With Dignity",
+      "link": "https://www.smithsonianmag.com/history/a-16th-castle-in-england-is-falling-into-the-ocean-sparking-a-debate-over-whether-it-should-be-saved-or-allowed-to-disintegrate-with-dignity-180989879/",
+      "summary": "Hurst Castle was erected to stave off threats from armies foreign and domestic, but it may be facing a fatal blow from forces of nature itself",
+      "published": "2026-11-16T19:45:46.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Meet the new James Bond: Robert Pattinson",
+      "link": "https://arstechnica.com/culture/2026/11/meet-the-new-james-bond-robert-pattinson/",
+      "summary": "Producers cite \"his fearlessness as an actor, his self-deprecating wit\" and continual reinvention as factors.",
+      "published": "2026-11-16T19:36:25.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "How to Intercept HTTP/3 Traffic: QUIC and Qpack",
+      "link": "https://interceptsuite.com/blog/intercept-http3-traffic-quic-qpack-explained/",
+      "summary": "",
+      "published": "2026-11-16T19:29:17.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Yemeni forces' retreat leaves Houthis in control of key area on coast of Red Sea waterway",
+      "title": "Trump backs return of ex-Nvidia boss after 'Bring Jensen Back' campaign launched",
+      "link": "https://www.bbc.co.uk/news/articles/cry49plv8v3go?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of tech figures want the board of the AI chip giant to give Jensen Huang his job back.",
+      "published": "2026-11-16T19:16:52.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Outages reported at Bank of America, Chase, U.S. Bank, Wells Fargo and Zelle",
+      "link": "https://apnews.com/article/bank-outage-chase-wells-fargo-truist-50fee2693c22f597fa6ca51a97ef2cda",
+      "summary": "",
+      "published": "2026-11-16T18:31:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Software is breaking down at a systemic level",
+      "link": "https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level/",
+      "summary": "",
+      "published": "2026-11-16T18:17:17.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "OpenAI: Strengthening the fight against online child sexual abuse",
+      "link": "https://openai.com/index/strengthening-online-child-safety/",
+      "summary": "",
+      "published": "2026-11-16T18:12:48.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "When will we see Robert Pattinson as Bond in cinemas?",
+      "link": "https://www.bbc.co.uk/news/videos/cmd91xjd9zk2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Robert Pattinson has been announced as the next James Bond, becoming the seventh actor to take up the mantle of 007.",
+      "published": "2026-11-16T17:18:54.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Five EU countries announce migrant deportation centre in Rwanda",
+      "link": "https://www.bbc.co.uk/news/articles/cw987343352go?at_medium=RSS&at_campaign=rss",
+      "summary": "Germany, Denmark, Austria, Greece and the Netherlands have announced a \"return hub\" for failed asylum seekers.",
+      "published": "2026-11-16T16:27:24.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Five EU states announce plans for immigration ‘return hubs’ in Rwanda",
+      "link": "https://www.theguardian.com/world/2026/nov/16/eu-states-immigration-return-hubs-rwanda",
+      "summary": "Germany, Austria, Netherlands, Denmark and Greece likely to face challenges to policy criticised as ‘grave moral failing’ Five EU member states have announced plans to set up an offshore centre in Rwanda for people with…",
+      "published": "2026-11-16T16:21:40.000Z"
+    },
+    {
+      "cat": "Science",
+      "hue": 160,
+      "source": "Quanta Magazine",
+      "title": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
+      "link": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
+      "summary": "An era-defining galaxy survey has released its final results. They don’t quite fit the leading theory of cosmology. The post What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing. first appeared on…",
+      "published": "2026-11-16T15:15:33.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Landmark Crimea bridge hit as Russia reports biggest Ukrainian drone attack of war",
+      "link": "https://www.bbc.co.uk/news/articles/ckx27v6dpjz0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Russia said Ukraine had launched over 2,000 drones over the course of a day, while Kyiv came under a record 17 air raid alerts.",
+      "published": "2026-11-16T14:58:12.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "US basketball player arrested with 75lb of marijuana at Nigerian airport, say authorities",
+      "link": "https://www.theguardian.com/sport/2026/nov/16/us-basketball-player-arrested-with-75lb-of-marijuana-at-nigerian-airport-say-authorities",
+      "summary": "Suspect named as Greene Da’monte Khiree Drug smuggling carries life sentence in Nigeria An American basketball player has been arrested in Nigeria for allegedly attempting to smuggle 33.95kg (75lb) of marijuana into the…",
+      "published": "2026-11-16T13:16:36.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Yemeni forces retreat to defend port city from Houthis",
       "link": "https://www.bbc.co.uk/news/articles/cqvg2xgyvnjpo?at_medium=RSS&at_campaign=rss",
-      "summary": "Saudi-backed forces say they are moving troops from the Bab al-Mandab Strait to defend the interim capital Aden.",
-      "published": "2026-11-16T07:23:23.000Z"
+      "summary": "Saudi-backed forces say they are moving troops from the Bab al-Mandab Strait to protect the interim capital, Aden.",
+      "published": "2026-11-16T11:09:38.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "How to make almost anything",
-      "link": "https://pub.cba.mit.edu/863.26/site/",
-      "summary": "",
-      "published": "2026-11-16T05:50:37.000Z"
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "The last klavern",
+      "link": "https://aeon.co/videos/how-a-texas-community-chose-to-transform-a-former-klan-headquarters",
+      "summary": "Inside one of America’s last Ku Klux Klan halls, architects, historians and residents reckon with preserving Fort Worth’s past - by Aeon Video Watch on Aeon",
+      "published": "2026-11-16T11:01:00.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Did the Apollo Guidance Computer use 60% of the ICs in 1963?",
-      "link": "https://retrocomputing.stackexchange.com/questions/12158/did-the-apollo-guidance-computer-really-use-60-of-the-worlds-ics-in-1963",
-      "summary": "",
-      "published": "2026-11-16T05:05:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Debian Becomes Unresponsive after 6.1.0-55 Kernel Update",
-      "link": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1154101",
-      "summary": "",
-      "published": "2026-11-16T04:53:06.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Stop Filming in Log",
-      "link": "https://digitalfilms.wordpress.com/2026/11/15/stop-filming-in-log/",
-      "summary": "",
-      "published": "2026-11-16T04:37:03.000Z"
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "The horse made the state",
+      "link": "https://aeon.co/essays/the-origins-of-the-state-are-not-agrarian-but-pastoralist",
+      "summary": "Civilisation wasn’t made possible by grain, but by transportation – and the conquest it enabled, from the steppe to the sea - by Lhamsuren Munkh-Erdene Read on Aeon",
+      "published": "2026-11-16T11:00:00.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
-      "source": "BBC World",
-      "title": "Mexican drug lord Miguel Ángel Félix Gallardo dies age 80",
-      "link": "https://www.bbc.co.uk/news/articles/c51k9nkwrndxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Known as the 'Boss of Bosses', he was the head of all-powerful Guadalajara Cartel in the 1980s before his arrest broke up his drug organisation.",
-      "published": "2026-11-16T03:21:56.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Australian MP 'full of gratitude' upon leaving hospital after alleged car attack",
-      "link": "https://www.bbc.co.uk/news/articles/cmpqr9j81888o?at_medium=RSS&at_campaign=rss",
-      "summary": "The MP lost both of her legs after the alleged attack outside her electorate office four weeks ago.",
-      "published": "2026-11-16T03:09:49.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Qwen4-Max",
-      "link": "https://qwen.ai/blog?id=qwen4-max",
-      "summary": "",
-      "published": "2026-11-16T02:14:44.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia scandal has raised questions over whether advanced AI chips ended up in China, despite US restrictions.",
-      "published": "2026-11-16T01:47:57.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Vulcan rocket fails during launch, dealing major blow to SpaceX competitors",
-      "link": "https://arstechnica.com/space/2026/11/vulcan-rocket-fails-during-launch-dealing-major-blow-to-spacex-competitors/",
-      "summary": "This was the first total mission failure in United Launch Alliance's 20-year history.",
-      "published": "2026-11-15T23:11:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "How the world’s fires changed while humanity hit pause",
-      "link": "https://arstechnica.com/science/2026/11/how-the-worlds-fires-changed-while-humanity-hit-pause/",
-      "summary": "COVID-19 lockdowns cut global fire activity by 12.3 percent.",
-      "published": "2026-11-15T12:07:34.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "SpaceX returned its Starship rocket on Saturday—but there's a catch",
-      "link": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
-      "summary": "It felt like stepping into the future.",
-      "published": "2026-11-15T00:40:59.000Z"
+      "source": "The Guardian",
+      "title": "Relocation of Cape Town baboons to sanctuary ignites heated protests",
+      "link": "https://www.theguardian.com/world/2026/nov/16/cape-town-baboons-relocation-protests",
+      "summary": "Demonstrators tried to block vehicle carrying the baboons, whose capture authorities say is needed to protect both primate and human The relocation of a troop of baboons in Cape Town to a wildlife sanctuary has…",
+      "published": "2026-11-16T10:19:08.000Z"
     },
     {
       "cat": "Business",
@@ -135,24 +216,6 @@
       "link": "https://www.npr.org/2026/11/14/nx-s1-6040158/these-economists-say-in-person-work-boosts-creativity-but-office-mandates-fall-short",
       "summary": "A pair economists argue in a new book that people are more creative and productive when they work together in person. But it's not enough for employers to simply order workers back to the office.",
       "published": "2026-11-14T12:40:28.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "James Webb telescope finds ice older than the star it orbits",
-      "link": "https://arstechnica.com/science/2026/11/james-webb-telescope-finds-ice-older-than-the-star-it-orbits/",
-      "summary": "Radiation and collisions reshape the planetary building materials.",
-      "published": "2026-11-14T12:15:48.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Winemakers are learning that conservation can be good for business",
-      "link": "https://arstechnica.com/science/2026/11/winemakers-are-learning-that-conservation-can-be-good-for-business/",
-      "summary": "Healthy soils, native plants, and fewer chemicals are helping vineyards adapt.",
-      "published": "2026-11-14T12:05:51.000Z"
     },
     {
       "cat": "Business",
@@ -254,15 +317,6 @@
       "published": "2026-11-11T15:10:30.000Z"
     },
     {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Decoding Ediacaran fossils",
-      "link": "https://aeon.co/videos/how-a-palaeontologist-decodes-fossils-from-the-dawn-of-complex-life",
-      "summary": "Ancient specimens reveal how animals began to move half a billion years ago – and even the first known example of ‘handedness’ - by Aeon Video Watch on Aeon",
-      "published": "2026-11-11T11:01:00.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "The Guardian",
@@ -272,24 +326,6 @@
       "published": "2026-11-10T15:39:26.000Z"
     },
     {
-      "cat": "Science",
-      "hue": 160,
-      "source": "Quanta Magazine",
-      "title": "The Case for a Bubble at Life’s Start",
-      "link": "https://www.quantamagazine.org/the-case-for-a-bubble-at-lifes-start-20261110/",
-      "summary": "Is self-enclosure life’s greatest trick? According to the lipid-first theory, a cell membrane enabled life by giving chemistry a place to gather. The post The Case for a Bubble at Life’s Start first appeared on Quanta…",
-      "published": "2026-11-10T15:08:35.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "The wholehearted life",
-      "link": "https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life",
-      "summary": "Roshi Joan Halifax is an original, generous, gritty and profound Buddhist teacher. How does she look back on her life? - by Ben Daitz Read on Aeon",
-      "published": "2026-11-10T11:00:00.000Z"
-    },
-    {
       "cat": "History",
       "hue": 30,
       "source": "Smithsonian",
@@ -297,33 +333,6 @@
       "link": "https://www.smithsonianmag.com/history/this-african-prophet-was-burned-at-the-stake-320-years-ago-today-kimpa-vita-is-celebrated-as-the-kongolese-joan-of-arc-180989820/",
       "summary": "Dona Beatriz Kimpa Vita believed herself to be possessed by the spirit of St. Anthony. The movement she led in the early 1700s promoted an Indigenous African form of the Christian faith",
       "published": "2026-11-09T12:45:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Collision of two trains in Egypt kills at least seven",
-      "link": "https://www.theguardian.com/world/2026/nov/08/egypt-two-trains-deadly-collision",
-      "summary": "President orders prompt investigation after one train derails in collision in al-Ayyat about 50km from Cairo Seven people were killed and at least 125 injured when two trains collided on Sunday south of the Egyptian…",
-      "published": "2026-11-08T17:51:17.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "How African philosophies inspired a new approach to staging film festivals in Manchester",
-      "link": "https://www.theguardian.com/news/2026/nov/08/african-philosophies-see-my-world-film-festival-manchester",
-      "summary": "See My World, an event highlighting the pan-African thought via film, poetry and dance, builds on momentum sparked by local activists and creatives African philosophies including exploring how lessons from the past can…",
-      "published": "2026-11-08T12:00:39.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Kenyan doomsday sect leader jailed for 200 years for murder of 190 children",
-      "link": "https://www.theguardian.com/world/2026/nov/06/kenyan-doomsday-sect-leader-jailed-murders-paul-mackenzie",
-      "summary": "Paul Mackenzie convicted over deaths of children and one adult after followers were ordered to starve themselves and their families The leader of a Kenyan doomsday sect has been sentenced to 200 years in prison for the…",
-      "published": "2026-11-06T15:08:43.000Z"
     },
     {
       "cat": "History",
@@ -351,15 +360,6 @@
       "link": "https://www.smithsonianmag.com/history/two-years-after-world-war-ii-ended-this-ship-brought-the-bodies-of-6251-fallen-service-members-back-home-to-america-180989740/",
       "summary": "The S.S. \"Joseph V. Connolly\" arrived in New York City on October 26, 1947. The caskets stored in its holds contained the remains of privates and three-star generals alike",
       "published": "2026-10-26T16:07:32.000Z"
-    },
-    {
-      "cat": "History",
-      "hue": 30,
-      "source": "Smithsonian",
-      "title": "Archaeologists at This Ancient Maya Metropolis in the Forest of Belize Are Debunking Long-Held Myths About the Mesoamerican Civilization",
-      "link": "https://www.smithsonianmag.com/history/archaeologists-ancient-maya-metropolist-forest-belize-debunking-long-held-myth-about-mesoamerican-civilization-180989648/",
-      "summary": "Diane and Arlen Chase have spent a good portion of their lives uncovering the once-great city of Caracol. Their groundbreaking research is rewriting everything we thought we knew about the Maya",
-      "published": "2026-10-26T10:00:00.000Z"
     }
   ],
   "failed": 0
