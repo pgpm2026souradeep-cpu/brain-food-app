@@ -1,21 +1,43 @@
 {
-  "date": "2026-11-16",
+  "date": "2026-11-17",
   "items": [
     {
-      "id": "live_0_1515y60",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “This African Prophet Was Burned at the Stake 320 Years Ago. Today, Kimpa Vita Is Celebrated as the 'Kongolese Joan of Arc'”",
-      "summary": "Dona Beatriz Kimpa Vita believed herself to be possessed by the spirit of St. Anthony. The movement she led in the early 1700s promoted an Indigenous African form of the Christian faith",
+      "id": "fb_0_rh4h4f",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read one current public-health brief.",
+      "source": {
+        "n": "NIH News",
+        "u": "https://www.nih.gov/news-events"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_1_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_2_13t7sdl",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Robo-soldier startup backed by Eric Trump misses payroll, may collapse”",
+      "summary": "Robotics startup misses payroll a year after CEO used funds for luxury home.",
       "aiSummary": false,
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/this-african-prophet-was-burned-at-the-stake-320-years-ago-today-kimpa-vita-is-celebrated-as-the-kongolese-joan-of-arc-180989820/"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/ai/2026/11/robo-soldier-startup-backed-by-eric-trump-misses-payroll-may-collapse/"
       },
       "isLive": true
     },
     {
-      "id": "fb_1_52cf02",
+      "id": "fb_3_52cf02",
       "cat": "Sports",
       "hue": 220,
       "text": "Read about a legendary rivalry or record in sports history.",
@@ -26,57 +48,29 @@
       "isLive": false
     },
     {
-      "id": "live_2_1l5px91",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “The wholehearted life”",
-      "summary": "Roshi Joan Halifax is an original, generous, gritty and profound Buddhist teacher. How does she look back on her life? - by Ben Daitz Read on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_3_5t19rl",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “Prince Harry praises war veterans on surprise visit to Ukraine”",
-      "summary": "He has been showing support for injured veterans in Ukraine and praising the country's resilience.",
-      "aiSummary": false,
-      "source": {
-        "n": "BBC World",
-        "u": "https://www.bbc.co.uk/news/articles/c60evn992jq8o?at_medium=RSS&at_campaign=rss"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_4_12a2jb0",
+      "id": "live_4_11okrn8",
       "cat": "Science",
       "hue": 160,
-      "text": "Read: “How a Metabolic Spark Could Have Jump-Started Life”",
-      "summary": "Energetic pathways that make and break complex molecules are critical to all life. It’s even possible that these self-sustaining cycles could have been key at life’s beginning. The post How a Metabolic Spark Could Have…",
+      "text": "Read: “A New Era for the Dawn of Life”",
+      "summary": "Creative, interdisciplinary, and bold, the study of the origins of life has entered a new age. Welcome to Quanta Magazine’s special series on the origins of life. The post A New Era for the Dawn of Life first appeared…",
       "aiSummary": false,
       "source": {
         "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/"
+        "u": "https://www.quantamagazine.org/a-new-era-for-the-dawn-of-life-20261112/"
       },
       "isLive": true
     },
     {
-      "id": "live_5_1x3tuoj",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Universal XSS in uBlock Origin from website-driven element picker”",
-      "summary": "",
-      "aiSummary": false,
+      "id": "fb_5_1ny0hiq",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Read one Ars Technica piece tagged AI.",
       "source": {
-        "n": "Hacker News",
-        "u": "https://iter.ca/post/ubo-uxss/"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/ai/"
       },
-      "isLive": true
+      "isLive": false
     }
   ],
-  "fetchedAt": "2026-11-16T02:56:43.590Z"
+  "fetchedAt": "2026-11-17T03:21:16.716Z"
 }
