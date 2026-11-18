@@ -1,54 +1,21 @@
 {
-  "date": "2026-11-17",
+  "date": "2026-11-18",
   "items": [
     {
-      "id": "fb_0_rh4h4f",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read one current public-health brief.",
-      "source": {
-        "n": "NIH News",
-        "u": "https://www.nih.gov/news-events"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_1_est6y2",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_2_13t7sdl",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Robo-soldier startup backed by Eric Trump misses payroll, may collapse”",
-      "summary": "Robotics startup misses payroll a year after CEO used funds for luxury home.",
+      "id": "live_0_4d0aym",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “The last klavern”",
+      "summary": "Inside one of America’s last Ku Klux Klan halls, architects, historians and residents reckon with preserving Fort Worth’s past - by Aeon Video Watch on Aeon",
       "aiSummary": false,
       "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/ai/2026/11/robo-soldier-startup-backed-by-eric-trump-misses-payroll-may-collapse/"
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/how-a-texas-community-chose-to-transform-a-former-klan-headquarters"
       },
       "isLive": true
     },
     {
-      "id": "fb_3_52cf02",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read about a legendary rivalry or record in sports history.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_4_11okrn8",
+      "id": "live_1_11okrn8",
       "cat": "Science",
       "hue": 160,
       "text": "Read: “A New Era for the Dawn of Life”",
@@ -61,7 +28,31 @@
       "isLive": true
     },
     {
-      "id": "fb_5_1ny0hiq",
+      "id": "live_2_1xr931i",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “Nvidia board says it does not intend to reinstate Jensen Huang as CEO”",
+      "summary": "The former Nvidia CEO said he would be \"honored\" to return if the board allowed. But the board says it has no intention of reinstating him.",
+      "aiSummary": false,
+      "source": {
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/11/17/nx-s1-6044213/jensen-huang-nvidia-congress"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_3_1pesh10",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
+      "source": {
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_4_1ny0hiq",
       "cat": "AI",
       "hue": 265,
       "text": "Read one Ars Technica piece tagged AI.",
@@ -70,7 +61,18 @@
         "u": "https://arstechnica.com/ai/"
       },
       "isLive": false
+    },
+    {
+      "id": "fb_5_11fzkfo",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Learn one director's signature style and why critics keep talking about it.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
     }
   ],
-  "fetchedAt": "2026-11-17T03:21:16.716Z"
+  "fetchedAt": "2026-11-18T03:00:05.774Z"
 }
