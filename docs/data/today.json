@@ -1,78 +1,80 @@
 {
-  "date": "2026-11-18",
+  "date": "2026-11-19",
   "items": [
     {
-      "id": "live_0_4d0aym",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “The last klavern”",
-      "summary": "Inside one of America’s last Ku Klux Klan halls, architects, historians and residents reckon with preserving Fort Worth’s past - by Aeon Video Watch on Aeon",
+      "id": "live_0_1caw4ja",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “A New Breed of Homesteader Is Turning the Abandoned Shacks of a Previous Era Into a Community in the Desolation of California's Wonder Valley”",
+      "summary": "The state once sold tracts of this arid landscape dirt cheap, but living there proved too hard without modern conveniences. It isn't as inexpensive anymore, but people are giving the region another go",
       "aiSummary": false,
       "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/videos/how-a-texas-community-chose-to-transform-a-former-klan-headquarters"
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/new-breed-homsteader-turning-abandoned-shacks-previous-era-conmunity-desolation-california-180989840/"
       },
       "isLive": true
     },
     {
-      "id": "live_1_11okrn8",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “A New Era for the Dawn of Life”",
-      "summary": "Creative, interdisciplinary, and bold, the study of the origins of life has entered a new age. Welcome to Quanta Magazine’s special series on the origins of life. The post A New Era for the Dawn of Life first appeared…",
-      "aiSummary": false,
+      "id": "fb_1_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
       "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/a-new-era-for-the-dawn-of-life-20261112/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_2_1xr931i",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “Nvidia board says it does not intend to reinstate Jensen Huang as CEO”",
-      "summary": "The former Nvidia CEO said he would be \"honored\" to return if the board allowed. But the board says it has no intention of reinstating him.",
-      "aiSummary": false,
-      "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/11/17/nx-s1-6044213/jensen-huang-nvidia-congress"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_3_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
       },
       "isLive": false
     },
     {
-      "id": "fb_4_1ny0hiq",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one Ars Technica piece tagged AI.",
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/ai/"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_5_11fzkfo",
+      "id": "fb_2_4b6g1y",
       "cat": "Movies",
       "hue": 5,
-      "text": "Learn one director's signature style and why critics keep talking about it.",
+      "text": "Read one in-depth review of a classic film you haven't seen.",
       "source": {
         "n": "RogerEbert.com",
         "u": "https://www.rogerebert.com"
       },
       "isLive": false
+    },
+    {
+      "id": "live_3_hhv3mi",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “Can Network Science Transform Health and Nutrition?”",
+      "summary": "Albert-László Barabási explains how the same organizing principles shape everything from the internet to the cell, and how mapping the networks inside our bodies could change how we treat disease and think about food.…",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/can-network-science-transform-health-and-nutrition-20261112/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_4_gv5g31",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “Karl Kani dressed hip-hop royalty for decades. Now he's telling his own story”",
+      "summary": "On NPR's Morning Edition, fashion designer Karl Kani talks about his new memoir, dressing some of hip-hop's biggest stars and why skinny jeans aren't for everyone.",
+      "aiSummary": false,
+      "source": {
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/11/18/g-s1-154227/karl-kani-a-life-by-design"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_5_p0o3zr",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Fugitive imagination”",
+      "summary": "Wherever people are confined, displaced, silenced or made disposable, fugitive forms of knowledge and imagination emerge - by Shahram Khosravi Read on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/essays/those-forced-to-cross-borders-are-imagining-a-radical-new-world"
+      },
+      "isLive": true
     }
   ],
-  "fetchedAt": "2026-11-18T03:00:05.774Z"
+  "fetchedAt": "2026-11-19T01:23:25.944Z"
 }
