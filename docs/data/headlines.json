@@ -1,6 +1,60 @@
 {
-  "fetchedAt": "2026-11-19T01:23:25.944Z",
+  "fetchedAt": "2026-11-19T09:01:51.408Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "15M web servers on one VM – smoltcp, DPDK, AF_XDP",
+      "link": "https://kapteko.com/15-million-webservers/",
+      "summary": "",
+      "published": "2026-11-19T05:56:36.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Ruby2ßhell: Pre-authentication RCE on stock Rails",
+      "link": "https://verialabs.com/ruby2shell/",
+      "summary": "",
+      "published": "2026-11-19T05:09:11.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "This is a remarkable diplomatic moment for China's Xi - but it comes with pitfalls",
+      "link": "https://www.bbc.co.uk/news/articles/cr9d75we51j1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The meeting comes with challenges as there are things Xi does not appear keen to discuss with Putin and Trump.",
+      "published": "2026-11-19T04:42:52.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "One in four women globally unable to refuse sex within marriage, says UN",
+      "link": "https://www.theguardian.com/global-development/2026/nov/19/women-girls-rights-rape-sexual-violence-africa-marriage-unfpa",
+      "summary": "Almost half of women in west and central Africa cannot withhold consent, with girls worst affected, UNFPA finds One in four women around the world have no power of consent if their husband or partner demands sex,…",
+      "published": "2026-11-19T04:00:16.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Anthropic valued at $1.5 trillion ahead of AI giant's stock market debut",
+      "link": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The company behind the Claude chatbot will become one of the most valuable firms in the world.",
+      "published": "2026-11-19T02:20:15.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Unreal Tournament 2004 in the Browser",
+      "link": "https://ut2004.dev/",
+      "summary": "",
+      "published": "2026-11-19T01:29:29.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -20,15 +74,6 @@
       "published": "2026-11-19T00:29:45.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Fable: Written, painted and directed by Claude Fable 5.2",
-      "link": "https://claudia.gallery/fable/",
-      "summary": "",
-      "published": "2026-11-19T00:18:18.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -45,33 +90,6 @@
       "link": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/",
       "summary": "",
       "published": "2026-11-18T23:53:49.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Multiple vulnerabilities in Regexp and String case conversion",
-      "link": "https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/",
-      "summary": "",
-      "published": "2026-11-18T23:52:50.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Software companies are trying to kill home computing?",
-      "link": "https://lateblt.livejournal.com/526188.html",
-      "summary": "",
-      "published": "2026-11-18T23:49:18.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Claude-maker Anthropic poised for more than $1.4tn stock market debut",
-      "link": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Anthropic started just five years ago an is now one of the biggest names in artificial intelligence.",
-      "published": "2026-11-18T23:44:27.000Z"
     },
     {
       "cat": "Tech",
@@ -144,15 +162,6 @@
       "link": "https://www.bbc.co.uk/news/videos/c8p3vw4q6nzzo?at_medium=RSS&at_campaign=rss",
       "summary": "Watch: The BBC's Jonathan Beale joins Ukrainian forces taking the battle below ground and out of sight of Russian drones.",
       "published": "2026-11-18T17:00:40.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "'The drones don't fly here' - BBC reports from Ukraine's new front line",
-      "link": "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukrainian forces are fighting Russian troops in an old Soviet tunnel in the Kharkiv region.",
-      "published": "2026-11-18T17:00:04.000Z"
     },
     {
       "cat": "Science",
@@ -315,15 +324,6 @@
       "link": "https://aeon.co/essays/the-origins-of-the-state-are-not-agrarian-but-pastoralist",
       "summary": "Civilisation wasn’t made possible by grain, but by transportation – and the conquest it enabled, from the steppe to the sea - by Lhamsuren Munkh-Erdene Read on Aeon",
       "published": "2026-11-16T11:00:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Relocation of Cape Town baboons to sanctuary ignites heated protests",
-      "link": "https://www.theguardian.com/world/2026/nov/16/cape-town-baboons-relocation-protests",
-      "summary": "Demonstrators tried to block vehicle carrying the baboons, whose capture authorities say is needed to protect both primate and human The relocation of a troop of baboons in Cape Town to a wildlife sanctuary has…",
-      "published": "2026-11-16T10:19:08.000Z"
     },
     {
       "cat": "Curiosity",
