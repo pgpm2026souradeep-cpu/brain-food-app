@@ -1,23 +1,77 @@
 {
-  "fetchedAt": "2026-11-20T00:47:28.216Z",
+  "fetchedAt": "2026-11-20T07:58:01.600Z",
   "items": [
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "'I tell my son it's just fireworks': People inside besieged Yemeni city speak to BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cx7v2d8q879eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Orla Guerin speaks to seven people trapped in Taiz by the Houthis who reveal what life is like under siege.",
-      "published": "2026-11-20T00:13:21.000Z"
+      "title": "UK and EU to agree youth mobility scheme, BBC understands",
+      "link": "https://www.bbc.co.uk/news/articles/c623j4kpg94go?at_medium=RSS&at_campaign=rss",
+      "summary": "The scheme is expected to be approved at Friday's UK-EU summit, with new deals on food trade and carbon emissions also on the table.",
+      "published": "2026-11-20T07:14:46.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
-      "link": "https://git-aarvin.github.io/mei/",
+      "title": "\"I can tell you wrote this yourself\"",
+      "link": "https://em-online.bearblog.dev/i-can-tell-you-wrote-this-yourself/",
       "summary": "",
-      "published": "2026-11-19T23:35:35.000Z"
+      "published": "2026-11-20T07:13:21.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Former YC President: \"Stop!”",
+      "link": "https://geoffralston.substack.com/p/stop",
+      "summary": "",
+      "published": "2026-11-20T06:43:08.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Jujutsu Primer",
+      "link": "https://ethanlowman.com/posts/jj-primer/",
+      "summary": "",
+      "published": "2026-11-20T05:46:01.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Google is pushing OEMs against GrapheneOS and bootloader unlocking",
+      "link": "https://grapheneos.social/@GrapheneOS/117645038299496084",
+      "summary": "",
+      "published": "2026-11-20T05:21:02.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "FFmpeg 9.1 'Gauss'",
+      "link": "https://ffmpeg.org/download.html#release_9.1",
+      "summary": "",
+      "published": "2026-11-20T04:02:39.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Europe ready for talks with Russia on ending war in Ukraine, leaders say",
+      "link": "https://www.bbc.co.uk/news/articles/ckzd9nln5e6go?at_medium=RSS&at_campaign=rss",
+      "summary": "European allies of Ukraine say they have a \"united\" negotiating position at a summit in Berlin.",
+      "published": "2026-11-20T00:50:24.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "'I tell my son it's just fireworks': Life inside Yemeni city besieged by Houthis",
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2d8q879eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Orla Guerin speaks to seven people trapped in the key city of Taiz, cut off from the outside world for weeks.",
+      "published": "2026-11-20T00:13:21.000Z"
     },
     {
       "cat": "World",
@@ -31,38 +85,11 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "RegExr: Temporarily Offline",
-      "link": "https://regexr.com/",
-      "summary": "",
-      "published": "2026-11-19T22:27:07.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "Amazon fights the Delivery Protection Act with homepage banner, in-app pop-up",
       "link": "https://arstechnica.com/tech-policy/2026/11/amazon-takes-its-fight-against-nyc-delivery-bill-to-shoppers-with-in-app-pop-up/",
       "summary": "Amazon now uses its shopping platform for political purposes.",
       "published": "2026-11-19T22:16:37.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Synology Security Advisory",
-      "link": "https://www.synology.com/en-uk/security/advisory/Synology_SA_26_21",
-      "summary": "",
-      "published": "2026-11-19T22:13:40.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Europe ready for talks with Russia on ending war in Ukraine, leaders say",
-      "link": "https://www.bbc.co.uk/news/articles/ckzd9nln5e6go?at_medium=RSS&at_campaign=rss",
-      "summary": "European allies of Ukraine say they have a \"united\" negotiating position at a summit in Berlin.",
-      "published": "2026-11-19T21:21:43.000Z"
     },
     {
       "cat": "Business",
@@ -81,15 +108,6 @@
       "link": "https://arstechnica.com/health/2026/11/maha-pac-spent-more-on-steak-luxury-club-than-candidates-report-shows/",
       "summary": "Expert called MAHA's spending \"pretty unusual\" for a PAC.",
       "published": "2026-11-19T21:19:12.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Rebuilding my local voice assistant pipeline",
-      "link": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline",
-      "summary": "",
-      "published": "2026-11-19T20:57:14.000Z"
     },
     {
       "cat": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://arstechnica.com/space/2026/11/google-turns-to-blue-origin-for-a-rocket-but-its-long-term-problem-remains/",
       "summary": "\"Project Suncatcher is a long-term moonshot.\"",
       "published": "2026-11-19T19:52:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]",
-      "link": "https://www.youtube.com/watch?v=lwfewYL7X0o",
-      "summary": "",
-      "published": "2026-11-19T18:47:16.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Trump, Putin and Xi release 'peace declaration' after historic meeting",
-      "link": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o?at_medium=RSS&at_campaign=rss",
-      "summary": "While the presidents have previously met for one-on-one meetings, this is their first trilateral discussion.",
-      "published": "2026-11-19T17:38:22.000Z"
     },
     {
       "cat": "Business",
