@@ -1,24 +1,24 @@
 {
-  "date": "2026-11-19",
+  "date": "2026-11-20",
   "items": [
     {
-      "id": "live_0_1caw4ja",
+      "id": "live_0_1otclgb",
       "cat": "History",
       "hue": 30,
-      "text": "Read: “A New Breed of Homesteader Is Turning the Abandoned Shacks of a Previous Era Into a Community in the Desolation of California's Wonder Valley”",
-      "summary": "The state once sold tracts of this arid landscape dirt cheap, but living there proved too hard without modern conveniences. It isn't as inexpensive anymore, but people are giving the region another go",
+      "text": "Read: “Why Are All 37 of the Picture Frames in This Exhibition Empty? The Frames Themselves Are the Stars of the Show”",
+      "summary": "A new display at the Art Gallery of Ontario presents a rich array of empty frames, putting the spotlight on the overlooked artisanship that goes into these protective and decorative objects",
       "aiSummary": false,
       "source": {
         "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/new-breed-homsteader-turning-abandoned-shacks-previous-era-conmunity-desolation-california-180989840/"
+        "u": "https://www.smithsonianmag.com/history/why-are-all-37-of-the-picture-frames-in-this-exhibition-empty-the-frames-themselves-are-the-stars-of-the-show-180989860/"
       },
       "isLive": true
     },
     {
-      "id": "fb_1_1aqqjjn",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
+      "id": "fb_1_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
       "source": {
         "n": "Wikipedia",
         "u": "https://en.wikipedia.org"
@@ -26,7 +26,42 @@
       "isLive": false
     },
     {
-      "id": "fb_2_4b6g1y",
+      "id": "fb_2_52cf02",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read about a legendary rivalry or record in sports history.",
+      "source": {
+        "n": "ESPN",
+        "u": "https://www.espn.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_3_1vbn93x",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_4_1e1u9lt",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Synology Security Advisory”",
+      "summary": "",
+      "aiSummary": false,
+      "source": {
+        "n": "Hacker News",
+        "u": "https://www.synology.com/en-uk/security/advisory/Synology_SA_26_21"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_5_4b6g1y",
       "cat": "Movies",
       "hue": 5,
       "text": "Read one in-depth review of a classic film you haven't seen.",
@@ -35,46 +70,7 @@
         "u": "https://www.rogerebert.com"
       },
       "isLive": false
-    },
-    {
-      "id": "live_3_hhv3mi",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “Can Network Science Transform Health and Nutrition?”",
-      "summary": "Albert-László Barabási explains how the same organizing principles shape everything from the internet to the cell, and how mapping the networks inside our bodies could change how we treat disease and think about food.…",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/can-network-science-transform-health-and-nutrition-20261112/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_4_gv5g31",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “Karl Kani dressed hip-hop royalty for decades. Now he's telling his own story”",
-      "summary": "On NPR's Morning Edition, fashion designer Karl Kani talks about his new memoir, dressing some of hip-hop's biggest stars and why skinny jeans aren't for everyone.",
-      "aiSummary": false,
-      "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/11/18/g-s1-154227/karl-kani-a-life-by-design"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_5_p0o3zr",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Fugitive imagination”",
-      "summary": "Wherever people are confined, displaced, silenced or made disposable, fugitive forms of knowledge and imagination emerge - by Shahram Khosravi Read on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/those-forced-to-cross-borders-are-imagining-a-radical-new-world"
-      },
-      "isLive": true
     }
   ],
-  "fetchedAt": "2026-11-19T01:23:25.944Z"
+  "fetchedAt": "2026-11-20T00:47:28.216Z"
 }
