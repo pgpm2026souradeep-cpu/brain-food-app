@@ -1,6 +1,33 @@
 {
-  "fetchedAt": "2026-11-20T22:54:35.541Z",
+  "fetchedAt": "2026-11-21T03:41:30.854Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss",
+      "summary": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow.",
+      "published": "2026-11-21T02:09:46.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "In a year of AI solving maths problems, Anthropic may have just solved the biggest",
+      "link": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
+      "summary": "A mathematician at Anthropic says he used an AI to prove the famed Riemann hypothesis, though verification will take some time.",
+      "published": "2026-11-20T23:08:57.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Tech stock sell-off drags markets down as Anthropic shares slide",
+      "link": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory.",
+      "published": "2026-11-20T22:42:47.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -19,16 +46,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/11/fcc-orders-california-to-stop-enforcing-phone-service-rules-against-att/",
       "summary": "According to a report from Ars Techn",
       "published": "2026-11-20T22:28:24.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-      "link": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
-      "summary": "The \"Hungry Butler Effect\"",
-      "published": "2026-11-20T22:18:20.000Z",
       "aiSummary": true
     },
     {
@@ -60,15 +77,6 @@
       "published": "2026-11-20T21:58:29.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
-      "link": "https://www.bbc.co.uk/news/articles/cmde1lj4yjxno?at_medium=RSS&at_campaign=rss",
-      "summary": "The Russian embassy in Denmark has denied the allegation, which has led to Russia's defence attaché being expelled.",
-      "published": "2026-11-20T21:57:07.000Z"
-    },
-    {
       "cat": "Tech",
       "hue": 205,
       "source": "Ars Technica",
@@ -76,15 +84,6 @@
       "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
       "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
       "published": "2026-11-20T21:47:10.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "A few hours ago Google DeepMind created a math horizon repo",
-      "link": "https://github.com/google-deepmind/math-horizon",
-      "summary": "",
-      "published": "2026-11-20T21:42:21.000Z"
     },
     {
       "cat": "Business",
@@ -105,42 +104,6 @@
       "published": "2026-11-20T20:59:08.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Nvidia accounting under SEC investigation, sources say",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-25-trillion-rout-as-sec-probe-reportedly-investigates-its-accounting-194945274.html",
-      "summary": "",
-      "published": "2026-11-20T20:22:41.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: OpenComputer – an open source alternative to Devin",
-      "link": "https://github.com/diggerhq/opencomputer",
-      "summary": "",
-      "published": "2026-11-20T20:19:56.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Inkling 2 Mini",
-      "link": "https://thinkingmachines.ai/news/inkling-2-mini/",
-      "summary": "",
-      "published": "2026-11-20T20:12:19.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Gérard Depardieu and French author investigated over sexual allegations",
-      "link": "https://www.bbc.co.uk/news/articles/c9ly43pj10mvo?at_medium=RSS&at_campaign=rss",
-      "summary": "A judicial investigation was launched after a complaint was filed last year over \"allegations of a sexual nature\".",
-      "published": "2026-11-20T19:45:20.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
@@ -148,15 +111,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
       "summary": "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme.",
       "published": "2026-11-20T17:49:48.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss",
-      "summary": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow.",
-      "published": "2026-11-20T16:54:29.000Z"
     },
     {
       "cat": "Science",
@@ -366,5 +320,5 @@
       "published": "2026-11-12T16:20:28.000Z"
     }
   ],
-  "failed": 0
+  "failed": 1
 }

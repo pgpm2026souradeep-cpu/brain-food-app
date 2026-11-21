@@ -1,32 +1,45 @@
 {
-  "date": "2026-11-20",
+  "date": "2026-11-21",
   "items": [
     {
-      "id": "live_0_1otclgb",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “Why Are All 37 of the Picture Frames in This Exhibition Empty? The Frames Themselves Are the Stars of the Show”",
-      "summary": "A new display at the Art Gallery of Ontario presents a rich array of empty frames, putting the spotlight on the overlooked artisanship that goes into these protective and decorative objects",
+      "id": "live_0_1mbxbc4",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Google rolls out new search homepage with AI chat history and no search button”",
+      "summary": "Google search is making it even easier to access AI tools on the search page.",
       "aiSummary": false,
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/why-are-all-37-of-the-picture-frames-in-this-exhibition-empty-the-frames-themselves-are-the-stars-of-the-show-180989860/"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/"
       },
       "isLive": true
     },
     {
-      "id": "fb_1_est6y2",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "id": "live_1_1caw4ja",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “A New Breed of Homesteader Is Turning the Abandoned Shacks of a Previous Era Into a Community in the Desolation of California's Wonder Valley”",
+      "summary": "The state once sold tracts of this arid landscape dirt cheap, but living there proved too hard without modern conveniences. It isn't as inexpensive anymore, but people are giving the region another go",
+      "aiSummary": false,
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/new-breed-homsteader-turning-abandoned-shacks-previous-era-conmunity-desolation-california-180989840/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_2_4b6g1y",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
       },
       "isLive": false
     },
     {
-      "id": "fb_2_52cf02",
+      "id": "fb_3_52cf02",
       "cat": "Sports",
       "hue": 220,
       "text": "Read about a legendary rivalry or record in sports history.",
@@ -37,40 +50,29 @@
       "isLive": false
     },
     {
-      "id": "fb_3_1vbn93x",
+      "id": "fb_4_zgdio6",
       "cat": "AI",
       "hue": 265,
-      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "The Batch",
+        "u": "https://www.deeplearning.ai/the-batch/"
       },
       "isLive": false
     },
     {
-      "id": "live_4_1e1u9lt",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Synology Security Advisory”",
-      "summary": "",
+      "id": "live_5_1cifw4",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “S&P 500 sinks 3.7% and the Nasdaq composite goes negative for the year”",
+      "summary": "AI stocks have hefty market values and have a much bigger impact on the market's direction. They were responsible for Wall Street's big gains this year and are now behind the big slide for the market.",
       "aiSummary": false,
       "source": {
-        "n": "Hacker News",
-        "u": "https://www.synology.com/en-uk/security/advisory/Synology_SA_26_21"
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative"
       },
       "isLive": true
-    },
-    {
-      "id": "fb_5_4b6g1y",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
-      "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
-      },
-      "isLive": false
     }
   ],
-  "fetchedAt": "2026-11-20T00:47:28.216Z"
+  "fetchedAt": "2026-11-21T03:41:30.854Z"
 }
