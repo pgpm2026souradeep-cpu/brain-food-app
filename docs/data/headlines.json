@@ -1,23 +1,95 @@
 {
-  "fetchedAt": "2026-11-21T03:41:30.854Z",
+  "fetchedAt": "2026-11-21T11:58:04.081Z",
   "items": [
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss",
-      "summary": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow.",
-      "published": "2026-11-21T02:09:46.000Z"
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Invalidity of the Alpoge Proposed Proof of the Riemann Hypothesis",
+      "link": "https://philarchive.org/rec/NIEIOT-2",
+      "summary": "",
+      "published": "2026-11-21T11:30:33.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "FBI reportedly investigating apparent hack of its criminal database",
+      "link": "https://www.bbc.com/news/articles/cvze7de86pk3o",
+      "summary": "",
+      "published": "2026-11-21T10:33:57.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Anthropic says it will put humanity first. Will its IPO change that?",
+      "link": "https://www.npr.org/2026/11/21/nx-s1-6048678/anthropic-ipo-mission-ai-safety",
+      "summary": "Critics say now that the AI giant is a public company, its commitment to put safety ahead of commercial success will be tested.",
+      "published": "2026-11-21T10:00:00.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "The AI boom had a really bad week — and it's raising loud alarms",
+      "link": "https://www.npr.org/2026/11/21/nx-s1-6048729/ai-stock-markets-anthropic-nvidia",
+      "summary": "AI stocks — and the broader markets — got pummeled this week, raising major concerns about the financial system and the wider economy. Here's what to know.",
+      "published": "2026-11-21T10:00:00.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "In a year of AI solving maths problems, Anthropic may have just solved the biggest",
-      "link": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
-      "summary": "A mathematician at Anthropic says he used an AI to prove the famed Riemann hypothesis, though verification will take some time.",
-      "published": "2026-11-20T23:08:57.000Z"
+      "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
+      "summary": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
+      "published": "2026-11-21T09:52:11.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "FBI reportedly investigating apparent hack of its criminal database",
+      "link": "https://www.bbc.co.uk/news/articles/cvze7de86pk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The National Crime Information Center database is used by federal and local law enforcement to share information.",
+      "published": "2026-11-21T09:34:20.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "RCE in Gnupg",
+      "link": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
+      "summary": "",
+      "published": "2026-11-21T08:32:58.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Exascale fusion simulation team named finalist for 2026 Gordon Bell Prize",
+      "link": "https://www.alcf.anl.gov/news/exascale-fusion-simulation-team-named-finalist-2026-gordon-bell-prize",
+      "summary": "",
+      "published": "2026-11-21T08:32:34.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Zelensky says Putin is a 'killer' after Trump calls Russian leader a friend",
+      "link": "https://www.bbc.co.uk/news/articles/cxnv4zvmdy0jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Earlier this week, Trump greeted Putin ahead of a meeting in China and said the pair have a \"great relationship\".",
+      "published": "2026-11-21T08:10:25.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Surprisingly Adorable Insect Portraits",
+      "link": "https://amateurphotographer.com/latest/these-astonishing-insect-portraits-reveal-a-hidden-world-you-never-knew-existed/",
+      "summary": "",
+      "published": "2026-11-21T06:44:14.000Z"
     },
     {
       "cat": "World",
@@ -104,15 +176,6 @@
       "published": "2026-11-20T20:59:08.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "UK to explore even closer ties with EU after agreeing deal, says Burnham",
-      "link": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme.",
-      "published": "2026-11-20T17:49:48.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -140,15 +203,6 @@
       "published": "2026-11-20T12:00:00.000Z"
     },
     {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Critics are worried about Anthropic's influence after first day of public trading",
-      "link": "https://www.npr.org/2026/11/20/nx-s1-6047539/critics-are-worried-about-anthropics-influence-after-first-day-of-public-trading",
-      "summary": "Anthropic's initial public offering was a success for shareholders, including its founders. But there were also protests about whether the company can be a responsible steward of AI technology.",
-      "published": "2026-11-20T11:37:31.000Z"
-    },
-    {
       "cat": "Curiosity",
       "hue": 280,
       "source": "Aeon",
@@ -156,15 +210,6 @@
       "link": "https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family",
       "summary": "Many Irish families believed they descended from selkies. Their stories reveal the violence and grief in our kinship with nature - by Jordan Lee Borgman Read on Aeon",
       "published": "2026-11-20T11:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "How exactly did Trump get so rich on crypto? We explain",
-      "link": "https://www.npr.org/2026/11/20/nx-s1-6038969/trump-crypto-profits-corruption-meme-coin-world-liberty-explainer",
-      "summary": "President Trump has made billions of dollars in his second term — most of it in cryptocurrencies. Democrats are vowing to probe his businesses as they gear up to take over Congress next year.",
-      "published": "2026-11-20T10:00:00.000Z"
     },
     {
       "cat": "World",
@@ -320,5 +365,5 @@
       "published": "2026-11-12T16:20:28.000Z"
     }
   ],
-  "failed": 1
+  "failed": 0
 }
