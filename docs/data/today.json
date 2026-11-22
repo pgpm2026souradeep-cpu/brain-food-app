@@ -1,34 +1,8 @@
 {
-  "date": "2026-11-21",
+  "date": "2026-11-22",
   "items": [
     {
-      "id": "live_0_1mbxbc4",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Google rolls out new search homepage with AI chat history and no search button”",
-      "summary": "Google search is making it even easier to access AI tools on the search page.",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_1_1caw4ja",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “A New Breed of Homesteader Is Turning the Abandoned Shacks of a Previous Era Into a Community in the Desolation of California's Wonder Valley”",
-      "summary": "The state once sold tracts of this arid landscape dirt cheap, but living there proved too hard without modern conveniences. It isn't as inexpensive anymore, but people are giving the region another go",
-      "aiSummary": false,
-      "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/new-breed-homsteader-turning-abandoned-shacks-previous-era-conmunity-desolation-california-180989840/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_2_4b6g1y",
+      "id": "fb_0_4b6g1y",
       "cat": "Movies",
       "hue": 5,
       "text": "Read one in-depth review of a classic film you haven't seen.",
@@ -39,40 +13,68 @@
       "isLive": false
     },
     {
-      "id": "fb_3_52cf02",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read about a legendary rivalry or record in sports history.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_4_zgdio6",
+      "id": "fb_1_1ny0hiq",
       "cat": "AI",
       "hue": 265,
-      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
+      "text": "Read one Ars Technica piece tagged AI.",
       "source": {
-        "n": "The Batch",
-        "u": "https://www.deeplearning.ai/the-batch/"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/ai/"
       },
       "isLive": false
     },
     {
-      "id": "live_5_1cifw4",
+      "id": "live_2_1d7xl3i",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “One in four women globally unable to refuse sex within marriage, says UN”",
+      "summary": "Almost half of women in west and central Africa cannot withhold consent, with girls worst affected, UNFPA finds One in four women around the world have no power of consent if their husband or partner demands sex,…",
+      "aiSummary": false,
+      "source": {
+        "n": "The Guardian",
+        "u": "https://www.theguardian.com/global-development/2026/nov/19/women-girls-rights-rape-sexual-violence-africa-marriage-unfpa"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_3_mt6ogw",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Wunderkammer”",
+      "summary": "Nautilus shells, automata and unicorn horns – the eclectic collections that embodied early modern Europe’s expanding world - by Aeon Video Watch on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/how-curiosity-cabinets-paved-the-way-for-modern-museums"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_4_p67bt0",
       "cat": "Business",
       "hue": 80,
-      "text": "Read: “S&P 500 sinks 3.7% and the Nasdaq composite goes negative for the year”",
-      "summary": "AI stocks have hefty market values and have a much bigger impact on the market's direction. They were responsible for Wall Street's big gains this year and are now behind the big slide for the market.",
+      "text": "Read: “Trump's impact on an Ohio steel plant”",
+      "summary": "The giant steel plant in Middletown, Ohio planned to switch away from using coke, a refined form of coal. The switch would have cut hazardous air pollution -- and greenhouse gas emissions. But that plan has changed…",
       "aiSummary": false,
       "source": {
         "n": "NPR Business",
-        "u": "https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative"
+        "u": "https://www.npr.org/2026/11/20/nx-s1-5860971/trumps-impact-on-ohio-steel-plant"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_5_hhv3mi",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “Can Network Science Transform Health and Nutrition?”",
+      "summary": "Albert-László Barabási explains how the same organizing principles shape everything from the internet to the cell, and how mapping the networks inside our bodies could change how we treat disease and think about food.…",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/can-network-science-transform-health-and-nutrition-20261112/"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-11-21T03:41:30.854Z"
+  "fetchedAt": "2026-11-22T04:33:32.799Z"
 }
