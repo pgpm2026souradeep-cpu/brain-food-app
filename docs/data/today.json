@@ -1,19 +1,8 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "items": [
     {
-      "id": "fb_0_4b6g1y",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
-      "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_1_1ny0hiq",
+      "id": "fb_0_1ny0hiq",
       "cat": "AI",
       "hue": 265,
       "text": "Read one Ars Technica piece tagged AI.",
@@ -24,33 +13,7 @@
       "isLive": false
     },
     {
-      "id": "live_2_1d7xl3i",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “One in four women globally unable to refuse sex within marriage, says UN”",
-      "summary": "Almost half of women in west and central Africa cannot withhold consent, with girls worst affected, UNFPA finds One in four women around the world have no power of consent if their husband or partner demands sex,…",
-      "aiSummary": false,
-      "source": {
-        "n": "The Guardian",
-        "u": "https://www.theguardian.com/global-development/2026/nov/19/women-girls-rights-rape-sexual-violence-africa-marriage-unfpa"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_3_mt6ogw",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Wunderkammer”",
-      "summary": "Nautilus shells, automata and unicorn horns – the eclectic collections that embodied early modern Europe’s expanding world - by Aeon Video Watch on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/videos/how-curiosity-cabinets-paved-the-way-for-modern-museums"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_4_p67bt0",
+      "id": "live_1_p67bt0",
       "cat": "Business",
       "hue": 80,
       "text": "Read: “Trump's impact on an Ohio steel plant”",
@@ -63,18 +26,53 @@
       "isLive": true
     },
     {
-      "id": "live_5_hhv3mi",
+      "id": "live_2_1lebff7",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Dreams of birds”",
+      "summary": "When bird populations decline, certain songs may be lost forever. One physicist’s mission is to revive lost melodies - by Aeon Video Watch on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/a-physicists-audacious-plan-to-teach-birds-long-lost-songs"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_3_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_4_1e2ck9g",
       "cat": "Science",
       "hue": 160,
-      "text": "Read: “Can Network Science Transform Health and Nutrition?”",
-      "summary": "Albert-László Barabási explains how the same organizing principles shape everything from the internet to the cell, and how mapping the networks inside our bodies could change how we treat disease and think about food.…",
+      "text": "Read: “How M.C. Escher’s Art Creates Bizarre Mathematical Worlds”",
+      "summary": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical…",
       "aiSummary": false,
       "source": {
         "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/can-network-science-transform-health-and-nutrition-20261112/"
+        "u": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/"
       },
       "isLive": true
+    },
+    {
+      "id": "fb_5_4b6g1y",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
     }
   ],
-  "fetchedAt": "2026-11-22T04:33:32.799Z"
+  "fetchedAt": "2026-11-23T01:00:19.523Z"
 }
