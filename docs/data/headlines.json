@@ -1,95 +1,203 @@
 {
-  "fetchedAt": "2026-11-23T08:50:35.409Z",
+  "fetchedAt": "2026-11-23T20:47:44.828Z",
   "items": [
     {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Russia will launch a routine ISS supply mission tomorrow—apparently, it's a big secret",
+      "link": "https://arstechnica.com/space/2026/11/russia-will-launch-a-routine-iss-supply-mission-tomorrow-apparently-its-a-big-secret/",
+      "summary": "\"I would ask you to please reach out to Roscosmos directly.\"",
+      "published": "2026-11-23T20:34:51.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Congress shreds Nvidia's 'outrageous' return of Huang: 'Failure of character'",
+      "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html",
+      "summary": "",
+      "published": "2026-11-23T20:13:18.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Surveillance pricing uses our personal data to make us pay more",
+      "link": "https://arstechnica.com/tech-policy/2026/11/surveillance-pricing-uses-our-personal-data-to-make-us-pay-more/",
+      "summary": "Personalized pricing can mean unfair, and even biased, prices.",
+      "published": "2026-11-23T20:11:43.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Amazon fights Delivery Protection Act by putting stickers on its packages",
+      "link": "https://arstechnica.com/tech-policy/2026/11/amazon-fights-delivery-protection-act-by-putting-stickers-on-its-packages/",
+      "summary": "Amazon now uses its packages for political purposes.",
+      "published": "2026-11-23T19:38:13.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Reports: Russia may launch nuclear weapon into orbit as soon as next month",
+      "link": "https://arstechnica.com/space/2026/11/russia-may-launch-a-nuclear-armed-satellite-far-sooner-than-we-thought/",
+      "summary": "A nuclear detonation in space \"could cause rapid and sudden loss or degradation of thousands of satellites.\"",
+      "published": "2026-11-23T19:28:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "\"Per ARM's Request, This Site Will Be Discontinued on 4 December 2026\"",
+      "link": "https://arm.jonpalmisc.com/",
+      "summary": "",
+      "published": "2026-11-23T19:17:55.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Apple removed my open-source app from EU App Stores after 9 years",
+      "link": "https://github.com/glushchenko/fsnotes/discussions/2056",
+      "summary": "",
+      "published": "2026-11-23T18:48:10.000Z"
+    },
+    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Russian ships hit by Ukrainian drones off Libya coast, Zelensky says",
+      "title": "Iranian authorities flog singer who performed without hijab, lawyers say",
+      "link": "https://www.bbc.co.uk/news/articles/cq1j6585l5g6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Parastoo Ahmadi, three musicians and a producer were reportedly given 74 lashes in Qom.",
+      "published": "2026-11-23T18:04:20.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "What failure of COP31 reveals about a divided world",
+      "link": "https://www.bbc.co.uk/news/articles/cky970n83rvjo?at_medium=RSS&at_campaign=rss",
+      "summary": "Interests of oil-producing countries, a US boycott and a dispute over finance may have torpedoed climate talks.",
+      "published": "2026-11-23T17:24:25.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "How should an LLM see a computer?",
+      "link": "https://www.greptile.com/blog/trex-computer-use",
+      "summary": "",
+      "published": "2026-11-23T17:19:25.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Kagi Mail (public beta)",
+      "link": "https://blog.kagi.com/kagi-mail-public-beta",
+      "summary": "",
+      "published": "2026-11-23T17:17:01.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Israeli attacks have turned Gaza into 'toxic wasteland', Oxfam says",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions.",
+      "published": "2026-11-23T17:07:25.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Marvel crams every superhero ever into Avengers: Doomsday final trailer",
+      "link": "https://arstechnica.com/culture/2026/11/marvel-crams-every-superhero-ever-into-avengers-doomsday-final-trailer/",
+      "summary": "\"All of you have lived stolen lives. But now you must give them back.\"",
+      "published": "2026-11-23T15:55:12.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Russian warship hit by Ukrainian drones in Libya, Zelensky says",
       "link": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Libya's eastern government says a sunken warship had stopped for fuel and supplies on its way back to Russia.",
-      "published": "2026-11-23T08:36:57.000Z"
+      "summary": "The Kremlin warns of an \"escalation of tensions in the region\", but declines to comment directly on the attacks in Libya.",
+      "published": "2026-11-23T15:41:23.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "CollectWise (YC F24) Is Hiring",
-      "link": "https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager",
-      "summary": "",
-      "published": "2026-11-23T07:01:08.000Z"
+      "cat": "Science",
+      "hue": 160,
+      "source": "Quanta Magazine",
+      "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
+      "link": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
+      "summary": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies. The post The Incredible, Elegant DNA…",
+      "published": "2026-11-23T15:27:11.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Five takeaways from the failed climate talks COP31",
-      "link": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The COP31 summit in Antalya was the longest-running climate talks in UN history.",
-      "published": "2026-11-23T06:33:50.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say",
-      "link": "https://www.bbc.co.uk/news/articles/cqdr15l32d3go?at_medium=RSS&at_campaign=rss",
-      "summary": "Eleven people are dead in the attack on Dymer, with rescue efforts ongoing to find those still missing from the residential building.",
-      "published": "2026-11-23T05:33:17.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Trump claims credit as Jensen Huang returns to Nvidia",
+      "link": "https://www.npr.org/2026/11/23/nx-s1-6050910/nvidias-jensen-huang-trump",
+      "summary": "President Trump endorsed the announcement, calling it essential for the success of the company and the economy. He added that the government does not see Jensen's return as a national security risk.",
+      "published": "2026-11-23T14:53:41.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Longest-ever UN climate talks end with no deal as deep divisions exposed",
-      "link": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister of Australia, which co-hosted COP31, attributed the failure to \"difficult geopolitical times\".",
-      "published": "2026-11-23T05:15:06.000Z"
+      "title": "'I want to destroy capitalism, not France': On the streets with the French ultra left",
+      "link": "https://www.bbc.co.uk/news/articles/cw074km48myeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC meets the far-left protesters French President Emmanuel Macron says are trying to bring down the Republic.",
+      "published": "2026-11-23T13:09:52.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Yes, 17M lines of Lean is a lot",
-      "link": "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/",
-      "summary": "",
-      "published": "2026-11-23T05:00:49.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "A Partial Evaluator for C",
-      "link": "https://phoenix.labri.fr/software/tempo/",
-      "summary": "",
-      "published": "2026-11-23T04:51:48.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-      "link": "https://github.com/AFK-surf/xnulinux",
-      "summary": "",
-      "published": "2026-11-23T03:49:24.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The New Docker: Built to Run on Trust",
-      "link": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/",
-      "summary": "",
-      "published": "2026-11-23T03:34:29.000Z"
+      "cat": "History",
+      "hue": 30,
+      "source": "Smithsonian",
+      "title": "Why Thanksgiving Football Emerged as an American Tradition in the Aftermath of the Civil War",
+      "link": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/",
+      "summary": "In 1863, Abraham Lincoln declared Thanksgiving a national holiday in a bid to promote unity. The first Thanksgiving football game took place six years later, and the NFL is still finding ways to expand its role in the…",
+      "published": "2026-11-23T12:45:00.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
-      "source": "BBC World",
-      "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-      "link": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-      "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
-      "published": "2026-11-23T00:08:00.000Z"
+      "source": "The Guardian",
+      "title": "Ukraine confirms it used naval drones to strike two Russian ships off Libya",
+      "link": "https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya",
+      "summary": "Ukraine’s security service says seven drones were launched from mothership in operation that sank Merkury warship Europe live – latest updates Ukraine has confirmed it deployed naval drones in strikes on two Russian…",
+      "published": "2026-11-23T11:42:51.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "The wind and the song: the treachery of AI",
+      "link": "https://aeon.co/videos/what-does-it-mean-when-humans-and-technology-become-indistinguishable",
+      "summary": "As AI learns to look, talk and think ever more like us, this short film asks how we can stay fully human alongside it - by Aeon Video Watch on Aeon",
+      "published": "2026-11-23T11:01:00.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "A colossal oscillation",
+      "link": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino",
+      "summary": "El Niño has upended global weather, shaping the fate of societies, for millennia. Is this past a clue to a turbulent future? - by Dagomar Degroot Read on Aeon",
+      "published": "2026-11-23T11:00:00.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Seniors embrace Tesla automated driving technology despite questions about safety",
+      "link": "https://www.npr.org/2026/11/23/nx-s1-6020559/senior-drivers-tesla-automated-driving-safety",
+      "summary": "Older drivers are using Tesla's automated driving technology to stay on the road longer. But safety experts warn the company may be over-selling what its cars can do.",
+      "published": "2026-11-23T10:00:00.000Z"
     },
     {
       "cat": "World",
@@ -101,15 +209,6 @@
       "published": "2026-11-22T21:33:44.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "GLP-1 drugs could have a surprisingly large environmental payoff",
-      "link": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff/",
-      "summary": "GLP-1 drugs could cut food demand enough to free farmland larger than Italy.",
-      "published": "2026-11-22T12:07:41.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -117,24 +216,6 @@
       "link": "https://www.npr.org/2026/11/22/nx-s1-5752261/small-business-loan-merchant-cash-advance",
       "summary": "America's fastest-growing source of funding for small businesses is also one of the least regulated. One man has waged a long, lonely fight to recoup its punishing cost.",
       "published": "2026-11-22T10:00:00.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Review: Godzilla Minus Zero joins the list of truly stellar sequels",
-      "link": "https://arstechnica.com/culture/2026/11/review-godzilla-minus-zero-is-everything-we-could-want-in-a-sequel/",
-      "summary": "Director Takashi Yamazaki ups the ante by pitting Godzilla against one of the monster's greatest foes",
-      "published": "2026-11-21T22:12:41.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "“Race realism” isn’t realistic—and it isn’t good science",
-      "link": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
-      "summary": "Modern genetics does not support claims of innate racial differences in intelligence.",
-      "published": "2026-11-21T12:01:13.000Z"
     },
     {
       "cat": "Business",
@@ -153,44 +234,6 @@
       "link": "https://www.npr.org/2026/11/21/nx-s1-6048729/ai-stock-markets-anthropic-nvidia",
       "summary": "AI stocks — and the broader markets — got pummeled this week, raising major concerns about the financial system and the wider economy. Here's what to know.",
       "published": "2026-11-21T10:00:00.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Trump FCC declares California isn't allowed to enforce phone service rules",
-      "link": "https://arstechnica.com/tech-policy/2026/11/fcc-orders-california-to-stop-enforcing-phone-service-rules-against-att/",
-      "summary": "According to a report from Ars Techn",
-      "published": "2026-11-20T22:28:24.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "SpaceX's Starshield troubles in Ukraine could threaten its broader military business",
-      "link": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
-      "summary": "House Democrats are threatening to withhold funding for",
-      "published": "2026-11-20T22:16:51.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "S&P 500 sinks 3.7% and the Nasdaq composite goes negative for the year",
-      "link": "https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative",
-      "summary": "AI stocks have hefty market values and have a much bigger impact on the market's direction. They were responsible for Wall Street's big gains this year and are now behind the big slide for the market.",
-      "published": "2026-11-20T22:11:29.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Trump's impact on an Ohio steel plant",
-      "link": "https://www.npr.org/2026/11/20/nx-s1-5860971/trumps-impact-on-ohio-steel-plant",
-      "summary": "The giant steel plant in Middletown, Ohio planned to switch away from using coke, a refined form of coal. The switch would have cut hazardous air pollution -- and greenhouse gas emissions. But that plan has changed…",
-      "published": "2026-11-20T21:38:11.000Z"
     },
     {
       "cat": "Science",
@@ -301,42 +344,6 @@
       "published": "2026-11-18T12:30:00.000Z"
     },
     {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Dreams of birds",
-      "link": "https://aeon.co/videos/a-physicists-audacious-plan-to-teach-birds-long-lost-songs",
-      "summary": "When bird populations decline, certain songs may be lost forever. One physicist’s mission is to revive lost melodies - by Aeon Video Watch on Aeon",
-      "published": "2026-11-18T11:01:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Fears grow that US will put Nobel-winning judge under sanctions after Myanmar genocide ruling",
-      "link": "https://www.theguardian.com/world/2026/nov/18/us-sanctions-icj-judges-myanmar-genocide-ruling-israel-gaza-court",
-      "summary": "A ruling against Myanmar could set precedent for court’s judgment on Israel’s actions in Gaza Fears are growing that the US could impose sanctions on judges at the international court of justice, including this year’s…",
-      "published": "2026-11-18T09:58:28.000Z"
-    },
-    {
-      "cat": "History",
-      "hue": 30,
-      "source": "Smithsonian",
-      "title": "Why Are All 37 of the Picture Frames in This Exhibition Empty? The Frames Themselves Are the Stars of the Show",
-      "link": "https://www.smithsonianmag.com/history/why-are-all-37-of-the-picture-frames-in-this-exhibition-empty-the-frames-themselves-are-the-stars-of-the-show-180989860/",
-      "summary": "A new display at the Art Gallery of Ontario presents a rich array of empty frames, putting the spotlight on the overlooked artisanship that goes into these protective and decorative objects",
-      "published": "2026-11-17T12:45:00.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Catwalks and crackdowns",
-      "link": "https://aeon.co/essays/its-not-political-the-young-fashionistas-of-tehran",
-      "summary": "Women in Tehran are changing society by dressing as they choose, in numbers too large to stop. This is the ‘art of presence’ - by Parisa Khoshnami Read on Aeon",
-      "published": "2026-11-17T11:00:00.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -353,15 +360,6 @@
       "link": "https://www.quantamagazine.org/can-network-science-transform-health-and-nutrition-20261112/",
       "summary": "Albert-László Barabási explains how the same organizing principles shape everything from the internet to the cell, and how mapping the networks inside our bodies could change how we treat disease and think about food.…",
       "published": "2026-11-12T19:40:54.000Z"
-    },
-    {
-      "cat": "Science",
-      "hue": 160,
-      "source": "Quanta Magazine",
-      "title": "A New Era for the Dawn of Life",
-      "link": "https://www.quantamagazine.org/a-new-era-for-the-dawn-of-life-20261112/",
-      "summary": "Creative, interdisciplinary, and bold, the study of the origins of life has entered a new age. Welcome to Quanta Magazine’s special series on the origins of life. The post A New Era for the Dawn of Life first appeared…",
-      "published": "2026-11-12T16:20:28.000Z"
     }
   ],
   "failed": 0
