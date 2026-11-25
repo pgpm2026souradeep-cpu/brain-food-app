@@ -1,6 +1,52 @@
 {
-  "fetchedAt": "2026-11-25T00:58:21.115Z",
+  "fetchedAt": "2026-11-25T09:39:22.388Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Four years after huge asteroid crash, a spacecraft has now returned to assess the damage",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
+      "summary": "*Mission Goal:* Hera will spend the",
+      "published": "2026-11-25T06:00:36.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US attorney general dodges questions about Nvidia investigation",
+      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
+      "published": "2026-11-25T03:44:07.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
+      "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+      "summary": "The verdict follows a months-long trial in New York.",
+      "published": "2026-11-25T02:59:27.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "The rising cost of putting food on the table in India",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
+      "summary": "India's food inflation is broadening, squeezing household budgets.",
+      "published": "2026-11-25T01:02:13.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Russia's own figures show it has lost almost 500,000 people in Ukraine war",
+      "link": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia.",
+      "published": "2026-11-25T00:56:51.000Z"
+    },
     {
       "cat": "Business",
       "hue": 80,
@@ -9,15 +55,6 @@
       "link": "https://www.npr.org/2026/11/24/nx-s1-6052402/unpacking-president-trumps-financial-stake-in-nvidia",
       "summary": "NPR's Scott Detrow speaks with Dan Alexander, a senior editor at Forbes and author of a book about President Trump's businesses, about the president's holdings in Nvidia given recent news.",
       "published": "2026-11-24T23:48:14.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Get in, friends, the Atmosphere is happening",
-      "link": "https://tropopause.pckt.blog/get-in-friends-the-atmosphere-is-happening-q8sf9a9",
-      "summary": "",
-      "published": "2026-11-24T23:23:35.000Z"
     },
     {
       "cat": "Tech",
@@ -36,60 +73,6 @@
       "link": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/",
       "summary": "Internal memos reveal a “Code Red” overhaul and ambitious one-hour recovery goals.",
       "published": "2026-11-24T22:36:28.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Fable 5.2 Tries Less on Some Hard Tasks When a Shortcut Is Available",
-      "link": "https://goodhartlabs.com/blog/fable-5-2-tries-less-on-some-hard-tasks-when-a-shortcut-is-available",
-      "summary": "",
-      "published": "2026-11-24T22:26:41.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
-      "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "summary": "The verdict follows a months-long trial in New York.",
-      "published": "2026-11-24T22:24:23.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Heart attack and stroke risk detectable decades in advance",
-      "link": "https://www.ed.ac.uk/news/heart-attack-and-stroke-risk-detectable-decades-in-advance",
-      "summary": "",
-      "published": "2026-11-24T21:51:21.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "An unclassified CIA system was breached in a cyberattack",
-      "link": "https://apnews.com/article/cia-cyberattack-unclassified-system-bfa6d3b02e3b0e2779dfb613c900bd77",
-      "summary": "",
-      "published": "2026-11-24T21:24:27.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US attorney general dodges questions about Nvidia investigation",
-      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
-      "published": "2026-11-24T21:19:42.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-      "summary": "",
-      "published": "2026-11-24T21:02:22.000Z"
     },
     {
       "cat": "Tech",
@@ -121,38 +104,11 @@
     {
       "cat": "World",
       "hue": 190,
-      "source": "BBC World",
-      "title": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged.",
-      "published": "2026-11-24T18:07:46.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "French ex-President Sarkozy and wife Carla Bruni to face trial",
-      "link": "https://www.bbc.co.uk/news/articles/c65y17pwv1z7o?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the latest case involving Nicolas Sarkozy who became the first French ex-president to go to jail last year.",
-      "published": "2026-11-24T16:49:07.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
       "source": "The Guardian",
       "title": "More than 300 Russians killed as Moscow props up Mali’s junta, leaked data reveals",
       "link": "https://www.theguardian.com/world/2026/nov/24/russian-fighters-killed-in-mali-africa-leaked-data",
       "summary": "Exclusive: Records list 349 deaths in three years in Mali and also shed light on Russia’s military activity elsewhere in Africa When the attack on Kidal began before dawn on 25 April this year, the Russian fighters were…",
       "published": "2026-11-24T16:00:50.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Land mine casualties soar in Syria, two years after war",
-      "link": "https://www.bbc.co.uk/news/articles/c893rl37ywdgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nearly 1,000 children are among those killed or injured by explosives left over from the conflict, figures show.",
-      "published": "2026-11-24T15:17:28.000Z"
     },
     {
       "cat": "History",
@@ -185,18 +141,18 @@
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
-      "title": "They attended Trump's meme coin dinner. It didn't go well",
-      "link": "https://www.npr.org/2026/11/24/nx-s1-6051604/trump-crypto-corruption-meme-coin-dinner",
-      "summary": "Trump's meme coin dinners have sparked intense controversy. These two guests attended his latest on Sunday — and agreed to provide NPR inside access.",
+      "title": "For workplace culture champions, Jensen Huang's return is 'unfathomable'",
+      "link": "https://www.npr.org/2026/11/24/nx-s1-6051583/nvidia-huang-dei-trump-women",
+      "summary": "Some who have worked to promote diversity and inclusion in Silicon Valley say Jensen Huang's reinstatement as Nvidia's CEO sends a message that all that matters is money.",
       "published": "2026-11-24T10:00:00.000Z"
     },
     {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
-      "title": "For workplace culture champions, Jensen Huang's return is 'unfathomable'",
-      "link": "https://www.npr.org/2026/11/24/nx-s1-6051583/nvidia-huang-dei-trump-women",
-      "summary": "Some who have worked to promote diversity and inclusion in Silicon Valley say Jensen Huang's reinstatement as Nvidia's CEO sends a message that all that matters is money.",
+      "title": "They attended Trump's meme coin dinner. It didn't go well",
+      "link": "https://www.npr.org/2026/11/24/nx-s1-6051604/trump-crypto-corruption-meme-coin-dinner",
+      "summary": "Trump's meme coin dinners have sparked intense controversy. These two guests attended his latest on Sunday — and agreed to provide NPR inside access.",
       "published": "2026-11-24T10:00:00.000Z"
     },
     {
@@ -362,5 +318,5 @@
       "published": "2026-11-12T19:40:54.000Z"
     }
   ],
-  "failed": 0
+  "failed": 1
 }
