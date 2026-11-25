@@ -1,42 +1,40 @@
 {
-  "date": "2026-11-24",
+  "date": "2026-11-25",
   "items": [
     {
-      "id": "fb_0_1vbn93x",
+      "id": "fb_0_zgdio6",
       "cat": "AI",
       "hue": 265,
-      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
+      "source": {
+        "n": "The Batch",
+        "u": "https://www.deeplearning.ai/the-batch/"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_1_6qbfac",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “The Incredible, Elegant DNA Repair System Makes Gene Editing Work”",
+      "summary": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies. The post The Incredible, Elegant DNA…",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_2_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
       "source": {
         "n": "Wikipedia",
         "u": "https://en.wikipedia.org"
       },
       "isLive": false
-    },
-    {
-      "id": "live_1_lflbjk",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “My grandmother was a seal”",
-      "summary": "Many Irish families believed they descended from selkies. Their stories reveal the violence and grief in our kinship with nature - by Jordan Lee Borgman Read on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_2_16jghcq",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “Seniors embrace Tesla automated driving technology despite questions about safety”",
-      "summary": "Older drivers are using Tesla's automated driving technology to stay on the road longer. But safety experts warn the company may be over-selling what its cars can do.",
-      "aiSummary": false,
-      "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/11/23/nx-s1-6020559/senior-drivers-tesla-automated-driving-safety"
-      },
-      "isLive": true
     },
     {
       "id": "fb_3_1pesh10",
@@ -50,29 +48,31 @@
       "isLive": false
     },
     {
-      "id": "fb_4_rh4h4f",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read one current public-health brief.",
-      "source": {
-        "n": "NIH News",
-        "u": "https://www.nih.gov/news-events"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_5_qx7gig",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “Why Thanksgiving Football Emerged as an American Tradition in the Aftermath of the Civil War”",
-      "summary": "In 1863, Abraham Lincoln declared Thanksgiving a national holiday in a bid to promote unity. The first Thanksgiving football game took place six years later, and the NFL is still finding ways to expand its role in the…",
+      "id": "live_4_mt6ogw",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Wunderkammer”",
+      "summary": "Nautilus shells, automata and unicorn horns – the eclectic collections that embodied early modern Europe’s expanding world - by Aeon Video Watch on Aeon",
       "aiSummary": false,
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/"
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/how-curiosity-cabinets-paved-the-way-for-modern-museums"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_5_1jtdp6g",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “What's going on with the Riemann hypothesis?”",
+      "summary": "A new AI-assisted proof seems to be solid, but we're not sure what it tells us.",
+      "aiSummary": false,
+      "source": {
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-11-24T05:06:24.059Z"
+  "fetchedAt": "2026-11-25T00:58:21.115Z"
 }
