@@ -1,78 +1,80 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-26",
   "items": [
     {
-      "id": "fb_0_zgdio6",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
-      "source": {
-        "n": "The Batch",
-        "u": "https://www.deeplearning.ai/the-batch/"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_1_6qbfac",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “The Incredible, Elegant DNA Repair System Makes Gene Editing Work”",
-      "summary": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies. The post The Incredible, Elegant DNA…",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_2_1aqqjjn",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_3_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_4_mt6ogw",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Wunderkammer”",
-      "summary": "Nautilus shells, automata and unicorn horns – the eclectic collections that embodied early modern Europe’s expanding world - by Aeon Video Watch on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/videos/how-curiosity-cabinets-paved-the-way-for-modern-museums"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_5_1jtdp6g",
+      "id": "live_0_1a3ct2l",
       "cat": "Tech",
       "hue": 205,
-      "text": "Read: “What's going on with the Riemann hypothesis?”",
-      "summary": "A new AI-assisted proof seems to be solid, but we're not sure what it tells us.",
+      "text": "Read: “Backblaze explains why it's sharing customer information with advertisers”",
+      "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
       "aiSummary": false,
       "source": {
         "n": "Ars Technica",
-        "u": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/"
+        "u": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
       },
       "isLive": true
+    },
+    {
+      "id": "live_1_1r2wd14",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “A colossal oscillation”",
+      "summary": "El Niño has upended global weather, shaping the fate of societies, for millennia. Is this past a clue to a turbulent future? - by Dagomar Degroot Read on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_2_175calg",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “In a time of rising costs, one Thanksgiving commodity is cheaper: cannabis”",
+      "summary": "Steep discounts for \"Green Wednesday,\" one of the highest-selling days for cannabis, help customers keep costs down. But experts say retailers are feeling the pinch.",
+      "aiSummary": false,
+      "source": {
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/11/25/nx-s1-6046173/cannabis-marijuana-prices-retailers-discounts"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_3_88ybt9",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “More than 300 Russians killed as Moscow props up Mali’s junta, leaked data reveals”",
+      "summary": "Exclusive: Records list 349 deaths in three years in Mali and also shed light on Russia’s military activity elsewhere in Africa When the attack on Kidal began before dawn on 25 April this year, the Russian fighters were…",
+      "aiSummary": false,
+      "source": {
+        "n": "The Guardian",
+        "u": "https://www.theguardian.com/world/2026/nov/24/russian-fighters-killed-in-mali-africa-leaked-data"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_rh4h4f",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read one current public-health brief.",
+      "source": {
+        "n": "NIH News",
+        "u": "https://www.nih.gov/news-events"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_5_52cf02",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read about a legendary rivalry or record in sports history.",
+      "source": {
+        "n": "ESPN",
+        "u": "https://www.espn.com"
+      },
+      "isLive": false
     }
   ],
-  "fetchedAt": "2026-11-25T00:58:21.115Z"
+  "fetchedAt": "2026-11-26T02:35:48.370Z"
 }
