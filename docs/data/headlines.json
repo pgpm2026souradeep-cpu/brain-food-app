@@ -1,23 +1,122 @@
 {
-  "fetchedAt": "2026-11-26T02:35:48.370Z",
+  "fetchedAt": "2026-11-26T11:47:10.450Z",
   "items": [
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US announces new tariffs on host of countries including China",
-      "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-      "summary": "The new levies would hit many of America's biggest trading partners, including China and the EU.",
-      "published": "2026-11-26T01:20:14.000Z"
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "Lina Ghotmeh: archaeology of the future",
+      "link": "https://aeon.co/videos/a-lebanese-architects-mission-to-build-structures-that-heal",
+      "summary": "In the work of the Lebanese architect Lina Ghotmeh, the scars of the past inform resilient buildings for the future - by Aeon Video Watch on Aeon",
+      "published": "2026-11-26T11:01:00.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "The pretendian wars",
+      "link": "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft",
+      "summary": "To falsely claim Indigenous identity is not a frivolous mistake. It’s a grave theft, and the stakes are getting higher - by Dina Gilio-Whitaker Read on Aeon",
+      "published": "2026-11-26T11:00:00.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Tell HN: Lots of Ask HNs again",
-      "link": "https://news.ycombinator.com/item?id=50649864",
+      "title": "Intel One Mono font",
+      "link": "https://github.com/intel/intel-one-mono",
       "summary": "",
-      "published": "2026-11-26T00:43:34.000Z"
+      "published": "2026-11-26T10:11:01.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "New UK-EU treaty has 10-year termination clause",
+      "link": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Text of the treaties will be published this afternoon, alongside legislation designed to enact the bulk of the deal.",
+      "published": "2026-11-26T09:59:14.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "link": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "summary": "",
+      "published": "2026-11-26T09:44:23.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
+      "published": "2026-11-26T09:27:44.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Moat: Your OpenRouter Replacement",
+      "link": "https://commandcode.ai/moat",
+      "summary": "",
+      "published": "2026-11-26T06:32:48.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Desperate appeals from women on death row in Iran after protests",
+      "link": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Female protesters and dissidents are being sentenced to death in numbers not seen for decades, a rights group says.",
+      "published": "2026-11-26T06:01:58.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "An algebraic quantization of gravity from the null cone",
+      "link": "https://arxiv.org/abs/2611.34924",
+      "summary": "",
+      "published": "2026-11-26T05:37:51.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
+      "link": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
+      "summary": "A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
+      "published": "2026-11-26T05:23:18.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years",
+      "link": "https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/",
+      "summary": "",
+      "published": "2026-11-26T05:12:59.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats",
+      "link": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
+      "summary": "Marvin Reuter is contesting extradition to France, where he could face smuggling, criminal conspiracy and involuntary manslaughter charges.",
+      "published": "2026-11-26T05:00:27.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "German boat dealer suspected of supplying Channel smuggling gangs, BBC finds",
+      "link": "https://www.bbc.co.uk/news/articles/cqlymky8kpzjo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nearly a third of crossings in early 2026 allegedly involved boats or engines from the German man's firm.",
+      "published": "2026-11-26T05:00:24.000Z"
     },
     {
       "cat": "World",
@@ -41,65 +140,11 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Jev is probably Qwen3.5-35B-A3B",
-      "link": "https://modaic.dev/blog/latency-doesnt-lie",
-      "summary": "",
-      "published": "2026-11-25T22:57:04.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
       "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
       "summary": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"",
       "published": "2026-11-25T22:36:45.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
-      "summary": "Another 21 are injured after the tanker reportedly overturns on a busy ring road in the Egyptian capital.",
-      "published": "2026-11-25T22:18:06.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Bare Metal Qwen",
-      "link": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
-      "summary": "",
-      "published": "2026-11-25T22:15:34.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Deploying a payphone on a tiny Pacific Island",
-      "link": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
-      "summary": "",
-      "published": "2026-11-25T22:12:25.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Much shorter version of GRH Lean verification from Anthropic",
-      "link": "https://github.com/lsernau/grh-lean",
-      "summary": "",
-      "published": "2026-11-25T21:48:10.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US stocks fall further as fears over AI intensify",
-      "link": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
-      "summary": "All three main US indexes were down in early trading, with the tech-dominated Nasdaq down almost 4%.",
-      "published": "2026-11-25T21:43:18.000Z"
     },
     {
       "cat": "Business",
@@ -118,15 +163,6 @@
       "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
       "summary": "The pitch is an unusual combination of privacy promises and AI features.",
       "published": "2026-11-25T20:57:09.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Israeli judges recommend dropping most serious charges against Netanyahu",
-      "link": "https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli PM says his trial should end after judges said there was little chance of conviction in one of three cases.",
-      "published": "2026-11-25T19:47:39.000Z"
     },
     {
       "cat": "Tech",
@@ -154,16 +190,6 @@
       "link": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
       "summary": "An independent browser engine arrives on Linux and macOS, and we've tried it.",
       "published": "2026-11-25T17:33:30.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
-      "summary": "*Mission Goal:* Hera will spend the",
-      "published": "2026-11-25T17:30:16.000Z",
-      "aiSummary": true
     },
     {
       "cat": "World",
@@ -218,15 +244,6 @@
       "link": "https://www.npr.org/2026/11/25/nx-s1-6052361/buying-new-things-feels-wonderful-can-be-trap-break-the-cycle",
       "summary": "Constantly buying new things can be problematic, says journalist Eric Athas, author of the new book \"Saying No to New.\" Here's how to break the cycle and find joy in what you already have.",
       "published": "2026-11-25T10:02:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "In a time of rising costs, one Thanksgiving commodity is cheaper: cannabis",
-      "link": "https://www.npr.org/2026/11/25/nx-s1-6046173/cannabis-marijuana-prices-retailers-discounts",
-      "summary": "Steep discounts for \"Green Wednesday,\" one of the highest-selling days for cannabis, help customers keep costs down. But experts say retailers are feeling the pinch.",
-      "published": "2026-11-25T10:00:00.000Z"
     },
     {
       "cat": "World",
@@ -292,15 +309,6 @@
       "published": "2026-11-23T11:01:00.000Z"
     },
     {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "A colossal oscillation",
-      "link": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino",
-      "summary": "El Niño has upended global weather, shaping the fate of societies, for millennia. Is this past a clue to a turbulent future? - by Dagomar Degroot Read on Aeon",
-      "published": "2026-11-23T11:00:00.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -317,15 +325,6 @@
       "link": "https://www.smithsonianmag.com/history/in-peacocks-dig-amy-poehler-plays-an-archaeologist-who-discovers-an-extraordinary-statue-in-greece-what-do-real-experts-think-of-the-tv-series-180989869/",
       "summary": "Co-created by Michael Schur, the show is based on Kate Myers' 2023 novel, \"Excavations.\" All ten episodes will be available to stream on November 23",
       "published": "2026-11-20T12:45:00.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "My grandmother was a seal",
-      "link": "https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family",
-      "summary": "Many Irish families believed they descended from selkies. Their stories reveal the violence and grief in our kinship with nature - by Jordan Lee Borgman Read on Aeon",
-      "published": "2026-11-20T11:00:00.000Z"
     },
     {
       "cat": "History",
