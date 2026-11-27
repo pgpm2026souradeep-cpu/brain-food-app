@@ -1,71 +1,45 @@
 {
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "items": [
     {
-      "id": "live_0_1a3ct2l",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Backblaze explains why it's sharing customer information with advertisers”",
-      "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
+      "id": "live_0_1caw4ja",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “A New Breed of Homesteader Is Turning the Abandoned Shacks of a Previous Era Into a Community in the Desolation of California's Wonder Valley”",
+      "summary": "The state once sold tracts of this arid landscape dirt cheap, but living there proved too hard without modern conveniences. It isn't as inexpensive anymore, but people are giving the region another go",
       "aiSummary": false,
       "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/new-breed-homsteader-turning-abandoned-shacks-previous-era-conmunity-desolation-california-180989840/"
       },
       "isLive": true
     },
     {
-      "id": "live_1_1r2wd14",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “A colossal oscillation”",
-      "summary": "El Niño has upended global weather, shaping the fate of societies, for millennia. Is this past a clue to a turbulent future? - by Dagomar Degroot Read on Aeon",
-      "aiSummary": false,
+      "id": "fb_1_1vbn93x",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
       "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_2_175calg",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “In a time of rising costs, one Thanksgiving commodity is cheaper: cannabis”",
-      "summary": "Steep discounts for \"Green Wednesday,\" one of the highest-selling days for cannabis, help customers keep costs down. But experts say retailers are feeling the pinch.",
-      "aiSummary": false,
-      "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/11/25/nx-s1-6046173/cannabis-marijuana-prices-retailers-discounts"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_3_88ybt9",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “More than 300 Russians killed as Moscow props up Mali’s junta, leaked data reveals”",
-      "summary": "Exclusive: Records list 349 deaths in three years in Mali and also shed light on Russia’s military activity elsewhere in Africa When the attack on Kidal began before dawn on 25 April this year, the Russian fighters were…",
-      "aiSummary": false,
-      "source": {
-        "n": "The Guardian",
-        "u": "https://www.theguardian.com/world/2026/nov/24/russian-fighters-killed-in-mali-africa-leaked-data"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_4_rh4h4f",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read one current public-health brief.",
-      "source": {
-        "n": "NIH News",
-        "u": "https://www.nih.gov/news-events"
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
       },
       "isLive": false
     },
     {
-      "id": "fb_5_52cf02",
+      "id": "live_2_1im8tt5",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “German boat dealer suspected of supplying Channel smuggling gangs, BBC finds”",
+      "summary": "Nearly a third of crossings in early 2026 allegedly involved boats or engines from the German man's firm.",
+      "aiSummary": false,
+      "source": {
+        "n": "BBC World",
+        "u": "https://www.bbc.co.uk/news/articles/cqlymky8kpzjo?at_medium=RSS&at_campaign=rss"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_3_52cf02",
       "cat": "Sports",
       "hue": 220,
       "text": "Read about a legendary rivalry or record in sports history.",
@@ -74,7 +48,29 @@
         "u": "https://www.espn.com"
       },
       "isLive": false
+    },
+    {
+      "id": "fb_4_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_5_4b6g1y",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
     }
   ],
-  "fetchedAt": "2026-11-26T02:35:48.370Z"
+  "fetchedAt": "2026-11-27T03:25:51.074Z"
 }
