@@ -1,77 +1,95 @@
 {
-  "fetchedAt": "2026-11-29T09:43:19.329Z",
+  "fetchedAt": "2026-11-29T18:26:54.978Z",
   "items": [
     {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+      "published": "2026-11-29T18:23:27.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Microplastics in Household Dust",
+      "link": "https://idw-online.de/en/news881452",
+      "summary": "",
+      "published": "2026-11-29T17:48:42.000Z"
+    },
+    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Israeli leadership rivals begin talks to break election deadlock",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "published": "2026-11-29T17:36:28.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "summary": "",
+      "published": "2026-11-29T17:26:09.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Building an Unpopular World",
+      "link": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
+      "summary": "",
+      "published": "2026-11-29T17:19:13.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "link": "https://arxiv.org/abs/2611.27425",
+      "summary": "",
+      "published": "2026-11-29T17:12:02.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "If you want failover to work well, use it often",
+      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "summary": "",
+      "published": "2026-11-29T17:02:54.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
       "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
-      "published": "2026-11-29T09:15:55.000Z"
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "published": "2026-11-29T14:47:03.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-      "published": "2026-11-29T08:04:28.000Z"
+      "title": "Switzerland votes to ease strict arms export rules",
+      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "published": "2026-11-29T14:09:46.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "link": "https://arxiv.org/abs/2609.37693",
-      "summary": "",
-      "published": "2026-11-29T06:58:25.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-      "summary": "",
-      "published": "2026-11-29T05:43:28.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "An Update from Lapham's Quarterly",
-      "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
-      "summary": "",
-      "published": "2026-11-29T05:08:56.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-      "link": "https://github.com/petabyt/clanker-rkqemu",
-      "summary": "",
-      "published": "2026-11-29T04:52:21.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Hacker Laws",
-      "link": "https://github.com/dwmkerr/hacker-laws",
-      "summary": "",
-      "published": "2026-11-29T03:42:13.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "published": "2026-11-29T02:28:05.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "published": "2026-11-29T13:31:15.000Z"
     },
     {
       "cat": "World",
@@ -164,15 +182,6 @@
       "published": "2026-11-27T09:46:04.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-      "link": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-      "summary": "There’s just one thing we still don’t know: How much will they cost?",
-      "published": "2026-11-27T08:00:53.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "The Guardian",
@@ -226,15 +235,6 @@
       "summary": "At least 31 people were killed",
       "published": "2026-11-26T00:39:10.000Z",
       "aiSummary": true
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "How Jensen Huang's return as NVIDIA's CEO is going over in China",
-      "link": "https://www.npr.org/2026/11/25/nx-s1-6053915/how-jensen-huangs-return-as-nvidias-ceo-is-going-over-in-china",
-      "summary": "In China, Jensen Huang's return as Nvidia CEO is being met with a mixed reaction – as Beijing weighs whether it wants the US company's chips at all.",
-      "published": "2026-11-25T23:01:09.000Z"
     },
     {
       "cat": "World",
