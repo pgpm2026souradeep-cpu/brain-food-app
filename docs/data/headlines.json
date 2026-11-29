@@ -1,32 +1,50 @@
 {
-  "fetchedAt": "2026-11-28T20:42:23.013Z",
+  "fetchedAt": "2026-11-29T01:48:34.361Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "link": "https://tinysfo.com/",
+      "title": "Lua as a Query Language",
+      "link": "https://remy.wang/blog/lua-ql.html",
       "summary": "",
-      "published": "2026-11-28T20:19:37.000Z"
+      "published": "2026-11-29T00:09:06.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "link": "https://github.com/Zabaca/peat",
       "summary": "",
-      "published": "2026-11-28T20:07:37.000Z"
+      "published": "2026-11-28T22:39:20.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Language Modeling Is Compression [pdf]",
-      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
       "summary": "",
-      "published": "2026-11-28T20:03:12.000Z"
+      "published": "2026-11-28T22:12:15.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "link": "https://trost.co/venndetta/",
+      "summary": "",
+      "published": "2026-11-28T21:47:13.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "The importance of understanding what the fuck is going on",
+      "link": "https://blog.jsbarretto.com/post/understanding",
+      "summary": "",
+      "published": "2026-11-28T21:41:36.000Z"
     },
     {
       "cat": "World",
@@ -36,24 +54,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
       "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
       "published": "2026-11-28T18:01:05.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "5.0 Earthquake West of LA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "summary": "",
-      "published": "2026-11-28T17:53:53.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "summary": "",
-      "published": "2026-11-28T17:53:02.000Z"
     },
     {
       "cat": "World",

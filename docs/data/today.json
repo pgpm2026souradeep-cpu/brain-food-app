@@ -1,29 +1,29 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
-      "id": "fb_0_11fzkfo",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Learn one director's signature style and why critics keep talking about it.",
-      "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_1_1e0zinq",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “U.S. Judge rules FCC violated ABC's free speech rights to please Trump”",
-      "summary": "A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
+      "id": "live_0_1wzicwa",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “2026 Kindle Paperwhite review: Page-turn buttons are back, for a price”",
+      "summary": "Kindles are getting costlier faster than they're getting better.",
       "aiSummary": false,
       "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
       },
       "isLive": true
+    },
+    {
+      "id": "fb_1_1vbn93x",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
     },
     {
       "id": "fb_2_1pesh10",
@@ -37,40 +37,42 @@
       "isLive": false
     },
     {
-      "id": "fb_3_52cf02",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read about a legendary rivalry or record in sports history.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_4_rh4h4f",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read one current public-health brief.",
-      "source": {
-        "n": "NIH News",
-        "u": "https://www.nih.gov/news-events"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_5_2nuumw",
+      "id": "live_3_2uslrt",
       "cat": "Curiosity",
       "hue": 280,
-      "text": "Read: “The passing”",
-      "summary": "With compassion and care, a veterinarian helps Cindy say a tender final goodbye to her beloved elderly dog, Fiona - by Aeon Video Watch on Aeon",
+      "text": "Read: “The energy of thought”",
+      "summary": "We have an astonishing number of models of how the mind works. All of them neglect something essential - by David Colaço & Philipp Haueis Read on Aeon",
       "aiSummary": false,
       "source": {
         "n": "Aeon",
-        "u": "https://aeon.co/videos/a-veterinarian-helps-cindy-say-goodbye-to-fiona-her-17-year-old-dog"
+        "u": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_5_1e2ck9g",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “How M.C. Escher’s Art Creates Bizarre Mathematical Worlds”",
+      "summary": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical…",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-11-28T03:40:41.616Z"
+  "fetchedAt": "2026-11-29T01:48:34.361Z"
 }
