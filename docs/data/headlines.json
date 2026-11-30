@@ -1,41 +1,176 @@
 {
-  "fetchedAt": "2026-11-30T09:20:30.449Z",
+  "fetchedAt": "2026-11-30T22:48:42.438Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
+      "source": "Ars Technica",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "published": "2026-11-30T22:19:21.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "published": "2026-11-30T22:07:30.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "published": "2026-11-30T22:03:24.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
       "source": "Hacker News",
-      "title": "AWS Launches Quick Docs, Sheets and Slides",
-      "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "title": "Writing a paper is no longer a signal",
+      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
       "summary": "",
-      "published": "2026-11-30T09:02:38.000Z"
+      "published": "2026-11-30T21:27:13.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Apple launches its first (RED) products in three years",
+      "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "summary": "(RED) Apple products return for World AIDS day.",
+      "published": "2026-11-30T21:27:12.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "link": "https://usb2shell.com/",
+      "summary": "",
+      "published": "2026-11-30T21:26:04.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "summary": "",
+      "published": "2026-11-30T20:35:08.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "published": "2026-11-30T20:13:36.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "link": "https://www.crowdgpt.net/",
+      "summary": "",
+      "published": "2026-11-30T19:48:01.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+      "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+      "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
+      "published": "2026-11-30T19:45:37.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+      "link": "https://scottaaronson.blog/?p=10405",
+      "summary": "",
+      "published": "2026-11-30T19:38:04.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Kim Jong Un to visit China, says state media",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-      "published": "2026-11-30T06:37:43.000Z"
+      "title": "What Spain's election means for Europe",
+      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "published": "2026-11-30T19:23:04.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-      "published": "2026-11-30T06:29:34.000Z"
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "published": "2026-11-30T18:41:40.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Spain's far right eyeing role in power for first time in 51 years",
-      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-      "published": "2026-11-30T06:03:19.000Z"
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+      "published": "2026-11-30T17:12:42.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "published": "2026-11-30T15:46:43.000Z"
+    },
+    {
+      "cat": "Science",
+      "hue": 160,
+      "source": "Quanta Magazine",
+      "title": "Does Behavior Emerge From Beyond the Physical World?",
+      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical…",
+      "published": "2026-11-30T15:14:15.000Z"
+    },
+    {
+      "cat": "History",
+      "hue": 30,
+      "source": "Smithsonian",
+      "title": "How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II",
+      "link": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/",
+      "summary": "Lorenz Hemicker learned that his paternal grandfather, Ernst, had overseen the digging of the pits where the Nazis and their Latvian collaborators shot the victims of the 1941 Rumbula Massacre",
+      "published": "2026-11-30T12:15:00.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "Cricket, grasshopper and beetle jumps",
+      "link": "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty",
+      "summary": "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit - by Aeon Video Watch on Aeon",
+      "published": "2026-11-30T11:01:00.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "Striving blind and raw",
+      "link": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+      "summary": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too - by David Bather Woods Read on Aeon",
+      "published": "2026-11-30T11:00:00.000Z"
     },
     {
       "cat": "World",
@@ -45,69 +180,6 @@
       "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
       "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE)…",
       "published": "2026-11-30T05:00:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Emulator for Symbolics XL-1200 Lisp machine",
-      "link": "https://unya.github.io/xl1200-emu/",
-      "summary": "",
-      "published": "2026-11-30T04:17:15.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Sudoku's Hidden Rule",
-      "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "summary": "",
-      "published": "2026-11-30T03:49:48.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-      "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-      "summary": "",
-      "published": "2026-11-30T01:40:11.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "summary": "",
-      "published": "2026-11-30T00:53:27.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Musetti leads Italy to fourth straight Davis Cup",
-      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
-      "published": "2026-11-29T23:53:23.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
-      "published": "2026-11-29T18:23:27.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-      "published": "2026-11-29T17:36:28.000Z"
     },
     {
       "cat": "Business",
@@ -126,42 +198,6 @@
       "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
       "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
       "published": "2026-11-29T02:03:19.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "summary": "Kindles are getting costlier faster than they're getting better.",
-      "published": "2026-11-28T12:00:20.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "The best Black Friday deals Ars could find",
-      "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-      "published": "2026-11-27T17:05:37.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-      "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-      "published": "2026-11-27T12:05:01.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-      "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-      "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
-      "published": "2026-11-27T11:30:04.000Z"
     },
     {
       "cat": "Curiosity",
@@ -264,15 +300,6 @@
       "published": "2026-11-25T14:00:49.000Z"
     },
     {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "The passing",
-      "link": "https://aeon.co/videos/a-veterinarian-helps-cindy-say-goodbye-to-fiona-her-17-year-old-dog",
-      "summary": "With compassion and care, a veterinarian helps Cindy say a tender final goodbye to her beloved elderly dog, Fiona - by Aeon Video Watch on Aeon",
-      "published": "2026-11-25T11:01:00.000Z"
-    },
-    {
       "cat": "History",
       "hue": 30,
       "source": "Smithsonian",
@@ -280,15 +307,6 @@
       "link": "https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/",
       "summary": "Our favorite titles of the year resurrect overlooked histories and examine how the United States ended up where it is today",
       "published": "2026-11-24T12:45:00.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Is mental illness universal?",
-      "link": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
-      "summary": "Do all cultures experience the same mental disorders? Or are our experiences of mental distress culturally specific? - by Alexander Pereira Read on Aeon",
-      "published": "2026-11-24T11:00:00.000Z"
     },
     {
       "cat": "Science",
@@ -343,24 +361,6 @@
       "link": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
       "summary": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical…",
       "published": "2026-11-18T15:51:40.000Z"
-    },
-    {
-      "cat": "History",
-      "hue": 30,
-      "source": "Smithsonian",
-      "title": "A New Breed of Homesteader Is Turning the Abandoned Shacks of a Previous Era Into a Community in the Desolation of California's Wonder Valley",
-      "link": "https://www.smithsonianmag.com/history/new-breed-homsteader-turning-abandoned-shacks-previous-era-conmunity-desolation-california-180989840/",
-      "summary": "The state once sold tracts of this arid landscape dirt cheap, but living there proved too hard without modern conveniences. It isn't as inexpensive anymore, but people are giving the region another go",
-      "published": "2026-11-18T13:00:00.000Z"
-    },
-    {
-      "cat": "Science",
-      "hue": 160,
-      "source": "Quanta Magazine",
-      "title": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
-      "link": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
-      "summary": "An era-defining galaxy survey has released its final results. They don’t quite fit the leading theory of cosmology. The post What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing. first appeared on…",
-      "published": "2026-11-16T15:15:33.000Z"
     }
   ],
   "failed": 0
