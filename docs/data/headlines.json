@@ -1,50 +1,95 @@
 {
-  "fetchedAt": "2026-11-30T00:36:49.278Z",
+  "fetchedAt": "2026-11-30T09:20:30.449Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Claude and I Found a Dwarf Planet Candidate",
-      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title": "AWS Launches Quick Docs, Sheets and Slides",
+      "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
       "summary": "",
-      "published": "2026-11-29T23:39:37.000Z"
+      "published": "2026-11-30T09:02:38.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "published": "2026-11-30T06:37:43.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+      "published": "2026-11-30T06:29:34.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "published": "2026-11-30T06:03:19.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE)…",
+      "published": "2026-11-30T05:00:30.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Porting Old Llamasoft Games to iOS",
-      "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "link": "https://unya.github.io/xl1200-emu/",
       "summary": "",
-      "published": "2026-11-29T23:37:49.000Z"
+      "published": "2026-11-30T04:17:15.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "title": "Sudoku's Hidden Rule",
+      "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
       "summary": "",
-      "published": "2026-11-29T23:36:54.000Z"
+      "published": "2026-11-30T03:49:48.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Self-hosted software development factory",
-      "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
       "summary": "",
-      "published": "2026-11-29T23:36:19.000Z"
+      "published": "2026-11-30T01:40:11.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Increased Capacity Amplifies Direction",
-      "link": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
       "summary": "",
-      "published": "2026-11-29T23:32:07.000Z"
+      "published": "2026-11-30T00:53:27.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+      "published": "2026-11-29T23:53:23.000Z"
     },
     {
       "cat": "Tech",
@@ -65,24 +110,6 @@
       "published": "2026-11-29T17:36:28.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "published": "2026-11-29T14:47:03.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "published": "2026-11-29T14:09:46.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -92,15 +119,6 @@
       "published": "2026-11-29T13:31:15.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "published": "2026-11-29T02:17:31.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -108,15 +126,6 @@
       "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
       "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
       "published": "2026-11-29T02:03:19.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "published": "2026-11-28T23:14:55.000Z"
     },
     {
       "cat": "Tech",
@@ -253,15 +262,6 @@
       "link": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
       "summary": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
       "published": "2026-11-25T14:00:49.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
-      "link": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini",
-      "summary": "Kishanth Peramalya was denied entry due to sexual assault convictions and sent to Africa where he had no connections The UK sent a Sri Lankan asylum seeker who had been convicted of sexual assault to Eswatini, a…",
-      "published": "2026-11-25T11:28:05.000Z"
     },
     {
       "cat": "Curiosity",
