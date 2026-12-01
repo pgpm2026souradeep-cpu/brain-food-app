@@ -1,24 +1,24 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-1",
   "items": [
     {
-      "id": "live_0_1caw4ja",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “A New Breed of Homesteader Is Turning the Abandoned Shacks of a Previous Era Into a Community in the Desolation of California's Wonder Valley”",
-      "summary": "The state once sold tracts of this arid landscape dirt cheap, but living there proved too hard without modern conveniences. It isn't as inexpensive anymore, but people are giving the region another go",
+      "id": "live_0_1e2ck9g",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “How M.C. Escher’s Art Creates Bizarre Mathematical Worlds”",
+      "summary": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical…",
       "aiSummary": false,
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/new-breed-homsteader-turning-abandoned-shacks-previous-era-conmunity-desolation-california-180989840/"
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/"
       },
       "isLive": true
     },
     {
-      "id": "fb_1_52cf02",
+      "id": "fb_1_1dk0ror",
       "cat": "Sports",
       "hue": 220,
-      "text": "Read about a legendary rivalry or record in sports history.",
+      "text": "Read one feature on a current storyline in a sport you actually follow.",
       "source": {
         "n": "ESPN",
         "u": "https://www.espn.com"
@@ -26,55 +26,53 @@
       "isLive": false
     },
     {
-      "id": "fb_2_4b6g1y",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "id": "live_2_wxf7eu",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “Nvidia's Huang faces national security questions from Congress over alleged China spy”",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "aiSummary": false,
       "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
+        "n": "BBC World",
+        "u": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_3_qx7gig",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “Why Thanksgiving Football Emerged as an American Tradition in the Aftermath of the Civil War”",
+      "summary": "In 1863, Abraham Lincoln declared Thanksgiving a national holiday in a bid to promote unity. The first Thanksgiving football game took place six years later, and the NFL is still finding ways to expand its role in the…",
+      "aiSummary": false,
+      "source": {
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_1pesh10",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
+      "source": {
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
       },
       "isLive": false
     },
     {
-      "id": "live_3_1yk6u3a",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Intel faced a choice: Give Trump 10% or face the consequences”",
-      "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-      "aiSummary": false,
+      "id": "fb_5_1ny0hiq",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Read one Ars Technica piece tagged AI.",
       "source": {
         "n": "Ars Technica",
-        "u": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
+        "u": "https://arstechnica.com/ai/"
       },
-      "isLive": true
-    },
-    {
-      "id": "live_4_2uslrt",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “The energy of thought”",
-      "summary": "We have an astonishing number of models of how the mind works. All of them neglect something essential - by David Colaço & Philipp Haueis Read on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_5_130cggg",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “The strategy behind those Black Friday deals”",
-      "summary": "We get the inside scoop in how a Black Friday discount deal comes together.",
-      "aiSummary": false,
-      "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/11/27/nx-s1-6054055/the-strategy-behind-those-black-friday-deals"
-      },
-      "isLive": true
+      "isLive": false
     }
   ],
-  "fetchedAt": "2026-11-30T00:36:49.278Z"
+  "fetchedAt": "2026-12-01T11:26:21.031Z"
 }

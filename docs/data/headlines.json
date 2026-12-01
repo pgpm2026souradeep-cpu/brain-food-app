@@ -1,6 +1,134 @@
 {
-  "fetchedAt": "2026-11-30T22:48:42.438Z",
+  "fetchedAt": "2026-12-01T11:26:21.031Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "published": "2026-12-01T11:19:10.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "What was coding?",
+      "link": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "summary": "While AI is rapidly",
+      "published": "2026-12-01T11:00:00.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+      "published": "2026-12-01T10:46:38.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
+      "published": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Fewer customers, fewer jobs: the economic price of Trump's mass deportations",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+      "summary": "According to reporting by NPR",
+      "published": "2026-12-01T10:00:00.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+      "published": "2026-12-01T09:58:55.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Hetzner Inference API",
+      "link": "https://www.hetzner.com/ai/inference-api/",
+      "summary": "",
+      "published": "2026-12-01T08:51:47.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Bob's Company",
+      "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "summary": "",
+      "published": "2026-12-01T08:46:34.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Anthropic says it has found potential flaws in encryption technology",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "published": "2026-12-01T08:40:34.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "C++ Needs to Catch Up, and Fast",
+      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "summary": "",
+      "published": "2026-12-01T08:18:00.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "published": "2026-12-01T07:59:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "RIP, Kovacs",
+      "link": "https://aphyr.com/posts/432-rip-kovacs",
+      "summary": "",
+      "published": "2026-12-01T07:10:21.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "link": "https://blog.cloudflare.com/open-clairic/",
+      "summary": "",
+      "published": "2026-12-01T03:08:58.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "summary": "\"We made our accounting folks extremely ecstatic.\"",
+      "published": "2026-11-30T23:29:26.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
@@ -20,24 +148,6 @@
       "published": "2026-11-30T22:07:30.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "published": "2026-11-30T22:03:24.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Writing a paper is no longer a signal",
-      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-      "summary": "",
-      "published": "2026-11-30T21:27:13.000Z"
-    },
-    {
       "cat": "Tech",
       "hue": 205,
       "source": "Ars Technica",
@@ -49,92 +159,11 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "link": "https://usb2shell.com/",
-      "summary": "",
-      "published": "2026-11-30T21:26:04.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Behringer shuts down its German development center after 37 Years",
-      "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-      "summary": "",
-      "published": "2026-11-30T20:35:08.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
       "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
       "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
       "published": "2026-11-30T20:13:36.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "link": "https://www.crowdgpt.net/",
-      "summary": "",
-      "published": "2026-11-30T19:48:01.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-      "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
-      "published": "2026-11-30T19:45:37.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
-      "link": "https://scottaaronson.blog/?p=10405",
-      "summary": "",
-      "published": "2026-11-30T19:38:04.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "What Spain's election means for Europe",
-      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "published": "2026-11-30T19:23:04.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "published": "2026-11-30T18:41:40.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
-      "published": "2026-11-30T17:12:42.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-      "published": "2026-11-30T15:46:43.000Z"
     },
     {
       "cat": "Science",
@@ -218,15 +247,6 @@
       "published": "2026-11-27T10:01:00.000Z"
     },
     {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "The strategy behind those Black Friday deals",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6054055/the-strategy-behind-those-black-friday-deals",
-      "summary": "We get the inside scoop in how a Black Friday discount deal comes together.",
-      "published": "2026-11-27T09:46:04.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "The Guardian",
@@ -252,24 +272,6 @@
       "link": "https://aeon.co/videos/a-lebanese-architects-mission-to-build-structures-that-heal",
       "summary": "In the work of the Lebanese architect Lina Ghotmeh, the scars of the past inform resilient buildings for the future - by Aeon Video Watch on Aeon",
       "published": "2026-11-26T11:01:00.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "The pretendian wars",
-      "link": "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft",
-      "summary": "To falsely claim Indigenous identity is not a frivolous mistake. It’s a grave theft, and the stakes are getting higher - by Dina Gilio-Whitaker Read on Aeon",
-      "published": "2026-11-26T11:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
-      "link": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
-      "summary": "A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
-      "published": "2026-11-26T05:23:18.000Z"
     },
     {
       "cat": "World",
