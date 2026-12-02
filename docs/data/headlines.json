@@ -1,14 +1,176 @@
 {
-  "fetchedAt": "2026-12-01T11:26:21.031Z",
+  "fetchedAt": "2026-12-02T09:17:49.611Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "DeepMind's Model for Cancer Therapies",
+      "link": "https://deepmind.google/models/gemma/cellgemma/",
+      "summary": "",
+      "published": "2026-12-02T08:41:23.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Minimal dark mode styles for Hacker News",
+      "link": "https://antonz.org/hn-dark-mode/",
+      "summary": "",
+      "published": "2026-12-02T07:16:12.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+      "link": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+      "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the…",
+      "published": "2026-12-02T07:00:25.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-      "published": "2026-12-01T11:19:10.000Z"
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "published": "2026-12-02T05:04:02.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "published": "2026-12-02T04:45:43.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "published": "2026-12-02T04:17:13.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "TinyGo 0.45.0",
+      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "summary": "",
+      "published": "2026-12-02T03:49:59.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "OpenMono: The open-source mono font",
+      "link": "https://openmono.com/",
+      "summary": "",
+      "published": "2026-12-02T02:50:06.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "link": "https://github.com/Vinay-Umrethe/heretic",
+      "summary": "",
+      "published": "2026-12-02T02:30:49.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+      "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+      "published": "2026-12-02T01:15:13.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+      "published": "2026-12-02T00:23:36.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Legendary investor Warren Buffett dies",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+      "summary": "Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
+      "published": "2026-12-01T23:20:45.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "summary": "The FAA head flagged a tech issue without committing to a better process.",
+      "published": "2026-12-01T22:51:08.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "published": "2026-12-01T21:21:33.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "published": "2026-12-01T21:10:04.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Making cement in seconds just needs a really big microwave",
+      "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "summary": "Approach can also recycle material from ground-up concrete.",
+      "published": "2026-12-01T21:01:18.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "published": "2026-12-01T19:17:08.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+      "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
+      "published": "2026-12-01T18:10:24.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+      "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
+      "published": "2026-12-01T11:30:00.000Z"
     },
     {
       "cat": "Curiosity",
@@ -21,149 +183,23 @@
       "aiSummary": true
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
-      "published": "2026-12-01T10:46:38.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
-      "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-      "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
-      "published": "2026-12-01T10:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Fewer customers, fewer jobs: the economic price of Trump's mass deportations",
+      "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
       "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
       "summary": "According to reporting by NPR",
       "published": "2026-12-01T10:00:00.000Z",
       "aiSummary": true
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
-      "published": "2026-12-01T09:58:55.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Hetzner Inference API",
-      "link": "https://www.hetzner.com/ai/inference-api/",
-      "summary": "",
-      "published": "2026-12-01T08:51:47.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Bob's Company",
-      "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "summary": "",
-      "published": "2026-12-01T08:46:34.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Anthropic says it has found potential flaws in encryption technology",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-      "published": "2026-12-01T08:40:34.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "C++ Needs to Catch Up, and Fast",
-      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-      "summary": "",
-      "published": "2026-12-01T08:18:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-      "published": "2026-12-01T07:59:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "RIP, Kovacs",
-      "link": "https://aphyr.com/posts/432-rip-kovacs",
-      "summary": "",
-      "published": "2026-12-01T07:10:21.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "link": "https://blog.cloudflare.com/open-clairic/",
-      "summary": "",
-      "published": "2026-12-01T03:08:58.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-      "summary": "\"We made our accounting folks extremely ecstatic.\"",
-      "published": "2026-11-30T23:29:26.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "published": "2026-11-30T22:19:21.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "published": "2026-11-30T22:07:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Apple launches its first (RED) products in three years",
-      "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "summary": "(RED) Apple products return for World AIDS day.",
-      "published": "2026-11-30T21:27:12.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "published": "2026-11-30T20:13:36.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "summary": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+      "published": "2026-12-01T10:00:00.000Z"
     },
     {
       "cat": "Science",
@@ -211,24 +247,6 @@
       "published": "2026-11-30T05:00:30.000Z"
     },
     {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
-      "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
-      "published": "2026-11-29T13:31:15.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-      "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
-      "published": "2026-11-29T02:03:19.000Z"
-    },
-    {
       "cat": "Curiosity",
       "hue": 280,
       "source": "Aeon",
@@ -236,15 +254,6 @@
       "link": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
       "summary": "We have an astonishing number of models of how the mind works. All of them neglect something essential - by David Colaço & Philipp Haueis Read on Aeon",
       "published": "2026-11-27T11:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Can luxury save Macy's?",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-      "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
-      "published": "2026-11-27T10:01:00.000Z"
     },
     {
       "cat": "World",
@@ -282,15 +291,6 @@
       "summary": "At least 31 people were killed",
       "published": "2026-11-26T00:39:10.000Z",
       "aiSummary": true
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-      "link": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-      "summary": "Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national park A Swiss tourist has been killed and British and American tourists have been injured when a…",
-      "published": "2026-11-25T14:03:18.000Z"
     },
     {
       "cat": "Science",

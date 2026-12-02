@@ -1,24 +1,48 @@
 {
-  "date": "2026-12-1",
+  "date": "2026-12-2",
   "items": [
     {
-      "id": "live_0_1e2ck9g",
+      "id": "fb_0_1vbn93x",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_1_ajxlgc",
       "cat": "Science",
       "hue": 160,
-      "text": "Read: “How M.C. Escher’s Art Creates Bizarre Mathematical Worlds”",
-      "summary": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical…",
+      "text": "Read: “Network Researchers Nail Down Theory of ‘Perfect Resilience’”",
+      "summary": "When links in a communication network go down, messages can get routed in a loop. Computer scientists now know that four simple network structures are to blame. The post Network Researchers Nail Down Theory of ‘Perfect…",
       "aiSummary": false,
       "source": {
         "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/"
+        "u": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"
       },
       "isLive": true
     },
     {
-      "id": "fb_1_1dk0ror",
+      "id": "live_2_1ksm33h",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “What was coding?”",
+      "summary": "While AI is rapidly",
+      "aiSummary": true,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_3_52cf02",
       "cat": "Sports",
       "hue": 220,
-      "text": "Read one feature on a current storyline in a sport you actually follow.",
+      "text": "Read about a legendary rivalry or record in sports history.",
       "source": {
         "n": "ESPN",
         "u": "https://www.espn.com"
@@ -26,53 +50,29 @@
       "isLive": false
     },
     {
-      "id": "live_2_wxf7eu",
+      "id": "live_4_bs0gu3",
       "cat": "World",
       "hue": 190,
-      "text": "Read: “Nvidia's Huang faces national security questions from Congress over alleged China spy”",
-      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "text": "Read: “Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind”",
+      "summary": "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscape As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved…",
       "aiSummary": false,
       "source": {
-        "n": "BBC World",
-        "u": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+        "n": "The Guardian",
+        "u": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind"
       },
       "isLive": true
     },
     {
-      "id": "live_3_qx7gig",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “Why Thanksgiving Football Emerged as an American Tradition in the Aftermath of the Civil War”",
-      "summary": "In 1863, Abraham Lincoln declared Thanksgiving a national holiday in a bid to promote unity. The first Thanksgiving football game took place six years later, and the NFL is still finding ways to expand its role in the…",
-      "aiSummary": false,
+      "id": "fb_5_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_4_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_5_1ny0hiq",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one Ars Technica piece tagged AI.",
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/ai/"
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
       },
       "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-01T11:26:21.031Z"
+  "fetchedAt": "2026-12-02T09:17:49.611Z"
 }
