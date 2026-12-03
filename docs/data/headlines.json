@@ -1,23 +1,212 @@
 {
-  "fetchedAt": "2026-12-02T09:17:49.611Z",
+  "fetchedAt": "2026-12-03T11:52:30.358Z",
   "items": [
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "A people’s history of cement",
+      "link": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
+      "summary": "Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Watch on Aeon",
+      "published": "2026-12-03T11:01:00.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "Should women be kings?",
+      "link": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+      "summary": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
+      "published": "2026-12-03T11:00:00.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "published": "2026-12-03T10:52:23.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "DeepMind's Model for Cancer Therapies",
-      "link": "https://deepmind.google/models/gemma/cellgemma/",
-      "summary": "",
-      "published": "2026-12-02T08:41:23.000Z"
+      "source": "Ars Technica",
+      "title": "Amazon just broke its own record for the largest launch contract in history",
+      "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+      "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+      "published": "2026-12-03T10:31:08.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Minimal dark mode styles for Hacker News",
-      "link": "https://antonz.org/hn-dark-mode/",
+      "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+      "link": "https://data.yappman.com/shelf-price-index/",
       "summary": "",
-      "published": "2026-12-02T07:16:12.000Z"
+      "published": "2026-12-03T10:23:15.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "published": "2026-12-03T10:18:30.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "published": "2026-12-03T09:49:12.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "published": "2026-12-03T08:42:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Anatomy of an AI Kill Chain",
+      "link": "https://ai-killchain.airwars.org",
+      "summary": "",
+      "published": "2026-12-03T08:18:38.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "summary": "",
+      "published": "2026-12-03T08:07:51.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "published": "2026-12-03T07:16:28.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "link": "https://jiga.io/about-us/",
+      "summary": "",
+      "published": "2026-12-03T07:00:05.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+      "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965,…",
+      "published": "2026-12-03T05:00:42.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "link": "https://github.com/dellarb/registreasy",
+      "summary": "",
+      "published": "2026-12-03T04:53:34.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "summary": "The test unfolded several hundred miles above Earth in late October.",
+      "published": "2026-12-03T00:54:35.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+      "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the…",
+      "published": "2026-12-03T00:01:35.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Our 24 favorite Michael Caine performances",
+      "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
+      "published": "2026-12-02T21:59:12.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
+      "published": "2026-12-02T21:41:40.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "published": "2026-12-02T20:35:19.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+      "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+      "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it…",
+      "published": "2026-12-02T16:56:00.000Z"
+    },
+    {
+      "cat": "Science",
+      "hue": 160,
+      "source": "Quanta Magazine",
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "summary": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+      "published": "2026-12-02T14:55:39.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "Gold man",
+      "link": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
+      "summary": "A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status - by Aeon Video Watch on Aeon",
+      "published": "2026-12-02T11:01:00.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+      "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+      "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
+      "published": "2026-12-02T10:00:00.000Z"
     },
     {
       "cat": "World",
@@ -29,78 +218,6 @@
       "published": "2026-12-02T07:00:25.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-      "published": "2026-12-02T05:04:02.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
-      "published": "2026-12-02T04:45:43.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-      "published": "2026-12-02T04:17:13.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "TinyGo 0.45.0",
-      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-      "summary": "",
-      "published": "2026-12-02T03:49:59.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "OpenMono: The open-source mono font",
-      "link": "https://openmono.com/",
-      "summary": "",
-      "published": "2026-12-02T02:50:06.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Repository Is Maintained by the New Official Heretic Community",
-      "link": "https://github.com/Vinay-Umrethe/heretic",
-      "summary": "",
-      "published": "2026-12-02T02:30:49.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "India wants a bigger parliament – but who wins, who loses?",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-      "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
-      "published": "2026-12-02T01:15:13.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
-      "published": "2026-12-02T00:23:36.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -108,51 +225,6 @@
       "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
       "summary": "Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
       "published": "2026-12-01T23:20:45.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
-      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-      "summary": "The FAA head flagged a tech issue without committing to a better process.",
-      "published": "2026-12-01T22:51:08.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "German company sets its sights on super heavy rocket after historic launch",
-      "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-      "published": "2026-12-01T21:21:33.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-      "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
-      "published": "2026-12-01T21:10:04.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Making cement in seconds just needs a really big microwave",
-      "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "summary": "Approach can also recycle material from ground-up concrete.",
-      "published": "2026-12-01T21:01:18.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "published": "2026-12-01T19:17:08.000Z"
     },
     {
       "cat": "Business",
@@ -180,16 +252,6 @@
       "link": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
       "summary": "While AI is rapidly",
       "published": "2026-12-01T11:00:00.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
-      "summary": "According to reporting by NPR",
-      "published": "2026-12-01T10:00:00.000Z",
       "aiSummary": true
     },
     {
@@ -229,15 +291,6 @@
       "published": "2026-11-30T11:01:00.000Z"
     },
     {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Striving blind and raw",
-      "link": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
-      "summary": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too - by David Bather Woods Read on Aeon",
-      "published": "2026-11-30T11:00:00.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "The Guardian",
@@ -245,52 +298,6 @@
       "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
       "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE)…",
       "published": "2026-11-30T05:00:30.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "The energy of thought",
-      "link": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
-      "summary": "We have an astonishing number of models of how the mind works. All of them neglect something essential - by David Colaço & Philipp Haueis Read on Aeon",
-      "published": "2026-11-27T11:00:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
-      "link": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
-      "summary": "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscape As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved…",
-      "published": "2026-11-27T06:00:56.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
-      "link": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
-      "summary": "The US and Russia’s candidate for secretary general is on a charm offensive. Can she overcome London’s resistance to her bid? Lana Nusseibeh is in Britain this week, attempting to present herself as a potential future…",
-      "published": "2026-11-26T12:37:42.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Lina Ghotmeh: archaeology of the future",
-      "link": "https://aeon.co/videos/a-lebanese-architects-mission-to-build-structures-that-heal",
-      "summary": "In the work of the Lebanese architect Lina Ghotmeh, the scars of the past inform resilient buildings for the future - by Aeon Video Watch on Aeon",
-      "published": "2026-11-26T11:01:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-      "link": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-      "summary": "At least 31 people were killed",
-      "published": "2026-11-26T00:39:10.000Z",
-      "aiSummary": true
     },
     {
       "cat": "Science",
@@ -354,15 +361,6 @@
       "link": "https://www.smithsonianmag.com/history/scandinavian-countries-slowly-converted-christianity-crusades-took-form-viking-raids-180989836/",
       "summary": "A new book by historian Thomas Williams closes the gap between the two cultures and brings some otherwise unfamiliar medieval figures and events to life",
       "published": "2026-11-19T12:00:00.000Z"
-    },
-    {
-      "cat": "Science",
-      "hue": 160,
-      "source": "Quanta Magazine",
-      "title": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds",
-      "link": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
-      "summary": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical…",
-      "published": "2026-11-18T15:51:40.000Z"
     }
   ],
   "failed": 0

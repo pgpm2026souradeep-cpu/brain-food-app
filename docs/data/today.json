@@ -1,8 +1,67 @@
 {
-  "date": "2026-12-2",
+  "date": "2026-12-3",
   "items": [
     {
-      "id": "fb_0_1vbn93x",
+      "id": "fb_0_1dk0ror",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read one feature on a current storyline in a sport you actually follow.",
+      "source": {
+        "n": "ESPN",
+        "u": "https://www.espn.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_1_1sqd1tv",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “Record-breaking El Niño pushes global temperatures to new heights”",
+      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "aiSummary": false,
+      "source": {
+        "n": "BBC World",
+        "u": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_2_11fzkfo",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Learn one director's signature style and why critics keep talking about it.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_3_1trofot",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Court forces Kalshi to stop offering underage sports gambling in New York”",
+      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "aiSummary": false,
+      "source": {
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_5_1vbn93x",
       "cat": "AI",
       "hue": 265,
       "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
@@ -11,68 +70,7 @@
         "u": "https://en.wikipedia.org"
       },
       "isLive": false
-    },
-    {
-      "id": "live_1_ajxlgc",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “Network Researchers Nail Down Theory of ‘Perfect Resilience’”",
-      "summary": "When links in a communication network go down, messages can get routed in a loop. Computer scientists now know that four simple network structures are to blame. The post Network Researchers Nail Down Theory of ‘Perfect…",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_2_1ksm33h",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “What was coding?”",
-      "summary": "While AI is rapidly",
-      "aiSummary": true,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_3_52cf02",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read about a legendary rivalry or record in sports history.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_4_bs0gu3",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind”",
-      "summary": "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscape As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved…",
-      "aiSummary": false,
-      "source": {
-        "n": "The Guardian",
-        "u": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_5_1aqqjjn",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-02T09:17:49.611Z"
+  "fetchedAt": "2026-12-03T11:52:30.358Z"
 }
