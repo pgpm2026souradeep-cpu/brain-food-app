@@ -1,23 +1,140 @@
 {
-  "fetchedAt": "2026-12-04T07:28:40.787Z",
+  "fetchedAt": "2026-12-04T16:18:43.057Z",
   "items": [
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "published": "2026-12-04T07:16:32.000Z"
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "published": "2026-12-04T16:09:39.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "link": "https://cleanyour.tv",
+      "summary": "",
+      "published": "2026-12-04T15:44:29.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "published": "2026-12-04T15:41:38.000Z"
+    },
+    {
+      "cat": "Science",
+      "hue": 160,
+      "source": "Quanta Magazine",
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "summary": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing…",
+      "published": "2026-12-04T15:16:26.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "link": "https://tarides.com/blog/2026-11-26-wax/",
+      "summary": "",
+      "published": "2026-12-04T15:12:21.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "An unprecedented El Niño is making a bad climate situation worse",
+      "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+      "published": "2026-12-04T14:59:01.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "link": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "summary": "",
+      "published": "2026-12-04T14:37:23.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "summary": "",
+      "published": "2026-12-04T13:52:04.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "summary": "",
+      "published": "2026-12-04T13:35:38.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Wall Street to launch all-night share trading",
+      "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+      "published": "2026-12-04T13:26:00.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
       "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-      "published": "2026-12-04T07:12:22.000Z"
+      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "published": "2026-12-04T12:00:42.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "summary": "Help yourself to prizes by helping us raise money for good causes.",
+      "published": "2026-12-04T12:00:10.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "How confidence hurts you (in sports betting)",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+      "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+      "published": "2026-12-04T12:00:00.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "When I vanished",
+      "link": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+      "summary": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon",
+      "published": "2026-12-04T11:00:00.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "AI agents can save you money — but this is what you have to give up",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+      "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+      "published": "2026-12-04T10:00:00.000Z"
     },
     {
       "cat": "World",
@@ -29,76 +146,13 @@
       "published": "2026-12-04T07:00:39.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Future of Software Is Open Source",
-      "link": "https://bexx.io/post/future-of-software-is-open-source/",
-      "summary": "",
-      "published": "2026-12-04T06:34:56.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "summary": "",
-      "published": "2026-12-04T05:16:56.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
       "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
       "published": "2026-12-04T04:38:48.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-      "published": "2026-12-04T04:22:31.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-      "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "summary": "",
-      "published": "2026-12-04T04:17:06.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "summary": "",
-      "published": "2026-12-04T04:14:12.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Qwen4-35B-A3B",
-      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "",
-      "published": "2026-12-04T02:12:12.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "published": "2026-12-04T01:41:18.000Z"
     },
     {
       "cat": "Tech",
@@ -115,7 +169,7 @@
       "source": "Ars Technica",
       "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
       "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "summary": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
       "published": "2026-12-03T22:27:30.000Z"
     },
     {
@@ -126,24 +180,6 @@
       "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
       "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
       "published": "2026-12-03T21:38:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Two intact royal tombs discovered in Guatemalan jungle",
-      "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
-      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
-      "published": "2026-12-03T20:35:00.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
-      "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
-      "summary": "Happy Rocky Day!",
-      "published": "2026-12-03T20:22:32.000Z"
     },
     {
       "cat": "Business",
@@ -254,24 +290,6 @@
       "published": "2026-12-01T23:20:45.000Z"
     },
     {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-      "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
-      "published": "2026-12-01T18:10:24.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
-      "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
-      "published": "2026-12-01T11:30:00.000Z"
-    },
-    {
       "cat": "Curiosity",
       "hue": 280,
       "source": "Aeon",
@@ -298,15 +316,6 @@
       "link": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/",
       "summary": "Lorenz Hemicker learned that his paternal grandfather, Ernst, had overseen the digging of the pits where the Nazis and their Latvian collaborators shot the victims of the 1941 Rumbula Massacre",
       "published": "2026-11-30T12:15:00.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Cricket, grasshopper and beetle jumps",
-      "link": "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty",
-      "summary": "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit - by Aeon Video Watch on Aeon",
-      "published": "2026-11-30T11:01:00.000Z"
     },
     {
       "cat": "Science",
@@ -343,15 +352,6 @@
       "link": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/",
       "summary": "In 1863, Abraham Lincoln declared Thanksgiving a national holiday in a bid to promote unity. The first Thanksgiving football game took place six years later, and the NFL is still finding ways to expand its role in the…",
       "published": "2026-11-23T12:45:00.000Z"
-    },
-    {
-      "cat": "Science",
-      "hue": 160,
-      "source": "Quanta Magazine",
-      "title": "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
-      "link": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
-      "summary": "When links in a communication network go down, messages can get routed in a loop. Computer scientists now know that four simple network structures are to blame. The post Network Researchers Nail Down Theory of ‘Perfect…",
-      "published": "2026-11-20T14:50:41.000Z"
     },
     {
       "cat": "History",
