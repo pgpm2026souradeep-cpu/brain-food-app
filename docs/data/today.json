@@ -1,67 +1,19 @@
 {
-  "date": "2026-12-3",
+  "date": "2026-12-4",
   "items": [
     {
-      "id": "fb_0_1dk0ror",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read one feature on a current storyline in a sport you actually follow.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_1_1sqd1tv",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “Record-breaking El Niño pushes global temperatures to new heights”",
-      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-      "aiSummary": false,
-      "source": {
-        "n": "BBC World",
-        "u": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_2_11fzkfo",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Learn one director's signature style and why critics keep talking about it.",
-      "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_3_1trofot",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Court forces Kalshi to stop offering underage sports gambling in New York”",
-      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_4_est6y2",
+      "id": "fb_0_1pesh10",
       "cat": "Geography",
       "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
       },
       "isLive": false
     },
     {
-      "id": "fb_5_1vbn93x",
+      "id": "fb_1_1vbn93x",
       "cat": "AI",
       "hue": 265,
       "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
@@ -70,7 +22,57 @@
         "u": "https://en.wikipedia.org"
       },
       "isLive": false
+    },
+    {
+      "id": "live_2_1dqh2og",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Should women be kings?”",
+      "summary": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_3_aey3mn",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter”",
+      "summary": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_4b6g1y",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_5_1tcc066",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “In Peacock's 'Dig,' Amy Poehler Plays an Archaeologist Who Discovers an Extraordinary Statue in Greece. What Do Real Experts Think of the TV Series?”",
+      "summary": "Co-created by Michael Schur, the show is based on Kate Myers' 2023 novel, \"Excavations.\" All ten episodes will be available to stream on November 23",
+      "aiSummary": false,
+      "source": {
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/in-peacocks-dig-amy-poehler-plays-an-archaeologist-who-discovers-an-extraordinary-statue-in-greece-what-do-real-experts-think-of-the-tv-series-180989869/"
+      },
+      "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-03T11:52:30.358Z"
+  "fetchedAt": "2026-12-04T07:28:40.787Z"
 }
