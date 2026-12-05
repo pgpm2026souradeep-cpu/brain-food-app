@@ -1,56 +1,8 @@
 {
-  "date": "2026-12-4",
+  "date": "2026-12-5",
   "items": [
     {
-      "id": "fb_0_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_1_1vbn93x",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_2_1dqh2og",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Should women be kings?”",
-      "summary": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_3_aey3mn",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter”",
-      "summary": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_4_4b6g1y",
+      "id": "fb_0_4b6g1y",
       "cat": "Movies",
       "hue": 5,
       "text": "Read one in-depth review of a classic film you haven't seen.",
@@ -61,18 +13,68 @@
       "isLive": false
     },
     {
-      "id": "live_5_1tcc066",
+      "id": "live_1_zxskxy",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “My OpenAI Dot made a discovery without me asking”",
+      "summary": "",
+      "aiSummary": false,
+      "source": {
+        "n": "Hacker News",
+        "u": "https://echo.ls/dots-cwc/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_2_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_3_fngfj6",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “New hires need critical-thinking skills more than AI tricks, companies say”",
+      "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
+      "aiSummary": false,
+      "source": {
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_4_qx7gig",
       "cat": "History",
       "hue": 30,
-      "text": "Read: “In Peacock's 'Dig,' Amy Poehler Plays an Archaeologist Who Discovers an Extraordinary Statue in Greece. What Do Real Experts Think of the TV Series?”",
-      "summary": "Co-created by Michael Schur, the show is based on Kate Myers' 2023 novel, \"Excavations.\" All ten episodes will be available to stream on November 23",
+      "text": "Read: “Why Thanksgiving Football Emerged as an American Tradition in the Aftermath of the Civil War”",
+      "summary": "In 1863, Abraham Lincoln declared Thanksgiving a national holiday in a bid to promote unity. The first Thanksgiving football game took place six years later, and the NFL is still finding ways to expand its role in the…",
       "aiSummary": false,
       "source": {
         "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/in-peacocks-dig-amy-poehler-plays-an-archaeologist-who-discovers-an-extraordinary-statue-in-greece-what-do-real-experts-think-of-the-tv-series-180989869/"
+        "u": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_5_1ocg8o6",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “Detention of Nigerian journalists under cyberstalking law prompts outrage”",
+      "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who…",
+      "aiSummary": false,
+      "source": {
+        "n": "The Guardian",
+        "u": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-04T07:28:40.787Z"
+  "fetchedAt": "2026-12-05T04:35:40.795Z"
 }
