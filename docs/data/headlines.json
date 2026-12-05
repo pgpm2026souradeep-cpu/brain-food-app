@@ -1,32 +1,96 @@
 {
-  "fetchedAt": "2026-12-05T13:57:36.432Z",
+  "fetchedAt": "2026-12-05T21:44:24.814Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Why not rewrite ESLint in Rust?",
-      "link": "https://github.com/eslint/eslint/discussions/21626",
+      "title": "I'm Archiving the GTK Bindings",
+      "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
       "summary": "",
-      "published": "2026-12-05T13:19:55.000Z"
+      "published": "2026-12-05T21:14:57.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "EmuStudio 0.50 – write and debug code on vintage computers",
-      "link": "https://www.emustudio.net/",
+      "title": "Science Fiction for People Who Hate Science Fiction",
+      "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
       "summary": "",
-      "published": "2026-12-05T13:07:21.000Z"
+      "published": "2026-12-05T21:10:19.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "published": "2026-12-05T21:02:42.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Why/Arguments:* Defense cites his",
+      "published": "2026-12-05T20:46:13.000Z",
+      "aiSummary": true
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-      "link": "https://github.com/microtun/microtun-boot",
+      "title": "Anthropic is not living up to its ideals",
+      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
       "summary": "",
-      "published": "2026-12-05T12:50:49.000Z"
+      "published": "2026-12-05T20:43:01.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "published": "2026-12-05T20:30:55.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "summary": "\"China appears to have done something the United States has not done.\"",
+      "published": "2026-12-05T20:24:32.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "The need for at least a third mobile OS option",
+      "link": "https://blog.ovalerio.net/archives/3359",
+      "summary": "",
+      "published": "2026-12-05T19:30:07.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
+      "summary": "",
+      "published": "2026-12-05T19:12:56.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "published": "2026-12-05T19:04:15.000Z"
     },
     {
       "cat": "Business",
@@ -38,49 +102,13 @@
       "published": "2026-12-05T12:39:55.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "published": "2026-12-05T12:28:39.000Z"
-    },
-    {
       "cat": "Tech",
       "hue": 205,
       "source": "Ars Technica",
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
       "published": "2026-12-05T12:00:40.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
-      "link": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
-      "summary": "",
-      "published": "2026-12-05T11:57:53.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "published": "2026-12-05T11:46:11.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "I'm Done Playing with My Python",
-      "link": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
-      "summary": "",
-      "published": "2026-12-05T11:21:20.000Z"
     },
     {
       "cat": "World",
@@ -90,25 +118,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
       "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
       "published": "2026-12-05T10:04:08.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "published": "2026-12-05T06:05:38.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "summary": "According to a",
-      "published": "2026-12-05T03:48:08.000Z",
-      "aiSummary": true
     },
     {
       "cat": "Tech",
@@ -136,15 +145,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
       "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
       "published": "2026-12-04T21:12:07.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "published": "2026-12-04T20:37:49.000Z"
     },
     {
       "cat": "Science",
