@@ -1,105 +1,123 @@
 {
-  "fetchedAt": "2026-12-06T11:16:43.001Z",
+  "fetchedAt": "2026-12-06T19:26:46.106Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "summary": "",
+      "published": "2026-12-06T18:38:33.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "published": "2026-12-06T18:02:44.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "How fast can you break an elliptic curve?",
+      "link": "https://ecdlp.live/",
+      "summary": "",
+      "published": "2026-12-06T17:44:04.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "published": "2026-12-06T17:29:12.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "link": "https://opsh.dev/",
+      "summary": "",
+      "published": "2026-12-06T17:20:26.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "summary": "",
+      "published": "2026-12-06T17:08:35.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "US home prices: record highs in dollars, but not after inflation",
+      "link": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
+      "summary": "",
+      "published": "2026-12-06T17:06:56.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "published": "2026-12-06T16:45:42.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "published": "2026-12-06T16:45:33.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "summary": "According to the Israel Defense Forces (",
+      "published": "2026-12-06T12:17:02.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "published": "2026-12-06T12:15:42.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
       "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
       "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
       "published": "2026-12-06T10:51:18.000Z"
     },
     {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
-      "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+      "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
       "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-      "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled.",
+      "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
       "published": "2026-12-06T10:00:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "summary": "According to the Israel Defense Forces (",
-      "published": "2026-12-06T09:08:08.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "summary": "",
-      "published": "2026-12-06T07:53:47.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Minisign 2 Is Here",
-      "link": "https://00f.net/2026/12/04/minisign2/",
-      "summary": "",
-      "published": "2026-12-06T06:49:14.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-      "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-      "summary": "",
-      "published": "2026-12-06T06:12:48.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "summary": "",
-      "published": "2026-12-06T05:37:18.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-      "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-      "summary": "",
-      "published": "2026-12-06T05:32:56.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "published": "2026-12-06T03:21:21.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-      "published": "2026-12-06T03:04:45.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "published": "2026-12-05T21:48:29.000Z"
     },
     {
       "cat": "Tech",
@@ -136,24 +154,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
       "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
       "published": "2026-12-04T22:52:03.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-      "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-      "summary": "LA used 100+ people and 2 helicopters in search for man.",
-      "published": "2026-12-04T22:14:15.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
-      "published": "2026-12-04T21:12:07.000Z"
     },
     {
       "cat": "Science",
