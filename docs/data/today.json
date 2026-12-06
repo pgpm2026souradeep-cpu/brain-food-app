@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-5",
+  "date": "2026-12-6",
   "items": [
     {
-      "id": "fb_0_4b6g1y",
+      "id": "fb_0_11fzkfo",
       "cat": "Movies",
       "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "text": "Learn one director's signature style and why critics keep talking about it.",
       "source": {
         "n": "RogerEbert.com",
         "u": "https://www.rogerebert.com"
@@ -13,68 +13,66 @@
       "isLive": false
     },
     {
-      "id": "live_1_zxskxy",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “My OpenAI Dot made a discovery without me asking”",
-      "summary": "",
+      "id": "live_1_6qbfac",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “The Incredible, Elegant DNA Repair System Makes Gene Editing Work”",
+      "summary": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies. The post The Incredible, Elegant DNA…",
       "aiSummary": false,
       "source": {
-        "n": "Hacker News",
-        "u": "https://echo.ls/dots-cwc/"
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"
       },
       "isLive": true
     },
     {
-      "id": "fb_2_est6y2",
+      "id": "fb_2_1pesh10",
       "cat": "Geography",
       "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
       },
       "isLive": false
     },
     {
-      "id": "live_3_fngfj6",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “New hires need critical-thinking skills more than AI tricks, companies say”",
-      "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
-      "aiSummary": false,
+      "id": "fb_3_52cf02",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read about a legendary rivalry or record in sports history.",
       "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking"
+        "n": "ESPN",
+        "u": "https://www.espn.com"
       },
-      "isLive": true
+      "isLive": false
     },
     {
-      "id": "live_4_qx7gig",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “Why Thanksgiving Football Emerged as an American Tradition in the Aftermath of the Civil War”",
-      "summary": "In 1863, Abraham Lincoln declared Thanksgiving a national holiday in a bid to promote unity. The first Thanksgiving football game took place six years later, and the NFL is still finding ways to expand its role in the…",
-      "aiSummary": false,
-      "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_5_1ocg8o6",
+      "id": "live_4_ofbo12",
       "cat": "World",
       "hue": 190,
-      "text": "Read: “Detention of Nigerian journalists under cyberstalking law prompts outrage”",
-      "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who…",
+      "text": "Read: “UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate”",
+      "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it…",
       "aiSummary": false,
       "source": {
         "n": "The Guardian",
-        "u": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo"
+        "u": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_5_jrqnzi",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt”",
+      "summary": "LA used 100+ people and 2 helicopters in search for man.",
+      "aiSummary": false,
+      "source": {
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-05T04:35:40.795Z"
+  "fetchedAt": "2026-12-06T02:55:12.027Z"
 }
