@@ -1,14 +1,69 @@
 {
-  "fetchedAt": "2026-12-06T19:26:46.106Z",
+  "fetchedAt": "2026-12-07T01:23:39.016Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "published": "2026-12-07T00:45:21.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+      "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
       "summary": "",
-      "published": "2026-12-06T18:38:33.000Z"
+      "published": "2026-12-06T23:51:36.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "summary": "Broader Context/Analogy",
+      "published": "2026-12-06T23:45:32.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "French chateau owner takes Google to court over fake reviews",
+      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+      "summary": "",
+      "published": "2026-12-06T23:06:06.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "summary": "",
+      "published": "2026-12-06T22:59:51.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "link": "https://twitter.com/game00dev/status/2129709935953076495",
+      "summary": "",
+      "published": "2026-12-06T22:53:09.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "published": "2026-12-06T22:43:46.000Z"
     },
     {
       "cat": "World",
@@ -22,56 +77,11 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "How fast can you break an elliptic curve?",
-      "link": "https://ecdlp.live/",
-      "summary": "",
-      "published": "2026-12-06T17:44:04.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
       "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
       "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
       "published": "2026-12-06T17:29:12.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "link": "https://opsh.dev/",
-      "summary": "",
-      "published": "2026-12-06T17:20:26.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary": "",
-      "published": "2026-12-06T17:08:35.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "US home prices: record highs in dollars, but not after inflation",
-      "link": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
-      "summary": "",
-      "published": "2026-12-06T17:06:56.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-      "published": "2026-12-06T16:45:42.000Z"
     },
     {
       "cat": "World",
@@ -86,11 +96,10 @@
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "summary": "According to the Israel Defense Forces (",
-      "published": "2026-12-06T12:17:02.000Z",
-      "aiSummary": true
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "published": "2026-12-06T13:04:25.000Z"
     },
     {
       "cat": "Tech",
@@ -100,15 +109,6 @@
       "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
       "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
       "published": "2026-12-06T12:15:42.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "published": "2026-12-06T10:51:18.000Z"
     },
     {
       "cat": "Business",

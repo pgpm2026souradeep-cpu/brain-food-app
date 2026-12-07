@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-6",
+  "date": "2026-12-7",
   "items": [
     {
-      "id": "fb_0_11fzkfo",
+      "id": "live_0_139wkhp",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “Does Behavior Emerge From Beyond the Physical World?”",
+      "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical…",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_1_yj4n9r",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “When I vanished”",
+      "summary": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_2_153zels",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?”",
+      "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great…",
+      "aiSummary": false,
+      "source": {
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_3_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_4_rh4h4f",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read one current public-health brief.",
+      "source": {
+        "n": "NIH News",
+        "u": "https://www.nih.gov/news-events"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_5_4b6g1y",
       "cat": "Movies",
       "hue": 5,
-      "text": "Learn one director's signature style and why critics keep talking about it.",
+      "text": "Read one in-depth review of a classic film you haven't seen.",
       "source": {
         "n": "RogerEbert.com",
         "u": "https://www.rogerebert.com"
       },
       "isLive": false
-    },
-    {
-      "id": "live_1_6qbfac",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “The Incredible, Elegant DNA Repair System Makes Gene Editing Work”",
-      "summary": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies. The post The Incredible, Elegant DNA…",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_2_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_3_52cf02",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read about a legendary rivalry or record in sports history.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_4_ofbo12",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate”",
-      "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it…",
-      "aiSummary": false,
-      "source": {
-        "n": "The Guardian",
-        "u": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_5_jrqnzi",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt”",
-      "summary": "LA used 100+ people and 2 helicopters in search for man.",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
-      },
-      "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-06T02:55:12.027Z"
+  "fetchedAt": "2026-12-07T01:23:39.016Z"
 }
