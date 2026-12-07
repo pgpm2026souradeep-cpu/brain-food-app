@@ -1,11 +1,200 @@
 {
-  "fetchedAt": "2026-12-07T10:09:29.025Z",
+  "fetchedAt": "2026-12-07T23:56:13.393Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+      "summary": "Alleged tampering went on for 5 years.",
+      "published": "2026-12-07T22:30:19.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+      "published": "2026-12-07T22:07:54.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "California orders wireless carriers to publish accurate signal strength maps",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+      "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+      "published": "2026-12-07T21:41:12.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "summary": "",
+      "published": "2026-12-07T21:20:41.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "published": "2026-12-07T21:16:30.000Z"
+    },
     {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
-      "title": "A public radio station had to say 'Gulf of America.' Its leader quit",
+      "title": "How 23/5 stock trading could change the markets",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+      "summary": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
+      "published": "2026-12-07T21:13:50.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "summary": "",
+      "published": "2026-12-07T21:06:26.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "published": "2026-12-07T20:04:54.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "link": "https://cohere.com/blog/transcribe-2",
+      "summary": "",
+      "published": "2026-12-07T19:49:54.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Disruption with GitHub Actions",
+      "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "summary": "",
+      "published": "2026-12-07T19:30:37.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "link": "https://defyallchallenges.com/",
+      "summary": "",
+      "published": "2026-12-07T19:11:24.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "published": "2026-12-07T19:02:43.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "published": "2026-12-07T17:52:54.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "published": "2026-12-07T17:08:23.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Tesla and SpaceX call off a merger — at least for now",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+      "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
+      "published": "2026-12-07T15:38:23.000Z"
+    },
+    {
+      "cat": "Science",
+      "hue": 160,
+      "source": "Quanta Magazine",
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "summary": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of…",
+      "published": "2026-12-07T15:30:54.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "published": "2026-12-07T15:21:07.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "published": "2026-12-07T13:10:26.000Z"
+    },
+    {
+      "cat": "History",
+      "hue": 30,
+      "source": "Smithsonian",
+      "title": "This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs",
+      "link": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
+      "summary": "Centuries before social media popularized doomscrolling, Thomas Lupton's \"A Thousand Notable Things\" captivated readers with its short, easily digestible nuggets of wisdom",
+      "published": "2026-12-07T12:15:00.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "The roots weaver",
+      "link": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
+      "summary": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch on Aeon",
+      "published": "2026-12-07T11:01:00.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "Permission to belong",
+      "link": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+      "summary": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon",
+      "published": "2026-12-07T11:00:00.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
       "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
       "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
       "published": "2026-12-07T10:01:00.000Z"
@@ -14,7 +203,7 @@
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
-      "title": "Inside the playbook of aggressive skincare stores, according to former employees",
+      "title": "Former employees reveal the playbook aggressive skincare stores use to target shoppers",
       "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
       "summary": "From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week.",
       "published": "2026-12-07T10:00:00.000Z"
@@ -27,159 +216,6 @@
       "link": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours",
       "summary": "NPR's Michel Martin speaks with Bloomberg equities reporter Yiqin Shen about why five major U.S. stock exchanges are switching to trading 23 hours a day, five days a week.",
       "published": "2026-12-07T09:43:47.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-      "published": "2026-12-07T09:34:52.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-      "published": "2026-12-07T09:27:38.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-      "published": "2026-12-07T07:41:57.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Quantifying the Mathocalypse",
-      "link": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
-      "summary": "",
-      "published": "2026-12-07T05:41:56.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "published": "2026-12-07T04:25:00.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
-      "link": "https://chetaslua.github.io/pelican-ride/",
-      "summary": "",
-      "published": "2026-12-07T03:41:28.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "summary": "",
-      "published": "2026-12-07T03:31:52.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "summary": "",
-      "published": "2026-12-07T03:19:31.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "link": "https://www.cnas.org/publications/reports/sovereign-agents",
-      "summary": "",
-      "published": "2026-12-07T03:10:45.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "published": "2026-12-07T00:45:21.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-      "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
-      "published": "2026-12-06T17:29:12.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-      "published": "2026-12-06T12:15:42.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-      "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
-      "published": "2026-12-06T10:00:00.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "US official: China tested a new kind of space weapon nobody else has",
-      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-      "summary": "\"China appears to have done something the United States has not done.\"",
-      "published": "2026-12-05T20:24:32.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
-      "summary": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning.",
-      "published": "2026-12-05T12:39:55.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-      "published": "2026-12-05T12:00:40.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
-      "published": "2026-12-04T22:52:03.000Z"
     },
     {
       "cat": "Science",
@@ -281,25 +317,6 @@
       "published": "2026-12-02T14:55:39.000Z"
     },
     {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Gold man",
-      "link": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
-      "summary": "A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status - by Aeon Video Watch on Aeon",
-      "published": "2026-12-02T11:01:00.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "What was coding?",
-      "link": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "summary": "While AI is rapidly",
-      "published": "2026-12-01T11:00:00.000Z",
-      "aiSummary": true
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -336,15 +353,6 @@
       "published": "2026-11-24T12:45:00.000Z"
     },
     {
-      "cat": "Science",
-      "hue": 160,
-      "source": "Quanta Magazine",
-      "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
-      "link": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
-      "summary": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies. The post The Incredible, Elegant DNA…",
-      "published": "2026-11-23T15:27:11.000Z"
-    },
-    {
       "cat": "History",
       "hue": 30,
       "source": "Smithsonian",
@@ -352,15 +360,6 @@
       "link": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/",
       "summary": "In 1863, Abraham Lincoln declared Thanksgiving a national holiday in a bid to promote unity. The first Thanksgiving football game took place six years later, and the NFL is still finding ways to expand its role in the…",
       "published": "2026-11-23T12:45:00.000Z"
-    },
-    {
-      "cat": "History",
-      "hue": 30,
-      "source": "Smithsonian",
-      "title": "In Peacock's 'Dig,' Amy Poehler Plays an Archaeologist Who Discovers an Extraordinary Statue in Greece. What Do Real Experts Think of the TV Series?",
-      "link": "https://www.smithsonianmag.com/history/in-peacocks-dig-amy-poehler-plays-an-archaeologist-who-discovers-an-extraordinary-statue-in-greece-what-do-real-experts-think-of-the-tv-series-180989869/",
-      "summary": "Co-created by Michael Schur, the show is based on Kate Myers' 2023 novel, \"Excavations.\" All ten episodes will be available to stream on November 23",
-      "published": "2026-11-20T12:45:00.000Z"
     }
   ],
   "failed": 0
