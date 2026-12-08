@@ -1,6 +1,114 @@
 {
-  "fetchedAt": "2026-12-07T23:56:13.393Z",
+  "fetchedAt": "2026-12-08T09:40:15.425Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "published": "2026-12-08T09:33:08.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Ten years ago I asked HN for help",
+      "link": "https://news.ycombinator.com/item?id=50805617",
+      "summary": "",
+      "published": "2026-12-08T08:17:34.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "published": "2026-12-08T08:04:14.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "summary": "",
+      "published": "2026-12-08T07:00:38.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "published": "2026-12-08T05:53:15.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was…",
+      "published": "2026-12-08T05:00:51.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "North Koreans told to use app to donate for warships",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "published": "2026-12-08T04:19:33.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "published": "2026-12-08T02:25:21.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "link": "https://zhoujingyu.com/nedo/",
+      "summary": "",
+      "published": "2026-12-08T02:03:23.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "summary": "",
+      "published": "2026-12-08T01:43:08.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "link": "https://mrbruh.com/zoom/",
+      "summary": "",
+      "published": "2026-12-08T01:32:55.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
+      "published": "2026-12-08T01:09:29.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
@@ -29,24 +137,6 @@
       "published": "2026-12-07T21:41:12.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "summary": "",
-      "published": "2026-12-07T21:20:41.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "published": "2026-12-07T21:16:30.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -58,74 +148,11 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "summary": "",
-      "published": "2026-12-07T21:06:26.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-      "published": "2026-12-07T20:04:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "link": "https://cohere.com/blog/transcribe-2",
-      "summary": "",
-      "published": "2026-12-07T19:49:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Disruption with GitHub Actions",
-      "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-      "summary": "",
-      "published": "2026-12-07T19:30:37.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "link": "https://defyallchallenges.com/",
-      "summary": "",
-      "published": "2026-12-07T19:11:24.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
       "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
       "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
       "published": "2026-12-07T19:02:43.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-      "published": "2026-12-07T17:52:54.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-      "published": "2026-12-07T17:08:23.000Z"
     },
     {
       "cat": "Business",
@@ -144,24 +171,6 @@
       "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
       "summary": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of…",
       "published": "2026-12-07T15:30:54.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "published": "2026-12-07T15:21:07.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-      "published": "2026-12-07T13:10:26.000Z"
     },
     {
       "cat": "History",
@@ -297,15 +306,6 @@
       "link": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
       "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the…",
       "published": "2026-12-03T00:01:35.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-      "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-      "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it…",
-      "published": "2026-12-02T16:56:00.000Z"
     },
     {
       "cat": "Science",

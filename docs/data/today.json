@@ -1,34 +1,67 @@
 {
-  "date": "2026-12-7",
+  "date": "2026-12-8",
   "items": [
     {
-      "id": "live_0_139wkhp",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “Does Behavior Emerge From Beyond the Physical World?”",
-      "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical…",
+      "id": "fb_0_11fzkfo",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Learn one director's signature style and why critics keep talking about it.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_1_rc6jsv",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “Why 5 major U.S. stock exchanges are extending trading hours”",
+      "summary": "NPR's Michel Martin speaks with Bloomberg equities reporter Yiqin Shen about why five major U.S. stock exchanges are switching to trading 23 hours a day, five days a week.",
       "aiSummary": false,
       "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours"
       },
       "isLive": true
     },
     {
-      "id": "live_1_yj4n9r",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “When I vanished”",
-      "summary": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon",
+      "id": "live_2_dhcjav",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Recovered files expose years of bar exam tampering in Arkansas”",
+      "summary": "Alleged tampering went on for 5 years.",
       "aiSummary": false,
       "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/"
       },
       "isLive": true
     },
     {
-      "id": "live_2_153zels",
+      "id": "fb_3_1pesh10",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
+      "source": {
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_4_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_5_153zels",
       "cat": "History",
       "hue": 30,
       "text": "Read: “Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?”",
@@ -39,40 +72,7 @@
         "u": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
       },
       "isLive": true
-    },
-    {
-      "id": "fb_3_est6y2",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_4_rh4h4f",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read one current public-health brief.",
-      "source": {
-        "n": "NIH News",
-        "u": "https://www.nih.gov/news-events"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_5_4b6g1y",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
-      "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
-      },
-      "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-07T01:23:39.016Z"
+  "fetchedAt": "2026-12-08T09:40:15.425Z"
 }
