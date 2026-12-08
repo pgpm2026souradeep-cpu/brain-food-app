@@ -1,50 +1,194 @@
 {
-  "fetchedAt": "2026-12-08T09:40:15.425Z",
+  "fetchedAt": "2026-12-08T21:40:25.766Z",
   "items": [
     {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "After the Lead Detonation in Iowa",
+      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "summary": "",
+      "published": "2026-12-08T20:58:32.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "What are OnlyFans creators really selling?",
+      "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+      "summary": "",
+      "published": "2026-12-08T20:38:55.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "US government loosens block on wind power approvals",
+      "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "summary": "The recent infrastructure law may be driving the approvals.",
+      "published": "2026-12-08T20:14:43.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+      "published": "2026-12-08T20:04:38.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "summary": "",
+      "published": "2026-12-08T19:57:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "published": "2026-12-08T19:53:50.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "published": "2026-12-08T19:44:47.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "published": "2026-12-08T19:22:29.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Vega",
+      "link": "https://www.nianticspatial.com/blog/vega",
+      "summary": "",
+      "published": "2026-12-08T19:19:10.000Z"
+    },
+    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "published": "2026-12-08T19:15:56.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "published": "2026-12-08T18:58:15.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+      "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
+      "published": "2026-12-08T18:31:00.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Copilot Fusion",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "",
+      "published": "2026-12-08T17:50:55.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "published": "2026-12-08T17:47:05.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "published": "2026-12-08T17:18:43.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Far right takes power in German state for first time since World War Two",
       "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-      "published": "2026-12-08T09:33:08.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Ten years ago I asked HN for help",
-      "link": "https://news.ycombinator.com/item?id=50805617",
-      "summary": "",
-      "published": "2026-12-08T08:17:34.000Z"
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "published": "2026-12-08T16:56:50.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
-      "source": "BBC World",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "published": "2026-12-08T08:04:14.000Z"
+      "source": "The Guardian",
+      "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+      "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+      "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named…",
+      "published": "2026-12-08T12:40:52.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-      "summary": "",
-      "published": "2026-12-08T07:00:38.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "The merger between Tesla and SpaceX has been called off",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off",
+      "summary": "A merger between the two tech giants would have consolidated enormous power with Elon Musk, the CEO of both.",
+      "published": "2026-12-08T11:52:28.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-      "published": "2026-12-08T05:53:15.000Z"
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "The whole of capitalism",
+      "link": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "summary": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert Read on Aeon",
+      "published": "2026-12-08T11:00:00.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+      "summary": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
+      "published": "2026-12-08T10:00:00.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Inside one company's plans to mass-produce nuclear power",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
+      "published": "2026-12-08T10:00:00.000Z"
     },
     {
       "cat": "World",
@@ -56,87 +200,6 @@
       "published": "2026-12-08T05:00:51.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "North Koreans told to use app to donate for warships",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-      "published": "2026-12-08T04:19:33.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-      "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
-      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
-      "published": "2026-12-08T02:25:21.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "link": "https://zhoujingyu.com/nedo/",
-      "summary": "",
-      "published": "2026-12-08T02:03:23.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "summary": "",
-      "published": "2026-12-08T01:43:08.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "link": "https://mrbruh.com/zoom/",
-      "summary": "",
-      "published": "2026-12-08T01:32:55.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
-      "published": "2026-12-08T01:09:29.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Recovered files expose years of bar exam tampering in Arkansas",
-      "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
-      "summary": "Alleged tampering went on for 5 years.",
-      "published": "2026-12-07T22:30:19.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-      "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
-      "published": "2026-12-07T22:07:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "California orders wireless carriers to publish accurate signal strength maps",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
-      "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
-      "published": "2026-12-07T21:41:12.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -144,24 +207,6 @@
       "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
       "summary": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
       "published": "2026-12-07T21:13:50.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-      "published": "2026-12-07T19:02:43.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Tesla and SpaceX call off a merger — at least for now",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-      "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
-      "published": "2026-12-07T15:38:23.000Z"
     },
     {
       "cat": "Science",
@@ -198,33 +243,6 @@
       "link": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
       "summary": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon",
       "published": "2026-12-07T11:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
-      "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
-      "published": "2026-12-07T10:01:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Former employees reveal the playbook aggressive skincare stores use to target shoppers",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
-      "summary": "From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week.",
-      "published": "2026-12-07T10:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Why 5 major U.S. stock exchanges are extending trading hours",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours",
-      "summary": "NPR's Michel Martin speaks with Bloomberg equities reporter Yiqin Shen about why five major U.S. stock exchanges are switching to trading 23 hours a day, five days a week.",
-      "published": "2026-12-07T09:43:47.000Z"
     },
     {
       "cat": "Science",
@@ -281,15 +299,6 @@
       "published": "2026-12-03T11:01:00.000Z"
     },
     {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Should women be kings?",
-      "link": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-      "summary": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
-      "published": "2026-12-03T11:00:00.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "The Guardian",
@@ -297,15 +306,6 @@
       "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
       "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965,…",
       "published": "2026-12-03T05:00:42.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
-      "link": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
-      "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the…",
-      "published": "2026-12-03T00:01:35.000Z"
     },
     {
       "cat": "Science",
