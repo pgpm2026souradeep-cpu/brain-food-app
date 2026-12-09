@@ -1,6 +1,60 @@
 {
-  "fetchedAt": "2026-12-08T21:40:25.766Z",
+  "fetchedAt": "2026-12-09T06:19:07.897Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
+      "link": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
+      "summary": "As it opens an office in Tanzania, Ordo Iuris has issued a ‘hitlist’ survey asking for names of rights organisations across 32 African countries An “extremist” legal organisation from Europe has registered a branch in…",
+      "published": "2026-12-09T06:00:03.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "link": "https://daemonless.io/",
+      "summary": "",
+      "published": "2026-12-09T04:05:02.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "link": "https://github.com/google/anneal",
+      "summary": "",
+      "published": "2026-12-09T03:30:24.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "summary": "",
+      "published": "2026-12-09T00:32:14.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+      "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+      "published": "2026-12-08T23:27:28.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "summary": "Microsoft hands migration control to IT administrators.",
+      "published": "2026-12-08T23:09:00.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
@@ -14,10 +68,10 @@
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "What are OnlyFans creators really selling?",
-      "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
       "summary": "",
-      "published": "2026-12-08T20:38:55.000Z"
+      "published": "2026-12-08T20:39:37.000Z"
     },
     {
       "cat": "Tech",
@@ -40,47 +94,11 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "summary": "",
-      "published": "2026-12-08T19:57:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
       "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
       "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
       "published": "2026-12-08T19:53:50.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "published": "2026-12-08T19:44:47.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-      "summary": "NYT wants all Grok models trained on its articles destroyed.",
-      "published": "2026-12-08T19:22:29.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Vega",
-      "link": "https://www.nianticspatial.com/blog/vega",
-      "summary": "",
-      "published": "2026-12-08T19:19:10.000Z"
     },
     {
       "cat": "World",
@@ -108,15 +126,6 @@
       "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
       "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
       "published": "2026-12-08T18:31:00.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Copilot Fusion",
-      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "summary": "",
-      "published": "2026-12-08T17:50:55.000Z"
     },
     {
       "cat": "World",
@@ -297,15 +306,6 @@
       "link": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
       "summary": "Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Watch on Aeon",
       "published": "2026-12-03T11:01:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-      "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-      "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965,…",
-      "published": "2026-12-03T05:00:42.000Z"
     },
     {
       "cat": "Science",

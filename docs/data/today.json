@@ -1,8 +1,34 @@
 {
-  "date": "2026-12-8",
+  "date": "2026-12-9",
   "items": [
     {
-      "id": "fb_0_11fzkfo",
+      "id": "live_0_y1ynuo",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?”",
+      "summary": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
+      "aiSummary": false,
+      "source": {
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_1_u6puxs",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Trump admin can't block Utah gambling laws, US judge rules in Kalshi case”",
+      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+      "aiSummary": false,
+      "source": {
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_2_11fzkfo",
       "cat": "Movies",
       "hue": 5,
       "text": "Learn one director's signature style and why critics keep talking about it.",
@@ -13,66 +39,44 @@
       "isLive": false
     },
     {
-      "id": "live_1_rc6jsv",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “Why 5 major U.S. stock exchanges are extending trading hours”",
-      "summary": "NPR's Michel Martin speaks with Bloomberg equities reporter Yiqin Shen about why five major U.S. stock exchanges are switching to trading 23 hours a day, five days a week.",
+      "id": "live_3_uytsi7",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese”",
+      "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named…",
       "aiSummary": false,
       "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours"
+        "n": "The Guardian",
+        "u": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese"
       },
       "isLive": true
     },
     {
-      "id": "live_2_dhcjav",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Recovered files expose years of bar exam tampering in Arkansas”",
-      "summary": "Alleged tampering went on for 5 years.",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_3_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_4_1aqqjjn",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_5_153zels",
+      "id": "live_4_zba4ke",
       "cat": "History",
       "hue": 30,
-      "text": "Read: “Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?”",
-      "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great…",
+      "text": "Read: “This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs”",
+      "summary": "Centuries before social media popularized doomscrolling, Thomas Lupton's \"A Thousand Notable Things\" captivated readers with its short, easily digestible nuggets of wisdom",
       "aiSummary": false,
       "source": {
         "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
+        "u": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_5_aey3mn",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter”",
+      "summary": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-08T09:40:15.425Z"
+  "fetchedAt": "2026-12-09T06:19:07.897Z"
 }
