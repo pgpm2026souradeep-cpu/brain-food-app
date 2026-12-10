@@ -1,82 +1,76 @@
 {
-  "date": "2026-12-9",
+  "date": "2026-12-10",
   "items": [
     {
-      "id": "live_0_y1ynuo",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?”",
-      "summary": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
+      "id": "fb_0_1dk0ror",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read one feature on a current storyline in a sport you actually follow.",
+      "source": {
+        "n": "ESPN",
+        "u": "https://www.espn.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_1_y68nq1",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal”",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
       "aiSummary": false,
       "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline"
+        "n": "BBC World",
+        "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
       },
       "isLive": true
     },
     {
-      "id": "live_1_u6puxs",
+      "id": "live_2_9pzeih",
       "cat": "Tech",
       "hue": 205,
-      "text": "Read: “Trump admin can't block Utah gambling laws, US judge rules in Kalshi case”",
-      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+      "text": "Read: “Simplefold2: Efficient Biomolecular Co-Folding with Transformers”",
+      "summary": "",
       "aiSummary": false,
       "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/"
+        "n": "Hacker News",
+        "u": "https://github.com/apple-aiml-research/ml-simplefold"
       },
       "isLive": true
     },
     {
-      "id": "fb_2_11fzkfo",
+      "id": "fb_3_zgdio6",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
+      "source": {
+        "n": "The Batch",
+        "u": "https://www.deeplearning.ai/the-batch/"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_4_1pesh10",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
+      "source": {
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_5_4b6g1y",
       "cat": "Movies",
       "hue": 5,
-      "text": "Learn one director's signature style and why critics keep talking about it.",
+      "text": "Read one in-depth review of a classic film you haven't seen.",
       "source": {
         "n": "RogerEbert.com",
         "u": "https://www.rogerebert.com"
       },
       "isLive": false
-    },
-    {
-      "id": "live_3_uytsi7",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese”",
-      "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named…",
-      "aiSummary": false,
-      "source": {
-        "n": "The Guardian",
-        "u": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_4_zba4ke",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs”",
-      "summary": "Centuries before social media popularized doomscrolling, Thomas Lupton's \"A Thousand Notable Things\" captivated readers with its short, easily digestible nuggets of wisdom",
-      "aiSummary": false,
-      "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_5_aey3mn",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter”",
-      "summary": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"
-      },
-      "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-09T06:19:07.897Z"
+  "fetchedAt": "2026-12-10T09:54:07.966Z"
 }
