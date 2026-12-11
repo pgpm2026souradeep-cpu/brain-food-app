@@ -1,140 +1,212 @@
 {
-  "fetchedAt": "2026-12-11T02:59:48.033Z",
+  "fetchedAt": "2026-12-11T19:14:28.901Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "An Anthropic AI tried to hide its thinking in a made-up language",
-      "link": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
-      "summary": "",
-      "published": "2026-12-11T01:58:35.000Z"
+      "source": "Ars Technica",
+      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+      "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
+      "published": "2026-12-11T19:05:47.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "title": "GPT-6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "summary": "",
-      "published": "2026-12-11T01:42:06.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "A Show HN with 2 points and no comments got 60 cold emails",
-      "link": "https://eskibars.github.io/eskibars/HN-50694644/",
-      "summary": "",
-      "published": "2026-12-11T01:00:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Artex: AI autonomous penetration testing system",
-      "link": "https://github.com/BaaRai/ARTEX",
-      "summary": "",
-      "published": "2026-12-11T00:31:36.000Z"
+      "published": "2026-12-11T18:57:48.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-      "published": "2026-12-11T00:12:22.000Z"
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "published": "2026-12-11T18:56:18.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "What insurance claims say about Waymo safety",
+      "link": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "summary": "",
+      "published": "2026-12-11T18:51:46.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\".",
+      "published": "2026-12-11T18:47:24.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Reasons I Am Holding the Line on AI Programming",
+      "link": "https://www.boringcactus.com/2026/11/30/not-ai-programming.html",
+      "summary": "",
+      "published": "2026-12-11T18:43:09.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "published": "2026-12-11T18:41:06.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "summary": "",
+      "published": "2026-12-11T18:23:01.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Dark Mode for HN (Request)",
+      "link": "https://news.ycombinator.com/item?id=50856923",
+      "summary": "",
+      "published": "2026-12-11T18:20:53.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+      "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+      "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
+      "published": "2026-12-11T18:13:47.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "published": "2026-12-11T17:03:26.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+      "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+      "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
+      "published": "2026-12-11T16:25:10.000Z"
+    },
+    {
+      "cat": "Science",
+      "hue": 160,
+      "source": "Quanta Magazine",
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta…",
+      "published": "2026-12-11T16:15:03.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "We may have spotted the first exomoons",
+      "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+      "summary": "We're not sure if the planet they're orbiting orbits a star.",
+      "published": "2026-12-11T16:08:58.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "published": "2026-12-11T15:11:21.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Will this law lower your electricity bill?",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+      "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
+      "published": "2026-12-11T12:00:00.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+      "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel,…",
+      "published": "2026-12-11T11:48:18.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-      "published": "2026-12-11T00:11:25.000Z"
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "published": "2026-12-11T11:40:39.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "summary": "",
-      "published": "2026-12-10T23:32:35.000Z"
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "The vindication of Ernst Mach?",
+      "link": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "summary": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon",
+      "published": "2026-12-11T11:00:00.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
-      "published": "2026-12-10T22:31:22.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "A federal THC ban is a buzzkill for customers and businesses",
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+      "summary": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.",
+      "published": "2026-12-11T10:00:00.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "published": "2026-12-10T21:05:53.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Can the lessons of 1929 help us avert another economic crisis?",
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+      "summary": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
+      "published": "2026-12-11T10:00:00.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "published": "2026-12-10T21:02:53.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Senior economist discusses latest stock market downturn",
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6072191/senior-economist-discusses-latest-stock-market-downturn",
+      "summary": "NPR's Steve Inskeep speaks with Mark Zandi, chief economist at Moody's Analytics, about the stock market downturn following Thursday's inflation report.",
+      "published": "2026-12-11T09:41:22.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
-      "published": "2026-12-10T19:48:22.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-      "published": "2026-12-10T19:28:58.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-      "published": "2026-12-10T19:23:11.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
-      "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
-      "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
-      "published": "2026-12-10T19:06:48.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
-      "link": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
-      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
-      "published": "2026-12-10T18:41:42.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Stocks tumble as investors shift away from AI",
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai",
+      "summary": "The Dow and the tech-heavy NASDAQ fell more than 3% on Thursday. Investors are shifting their money away from AI offense into AI defense - companies that make cybersecurity tools.",
+      "published": "2026-12-11T09:41:03.000Z"
     },
     {
       "cat": "World",
@@ -144,15 +216,6 @@
       "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
       "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in…",
       "published": "2026-12-10T17:42:51.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-      "summary": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.",
-      "published": "2026-12-10T13:40:28.000Z"
     },
     {
       "cat": "World",
@@ -182,15 +245,6 @@
       "published": "2026-12-10T11:00:00.000Z"
     },
     {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
-      "summary": "Princess Diana's revenge dress set a world auction record at Sotheby's in New York. The little black dress that once stole the headlines is making them again.",
-      "published": "2026-12-10T09:44:25.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "The Guardian",
@@ -209,24 +263,6 @@
       "published": "2026-12-10T06:00:20.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-      "link": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-      "summary": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual…",
-      "published": "2026-12-10T06:00:19.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-      "summary": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.",
-      "published": "2026-12-09T19:05:41.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -236,15 +272,6 @@
       "published": "2026-12-09T17:05:25.000Z"
     },
     {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
-      "summary": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool transcends the news…",
-      "published": "2026-12-09T16:20:13.000Z"
-    },
-    {
       "cat": "Curiosity",
       "hue": 280,
       "source": "Aeon",
@@ -252,15 +279,6 @@
       "link": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
       "summary": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
       "published": "2026-12-09T11:01:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Thousands 'sleep out' in solidarity with homeless this year",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
-      "summary": "This year marks the 15th in which people sleep outside to raise money and awareness for efforts to reduce homelessness. But this year has also brought a rise in efforts to criminalize homelessness.",
-      "published": "2026-12-09T10:00:00.000Z"
     },
     {
       "cat": "Curiosity",
@@ -290,15 +308,6 @@
       "published": "2026-12-07T12:15:00.000Z"
     },
     {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "The roots weaver",
-      "link": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
-      "summary": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch on Aeon",
-      "published": "2026-12-07T11:01:00.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -324,15 +333,6 @@
       "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
       "summary": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
       "published": "2026-12-02T14:55:39.000Z"
-    },
-    {
-      "cat": "Science",
-      "hue": 160,
-      "source": "Quanta Magazine",
-      "title": "Does Behavior Emerge From Beyond the Physical World?",
-      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical…",
-      "published": "2026-11-30T15:14:15.000Z"
     },
     {
       "cat": "History",
