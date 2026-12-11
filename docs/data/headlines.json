@@ -1,59 +1,194 @@
 {
-  "fetchedAt": "2026-12-10T09:54:07.966Z",
+  "fetchedAt": "2026-12-11T02:59:48.033Z",
   "items": [
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "published": "2026-12-10T09:49:13.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Labor Department to release cost-of-living report",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-to-release-cost-of-living-report",
-      "summary": "A cost-of-living report from the Labor Department Thursday is expected to show prices are still climbing faster than most would like, and the Federal Reserve is once again raising interest rates.",
-      "published": "2026-12-10T09:45:59.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "How the Fed's interest rate hike could affect consumer prices",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices",
-      "summary": "NPR's Steve Inskeep asks Claudia Sahm, chief economist at New Century Advisers, about consumer prices and the impact of the Federal Reserve's latest interest rate hike.",
-      "published": "2026-12-10T09:45:53.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
-      "published": "2026-12-10T07:27:46.000Z"
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+      "link": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
+      "summary": "",
+      "published": "2026-12-11T01:58:35.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
-      "link": "https://lapcatsoftware.com/articles/2026/12/3.html",
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
       "summary": "",
-      "published": "2026-12-10T06:51:04.000Z"
+      "published": "2026-12-11T01:42:06.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "link": "https://github.com/apple-aiml-research/ml-simplefold",
+      "title": "A Show HN with 2 points and no comments got 60 cold emails",
+      "link": "https://eskibars.github.io/eskibars/HN-50694644/",
       "summary": "",
-      "published": "2026-12-10T06:20:01.000Z"
+      "published": "2026-12-11T01:00:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Artex: AI autonomous penetration testing system",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "summary": "",
+      "published": "2026-12-11T00:31:36.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "published": "2026-12-11T00:12:22.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "published": "2026-12-11T00:11:25.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "summary": "",
+      "published": "2026-12-10T23:32:35.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "published": "2026-12-10T22:31:22.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+      "published": "2026-12-10T21:05:53.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "published": "2026-12-10T21:02:53.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "published": "2026-12-10T19:48:22.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "published": "2026-12-10T19:28:58.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "published": "2026-12-10T19:23:11.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+      "published": "2026-12-10T19:06:48.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+      "link": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+      "published": "2026-12-10T18:41:42.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in…",
+      "published": "2026-12-10T17:42:51.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+      "summary": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.",
+      "published": "2026-12-10T13:40:28.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s…",
+      "published": "2026-12-10T12:00:27.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "Ani",
+      "link": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+      "summary": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon",
+      "published": "2026-12-10T11:01:00.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "Our vital systems",
+      "link": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+      "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
+      "published": "2026-12-10T11:00:00.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+      "summary": "Princess Diana's revenge dress set a world auction record at Sotheby's in New York. The little black dress that once stole the headlines is making them again.",
+      "published": "2026-12-10T09:44:25.000Z"
     },
     {
       "cat": "World",
@@ -83,105 +218,6 @@
       "published": "2026-12-10T06:00:19.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-      "published": "2026-12-10T05:49:20.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
-      "link": "https://awill.co/uwb-pt1",
-      "summary": "",
-      "published": "2026-12-10T05:26:16.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Run iOS 27 as an App on Android",
-      "link": "https://github.com/tiann/iDroid",
-      "summary": "",
-      "published": "2026-12-10T04:39:10.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "summary": "",
-      "published": "2026-12-10T04:24:35.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-      "published": "2026-12-10T00:27:23.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-      "published": "2026-12-09T23:05:22.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-      "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
-      "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
-      "published": "2026-12-09T23:04:03.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Microsoft finally addresses years of complaints about Windows Search",
-      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
-      "published": "2026-12-09T22:18:23.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-      "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
-      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
-      "published": "2026-12-09T21:49:28.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-      "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
-      "summary": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
-      "published": "2026-12-09T21:29:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-      "published": "2026-12-09T21:15:28.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -209,15 +245,6 @@
       "published": "2026-12-09T16:20:13.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-      "link": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-      "summary": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what…",
-      "published": "2026-12-09T16:00:02.000Z"
-    },
-    {
       "cat": "Curiosity",
       "hue": 280,
       "source": "Aeon",
@@ -225,15 +252,6 @@
       "link": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
       "summary": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
       "published": "2026-12-09T11:01:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-      "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-      "summary": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was…",
-      "published": "2026-12-09T11:00:38.000Z"
     },
     {
       "cat": "Business",
@@ -281,15 +299,6 @@
       "published": "2026-12-07T11:01:00.000Z"
     },
     {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Permission to belong",
-      "link": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
-      "summary": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon",
-      "published": "2026-12-07T11:00:00.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -297,15 +306,6 @@
       "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
       "summary": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing…",
       "published": "2026-12-04T15:16:26.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "When I vanished",
-      "link": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-      "summary": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon",
-      "published": "2026-12-04T11:00:00.000Z"
     },
     {
       "cat": "History",

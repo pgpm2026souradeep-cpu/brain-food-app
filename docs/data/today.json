@@ -1,76 +1,82 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
-      "id": "fb_0_1dk0ror",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read one feature on a current storyline in a sport you actually follow.",
+      "id": "live_0_13s60r4",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Our vital systems”",
+      "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
+      "aiSummary": false,
       "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
+        "n": "Aeon",
+        "u": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_1_4uon5t",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “Jensen Huang didn't start the leather jacket trend, and he won't end it either”",
+      "summary": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool transcends the news…",
+      "aiSummary": false,
+      "source": {
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_2_l4raw5",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “With a Counterexample, Mathematicians Show That It’s an Unfair World”",
+      "summary": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_3_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
       },
       "isLive": false
     },
     {
-      "id": "live_1_y68nq1",
+      "id": "live_4_oiitqe",
       "cat": "World",
       "hue": 190,
-      "text": "Read: “Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal”",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "text": "Read: “Ukrainian strike on Russian city of Taganrog kills 14, authorities say”",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
       "aiSummary": false,
       "source": {
         "n": "BBC World",
-        "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        "u": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
       },
       "isLive": true
     },
     {
-      "id": "live_2_9pzeih",
+      "id": "live_5_1l0cqoa",
       "cat": "Tech",
       "hue": 205,
-      "text": "Read: “Simplefold2: Efficient Biomolecular Co-Folding with Transformers”",
-      "summary": "",
+      "text": "Read: “Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser”",
+      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
       "aiSummary": false,
       "source": {
-        "n": "Hacker News",
-        "u": "https://github.com/apple-aiml-research/ml-simplefold"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/"
       },
       "isLive": true
-    },
-    {
-      "id": "fb_3_zgdio6",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
-      "source": {
-        "n": "The Batch",
-        "u": "https://www.deeplearning.ai/the-batch/"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_4_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_5_4b6g1y",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
-      "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
-      },
-      "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-10T09:54:07.966Z"
+  "fetchedAt": "2026-12-11T02:59:48.033Z"
 }
