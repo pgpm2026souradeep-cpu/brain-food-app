@@ -1,82 +1,80 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
     {
-      "id": "live_0_13s60r4",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Our vital systems”",
-      "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_1_4uon5t",
+      "id": "live_0_hb3fp2",
       "cat": "Business",
       "hue": 80,
-      "text": "Read: “Jensen Huang didn't start the leather jacket trend, and he won't end it either”",
-      "summary": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool transcends the news…",
+      "text": "Read: “How insurance quietly reshapes our homes”",
+      "summary": "As insurance companies face bigger and bigger financial disaster risks, they're trying to reduce risk by pushing for innovation. It's how insurance becomes a force for a more affordable world.",
       "aiSummary": false,
       "source": {
         "n": "NPR Business",
-        "u": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia"
+        "u": "https://www.npr.org/2026/12/11/nx-s1-6069535/how-insurance-quietly-reshapes-our-homes"
       },
       "isLive": true
     },
     {
-      "id": "live_2_l4raw5",
+      "id": "live_1_153zels",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?”",
+      "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great…",
+      "aiSummary": false,
+      "source": {
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_2_1tjtfoi",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “The mystery of ‘Green Arabia’”",
+      "summary": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_3_1pesh10",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
+      "source": {
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_4_24qiov",
       "cat": "Science",
       "hue": 160,
-      "text": "Read: “With a Counterexample, Mathematicians Show That It’s an Unfair World”",
-      "summary": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+      "text": "Read: “The AI Avalanche Continues to Sweep Over Math”",
+      "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta…",
       "aiSummary": false,
       "source": {
         "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
+        "u": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
       },
       "isLive": true
     },
     {
-      "id": "fb_3_est6y2",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "id": "fb_5_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
       "source": {
         "n": "Wikipedia",
         "u": "https://en.wikipedia.org"
       },
       "isLive": false
-    },
-    {
-      "id": "live_4_oiitqe",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “Ukrainian strike on Russian city of Taganrog kills 14, authorities say”",
-      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-      "aiSummary": false,
-      "source": {
-        "n": "BBC World",
-        "u": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_5_1l0cqoa",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser”",
-      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/"
-      },
-      "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-11T02:59:48.033Z"
+  "fetchedAt": "2026-12-12T10:13:50.959Z"
 }
