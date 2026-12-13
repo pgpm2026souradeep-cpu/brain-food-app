@@ -1,95 +1,131 @@
 {
-  "fetchedAt": "2026-12-12T10:13:50.959Z",
+  "fetchedAt": "2026-12-13T02:09:36.351Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Humans Have Rights. Machines Do Not",
-      "link": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
       "summary": "",
-      "published": "2026-12-12T07:46:51.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "published": "2026-12-12T07:42:08.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "published": "2026-12-12T07:37:42.000Z"
+      "published": "2026-12-13T01:05:38.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "link": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
       "summary": "",
-      "published": "2026-12-12T06:23:05.000Z"
+      "published": "2026-12-13T01:03:29.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "Installing PWA just became way easier",
+      "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
       "summary": "",
-      "published": "2026-12-12T06:09:21.000Z"
+      "published": "2026-12-13T00:21:40.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "published": "2026-12-12T06:02:14.000Z"
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "published": "2026-12-13T00:13:23.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "published": "2026-12-12T22:59:55.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Notes on the TRACE Act",
-      "link": "https://neilmacintyre.com/posts/trace-act/",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "link": "https://math.mit.edu/~drew/erh/",
       "summary": "",
-      "published": "2026-12-12T05:16:54.000Z"
+      "published": "2026-12-12T22:48:46.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-      "published": "2026-12-12T03:54:14.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "How poetry can help you when you have a beauty emergency",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+      "summary": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+      "published": "2026-12-12T22:35:43.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-      "link": "https://rdui.app",
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
       "summary": "",
-      "published": "2026-12-12T03:38:42.000Z"
+      "published": "2026-12-12T22:26:36.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "published": "2026-12-12T01:25:30.000Z"
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "published": "2026-12-12T21:08:28.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "published": "2026-12-12T19:36:43.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "For sale: Custom space program, ready to launch",
+      "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "published": "2026-12-12T12:11:14.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Data centers are eyesores. Better design could help more than just their looks",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+      "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+      "published": "2026-12-12T12:00:00.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "published": "2026-12-12T11:33:13.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "summary": "95,000 pages: A transcription odyssey.",
+      "published": "2026-12-12T11:00:57.000Z"
     },
     {
       "cat": "Business",
@@ -146,33 +182,6 @@
       "published": "2026-12-11T21:44:27.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "published": "2026-12-11T21:21:37.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Can Jensen Huang survive as Nvidia CEO?",
-      "link": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo",
-      "summary": "Embattled CEO Jensen Huang is increasingly becoming a liability for chipmaker Nvidia, and is drawing the political spotlight to the company.",
-      "published": "2026-12-11T20:51:38.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-      "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-      "summary": "Voyager 1 is now more than one light-day from Earth.",
-      "published": "2026-12-11T20:07:30.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -180,15 +189,6 @@
       "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
       "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta…",
       "published": "2026-12-11T16:15:03.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Will this law lower your electricity bill?",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-      "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
-      "published": "2026-12-11T12:00:00.000Z"
     },
     {
       "cat": "World",

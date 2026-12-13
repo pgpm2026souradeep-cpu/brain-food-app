@@ -1,47 +1,58 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
-      "id": "live_0_hb3fp2",
+      "id": "fb_0_4b6g1y",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_1_1guw12h",
       "cat": "Business",
       "hue": 80,
-      "text": "Read: “How insurance quietly reshapes our homes”",
-      "summary": "As insurance companies face bigger and bigger financial disaster risks, they're trying to reduce risk by pushing for innovation. It's how insurance becomes a force for a more affordable world.",
+      "text": "Read: “How poetry can help you when you have a beauty emergency”",
+      "summary": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
       "aiSummary": false,
       "source": {
         "n": "NPR Business",
-        "u": "https://www.npr.org/2026/12/11/nx-s1-6069535/how-insurance-quietly-reshapes-our-homes"
+        "u": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency"
       },
       "isLive": true
     },
     {
-      "id": "live_1_153zels",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?”",
-      "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great…",
+      "id": "live_2_1h1sl4g",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “As medical bills crush Americans, healthcare CEOs take home $4.3B: Report”",
+      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
       "aiSummary": false,
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
       },
       "isLive": true
     },
     {
-      "id": "live_2_1tjtfoi",
+      "id": "live_3_13s60r4",
       "cat": "Curiosity",
       "hue": 280,
-      "text": "Read: “The mystery of ‘Green Arabia’”",
-      "summary": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
+      "text": "Read: “Our vital systems”",
+      "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
       "aiSummary": false,
       "source": {
         "n": "Aeon",
-        "u": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration"
+        "u": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
       },
       "isLive": true
     },
     {
-      "id": "fb_3_1pesh10",
+      "id": "fb_4_1pesh10",
       "cat": "Geography",
       "hue": 150,
       "text": "Read one National Geographic feature on a place or natural phenomenon.",
@@ -52,29 +63,16 @@
       "isLive": false
     },
     {
-      "id": "live_4_24qiov",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “The AI Avalanche Continues to Sweep Over Math”",
-      "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta…",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_5_1aqqjjn",
+      "id": "fb_5_rh4h4f",
       "cat": "Medical",
       "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
+      "text": "Read one current public-health brief.",
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "NIH News",
+        "u": "https://www.nih.gov/news-events"
       },
       "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-12T10:13:50.959Z"
+  "fetchedAt": "2026-12-13T02:09:36.351Z"
 }
