@@ -1,50 +1,59 @@
 {
-  "fetchedAt": "2026-12-13T16:22:34.337Z",
+  "fetchedAt": "2026-12-14T06:37:23.844Z",
   "items": [
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "First Steps on a New Server",
-      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "summary": "",
-      "published": "2026-12-13T14:28:14.000Z"
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Violent political gangs in Kenya use TikTok to advertise their services",
+      "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are increasingly moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using…",
+      "published": "2026-12-14T06:00:27.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "summary": "",
-      "published": "2026-12-13T14:26:20.000Z"
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+      "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "summary": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU has been urged to press for human rights reforms in the Gulf as European ministers meet…",
+      "published": "2026-12-14T05:00:27.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
-      "link": "https://hackios.appaiproxy.com/",
-      "summary": "",
-      "published": "2026-12-13T14:21:09.000Z"
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "published": "2026-12-14T01:18:38.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "summary": "",
-      "published": "2026-12-13T14:14:38.000Z"
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+      "published": "2026-12-14T01:08:02.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Apple's password reset is offline with error 503",
-      "link": "https://iforgot.apple.com/",
-      "summary": "",
-      "published": "2026-12-13T12:37:27.000Z"
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "published": "2026-12-13T20:59:41.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+      "published": "2026-12-13T19:02:42.000Z"
     },
     {
       "cat": "Business",
@@ -68,46 +77,10 @@
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "published": "2026-12-13T11:33:40.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
       "title": "Smoke rises from site of Serbia blast as cause remains unclear",
       "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
       "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
       "published": "2026-12-13T10:38:08.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "What we know about the deadly Serbia factory blast",
-      "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
-      "published": "2026-12-13T06:34:05.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-      "published": "2026-12-13T03:36:30.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "published": "2026-12-13T00:13:23.000Z"
     },
     {
       "cat": "Business",
@@ -245,24 +218,6 @@
       "published": "2026-12-10T11:00:00.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-      "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an…",
-      "published": "2026-12-10T06:00:20.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-      "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made…",
-      "published": "2026-12-10T06:00:20.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -362,5 +317,5 @@
       "published": "2026-11-23T12:45:00.000Z"
     }
   ],
-  "failed": 0
+  "failed": 1
 }

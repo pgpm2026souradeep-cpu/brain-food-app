@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
     {
-      "id": "fb_0_4b6g1y",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
-      "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_1_1guw12h",
+      "id": "live_0_1hu4ev2",
       "cat": "Business",
       "hue": 80,
-      "text": "Read: “How poetry can help you when you have a beauty emergency”",
-      "summary": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+      "text": "Read: “For nine days, millions of Americans have been locked out of their retirement accounts”",
+      "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
       "aiSummary": false,
       "source": {
         "n": "NPR Business",
-        "u": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency"
+        "u": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
       },
       "isLive": true
     },
     {
-      "id": "live_2_1h1sl4g",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “As medical bills crush Americans, healthcare CEOs take home $4.3B: Report”",
-      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_3_13s60r4",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Our vital systems”",
-      "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_4_1pesh10",
+      "id": "fb_1_est6y2",
       "cat": "Geography",
       "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
       "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
       },
       "isLive": false
     },
     {
-      "id": "fb_5_rh4h4f",
+      "id": "live_2_6zk30g",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem”",
+      "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory,…",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_3_1aqqjjn",
       "cat": "Medical",
       "hue": 345,
-      "text": "Read one current public-health brief.",
+      "text": "Read about one disease you know by name but not by mechanism.",
       "source": {
-        "n": "NIH News",
-        "u": "https://www.nih.gov/news-events"
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_4_1fts8gh",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “Eritrea condemns UK’s visa ban after clash over migrant returns”",
+      "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel,…",
+      "aiSummary": false,
+      "source": {
+        "n": "The Guardian",
+        "u": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_5_1dk0ror",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read one feature on a current storyline in a sport you actually follow.",
+      "source": {
+        "n": "ESPN",
+        "u": "https://www.espn.com"
       },
       "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-13T02:09:36.351Z"
+  "fetchedAt": "2026-12-14T06:37:23.844Z"
 }
