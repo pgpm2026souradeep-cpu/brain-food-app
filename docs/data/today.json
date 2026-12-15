@@ -1,78 +1,80 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
     {
-      "id": "live_0_1hu4ev2",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “For nine days, millions of Americans have been locked out of their retirement accounts”",
-      "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
-      "aiSummary": false,
+      "id": "fb_0_1ny0hiq",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Read one Ars Technica piece tagged AI.",
       "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_1_est6y2",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/ai/"
       },
       "isLive": false
     },
     {
-      "id": "live_2_6zk30g",
+      "id": "live_1_24qiov",
       "cat": "Science",
       "hue": 160,
-      "text": "Read: “AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem”",
-      "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory,…",
+      "text": "Read: “The AI Avalanche Continues to Sweep Over Math”",
+      "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta…",
       "aiSummary": false,
       "source": {
         "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+        "u": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
       },
       "isLive": true
     },
     {
-      "id": "fb_3_1aqqjjn",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_4_1fts8gh",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “Eritrea condemns UK’s visa ban after clash over migrant returns”",
-      "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel,…",
+      "id": "live_2_n0mdzg",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “How a company with ties to Donald Trump Jr received millions in federal money”",
+      "summary": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
       "aiSummary": false,
       "source": {
-        "n": "The Guardian",
-        "u": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money"
       },
       "isLive": true
     },
     {
-      "id": "fb_5_1dk0ror",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read one feature on a current storyline in a sport you actually follow.",
+      "id": "live_3_153zels",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?”",
+      "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great…",
+      "aiSummary": false,
       "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_1pesh10",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
+      "source": {
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
       },
       "isLive": false
+    },
+    {
+      "id": "live_5_13s60r4",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Our vital systems”",
+      "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
+      },
+      "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-14T06:37:23.844Z"
+  "fetchedAt": "2026-12-15T03:04:25.257Z"
 }
