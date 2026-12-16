@@ -1,32 +1,8 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
     {
-      "id": "fb_0_1ny0hiq",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one Ars Technica piece tagged AI.",
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/ai/"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_1_24qiov",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “The AI Avalanche Continues to Sweep Over Math”",
-      "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta…",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_2_n0mdzg",
+      "id": "live_0_n0mdzg",
       "cat": "Business",
       "hue": 80,
       "text": "Read: “How a company with ties to Donald Trump Jr received millions in federal money”",
@@ -39,42 +15,64 @@
       "isLive": true
     },
     {
-      "id": "live_3_153zels",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?”",
-      "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great…",
-      "aiSummary": false,
+      "id": "fb_1_52cf02",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read about a legendary rivalry or record in sports history.",
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_4_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
+        "n": "ESPN",
+        "u": "https://www.espn.com"
       },
       "isLive": false
     },
     {
-      "id": "live_5_13s60r4",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Our vital systems”",
-      "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
+      "id": "live_2_2c1l7u",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II”",
+      "summary": "Lorenz Hemicker learned that his paternal grandfather, Ernst, had overseen the digging of the pits where the Nazis and their Latvian collaborators shot the victims of the 1941 Rumbula Massacre",
       "aiSummary": false,
       "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/"
       },
       "isLive": true
+    },
+    {
+      "id": "live_3_f1uoyd",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers”",
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "aiSummary": false,
+      "source": {
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_1vbn93x",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_5_4b6g1y",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-15T03:04:25.257Z"
+  "fetchedAt": "2026-12-16T10:46:22.443Z"
 }
