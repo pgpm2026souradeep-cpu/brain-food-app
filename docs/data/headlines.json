@@ -1,6 +1,79 @@
 {
-  "fetchedAt": "2026-12-16T20:07:26.313Z",
+  "fetchedAt": "2026-12-17T01:29:52.616Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "published": "2026-12-17T01:00:52.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "",
+      "published": "2026-12-17T00:04:32.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Canada's Bill C-22 has received royal assent",
+      "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+      "summary": "",
+      "published": "2026-12-16T23:47:06.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "summary": "",
+      "published": "2026-12-16T23:45:36.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "summary": "According to civil liberties advocates and",
+      "published": "2026-12-16T23:44:46.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "I don't want your goddamn Claude output",
+      "link": "https://news.ycombinator.com/item?id=50927814",
+      "summary": "",
+      "published": "2026-12-16T23:28:40.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
+      "summary": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
+      "published": "2026-12-16T22:50:52.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "published": "2026-12-16T21:50:42.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
@@ -14,64 +87,10 @@
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
       "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
       "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "published": "2026-12-16T19:26:16.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "published": "2026-12-16T19:24:43.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Missouri governor declares state of emergency over escalating cyber threats",
-      "link": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
-      "summary": "",
-      "published": "2026-12-16T19:22:42.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "summary": "",
-      "published": "2026-12-16T19:19:40.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "summary": "",
-      "published": "2026-12-16T19:15:05.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: A relief map you can pour water on",
-      "link": "https://tactile.earth/cloudburst/",
-      "summary": "",
-      "published": "2026-12-16T19:01:09.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The End of Anna's Archive",
-      "link": "https://annas-archive.gl/",
-      "summary": "",
-      "published": "2026-12-16T18:58:40.000Z"
     },
     {
       "cat": "Tech",
@@ -99,15 +118,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
       "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
       "published": "2026-12-16T17:49:10.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "published": "2026-12-16T16:54:50.000Z"
     },
     {
       "cat": "World",
@@ -225,15 +235,6 @@
       "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
       "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the…",
       "published": "2026-12-15T05:00:12.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "How a company with ties to Donald Trump Jr received millions in federal money",
-      "link": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money",
-      "summary": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
-      "published": "2026-12-14T23:25:08.000Z"
     },
     {
       "cat": "World",

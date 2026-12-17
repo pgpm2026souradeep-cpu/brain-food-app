@@ -1,58 +1,8 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
-      "id": "live_0_n0mdzg",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “How a company with ties to Donald Trump Jr received millions in federal money”",
-      "summary": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
-      "aiSummary": false,
-      "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_1_52cf02",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read about a legendary rivalry or record in sports history.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_2_2c1l7u",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II”",
-      "summary": "Lorenz Hemicker learned that his paternal grandfather, Ernst, had overseen the digging of the pits where the Nazis and their Latvian collaborators shot the victims of the 1941 Rumbula Massacre",
-      "aiSummary": false,
-      "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_3_f1uoyd",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers”",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_4_1vbn93x",
+      "id": "fb_0_1vbn93x",
       "cat": "AI",
       "hue": 265,
       "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
@@ -63,16 +13,66 @@
       "isLive": false
     },
     {
-      "id": "fb_5_4b6g1y",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "id": "live_1_zba4ke",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs”",
+      "summary": "Centuries before social media popularized doomscrolling, Thomas Lupton's \"A Thousand Notable Things\" captivated readers with its short, easily digestible nuggets of wisdom",
+      "aiSummary": false,
       "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_2_6zk30g",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem”",
+      "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory,…",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_3_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_4_31u7bm",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “I don't want your goddamn Claude output”",
+      "summary": "",
+      "aiSummary": false,
+      "source": {
+        "n": "Hacker News",
+        "u": "https://news.ycombinator.com/item?id=50927814"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_5_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
       },
       "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-16T10:46:22.443Z"
+  "fetchedAt": "2026-12-17T01:29:52.616Z"
 }
