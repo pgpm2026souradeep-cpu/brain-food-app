@@ -1,86 +1,140 @@
 {
-  "fetchedAt": "2026-12-17T14:48:39.499Z",
+  "fetchedAt": "2026-12-17T19:29:28.965Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Bill C-22's passage is a generational mistake",
-      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "summary": "",
-      "published": "2026-12-17T14:24:52.000Z"
+      "source": "Ars Technica",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "published": "2026-12-17T19:18:22.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "title": "Mojo v1.3.0 Release",
+      "link": "https://mojolang.org/releases/v1.3.0/",
       "summary": "",
-      "published": "2026-12-17T14:22:02.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-      "link": "https://news.ycombinator.com/item?id=50936068",
-      "summary": "",
-      "published": "2026-12-17T14:18:13.000Z"
+      "published": "2026-12-17T19:02:31.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Ars Technica",
-      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-      "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-      "published": "2026-12-17T14:10:45.000Z"
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+      "published": "2026-12-17T18:46:25.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "published": "2026-12-17T14:03:48.000Z"
+      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+      "link": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+      "summary": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
+      "published": "2026-12-17T18:36:14.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Christianity as an Alignment Technology",
-      "link": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
       "summary": "",
-      "published": "2026-12-17T13:50:11.000Z"
+      "published": "2026-12-17T18:33:57.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Thailand to charge $13 entry fee",
-      "link": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+      "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
+      "link": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
       "summary": "",
-      "published": "2026-12-17T13:44:38.000Z"
+      "published": "2026-12-17T18:30:56.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+      "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+      "published": "2026-12-17T18:25:13.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Ars Technica",
-      "title": "Science Corp. is making a \"living\" brain implant",
-      "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-      "published": "2026-12-17T13:00:01.000Z"
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "summary": "Is it worth putting some extra power into a standard commuter bike package?",
+      "published": "2026-12-17T17:57:09.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "1Password Autofill Leaked Name, Email and Card Digits",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "",
+      "published": "2026-12-17T17:43:42.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Technical analysis of the November 2026 security incident",
+      "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "summary": "",
+      "published": "2026-12-17T17:40:40.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Caution: That typeface could be hazardous to your driving",
+      "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+      "published": "2026-12-17T17:03:13.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "published": "2026-12-17T16:51:38.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-      "published": "2026-12-17T12:55:51.000Z"
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "published": "2026-12-17T15:55:52.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "published": "2026-12-17T15:54:00.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "published": "2026-12-17T14:55:05.000Z"
     },
     {
       "cat": "History",
@@ -90,24 +144,6 @@
       "link": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/",
       "summary": "Iconic artworks, \"Star Wars\" props and more sold for eye-popping sums this year",
       "published": "2026-12-17T12:45:00.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "ESA member states approve 1% of funding required for human spaceflight program",
-      "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-      "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-      "published": "2026-12-17T12:15:24.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "summary": "Experts explain why open models don’t work quite like open source software.",
-      "published": "2026-12-17T12:00:05.000Z"
     },
     {
       "cat": "World",
@@ -137,21 +173,12 @@
       "published": "2026-12-17T11:00:00.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "published": "2026-12-17T10:58:14.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
-      "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+      "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
       "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-      "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+      "summary": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
       "published": "2026-12-17T10:00:00.000Z"
     },
     {
@@ -164,15 +191,6 @@
       "published": "2026-12-17T09:45:09.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "published": "2026-12-17T06:22:05.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -180,15 +198,6 @@
       "link": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
       "summary": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
       "published": "2026-12-16T22:50:52.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-      "published": "2026-12-16T19:46:55.000Z"
     },
     {
       "cat": "Business",
@@ -234,15 +243,6 @@
       "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
       "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
       "published": "2026-12-16T11:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "BBC lawyers to question Trump under oath next month in defamation case",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-      "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
-      "published": "2026-12-15T22:37:17.000Z"
     },
     {
       "cat": "History",
