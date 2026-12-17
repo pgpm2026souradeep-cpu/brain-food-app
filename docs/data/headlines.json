@@ -1,6 +1,24 @@
 {
-  "fetchedAt": "2026-12-17T01:29:52.616Z",
+  "fetchedAt": "2026-12-17T07:41:22.996Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "published": "2026-12-17T07:32:21.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Reflections on Xkcd's \"Internet Friends\"",
+      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "summary": "",
+      "published": "2026-12-17T05:55:27.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -8,7 +26,43 @@
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "published": "2026-12-17T01:00:52.000Z"
+      "published": "2026-12-17T04:43:02.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "summary": "",
+      "published": "2026-12-17T04:20:49.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "summary": "",
+      "published": "2026-12-17T01:49:38.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "summary": "",
+      "published": "2026-12-17T01:12:08.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "published": "2026-12-17T00:59:09.000Z"
     },
     {
       "cat": "Tech",
@@ -18,43 +72,6 @@
       "link": "https://seclists.org/oss-sec/2026/q4/1214",
       "summary": "",
       "published": "2026-12-17T00:04:32.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Canada's Bill C-22 has received royal assent",
-      "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
-      "summary": "",
-      "published": "2026-12-16T23:47:06.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "CU scientists discover first new land mammal from the US in 8 decades",
-      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-      "summary": "",
-      "published": "2026-12-16T23:45:36.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
-      "link": "https://news.ycombinator.com/item?id=50927980",
-      "summary": "According to civil liberties advocates and",
-      "published": "2026-12-16T23:44:46.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "I don't want your goddamn Claude output",
-      "link": "https://news.ycombinator.com/item?id=50927814",
-      "summary": "",
-      "published": "2026-12-16T23:28:40.000Z"
     },
     {
       "cat": "Business",
@@ -82,15 +99,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
       "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
       "published": "2026-12-16T19:46:55.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-      "published": "2026-12-16T19:26:16.000Z"
     },
     {
       "cat": "Tech",
@@ -163,15 +171,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "published": "2026-12-16T14:22:58.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "published": "2026-12-16T14:21:56.000Z"
     },
     {
       "cat": "Curiosity",
