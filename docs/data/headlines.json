@@ -1,14 +1,104 @@
 {
-  "fetchedAt": "2026-12-18T07:55:24.848Z",
+  "fetchedAt": "2026-12-18T14:36:28.432Z",
   "items": [
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "published": "2026-12-18T07:06:04.000Z"
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "published": "2026-12-18T14:08:20.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "German states back commission to assess possible AfD ban",
+      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "published": "2026-12-18T14:01:45.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "summary": "",
+      "published": "2026-12-18T13:52:56.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Long Live Anna's Archive",
+      "link": "https://murugappan.com/long-live-annas-archive/",
+      "summary": "",
+      "published": "2026-12-18T13:33:32.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "published": "2026-12-18T13:07:59.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "The irony behind Anna's Archive shutdown",
+      "link": "https://carette.xyz/posts/money_vs_justice/",
+      "summary": "",
+      "published": "2026-12-18T12:27:33.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "link": "https://news.ycombinator.com/item?id=50950472",
+      "summary": "",
+      "published": "2026-12-18T12:25:18.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: Everything Is Shit Now",
+      "link": "https://enshittification.peng.ly/",
+      "summary": "",
+      "published": "2026-12-18T12:24:05.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "published": "2026-12-18T12:00:01.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "How does parental leave affect consumption habits?",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+      "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+      "published": "2026-12-18T12:00:00.000Z"
+    },
+    {
+      "cat": "Curiosity",
+      "hue": 280,
+      "source": "Aeon",
+      "title": "Doulas at the threshold",
+      "link": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "summary": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon",
+      "published": "2026-12-18T11:00:00.000Z"
     },
     {
       "cat": "World",
@@ -17,25 +107,7 @@
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "published": "2026-12-18T05:44:39.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "link": "https://github.com/jonathanmuller/NoModem",
-      "summary": "",
-      "published": "2026-12-18T05:40:48.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "link": "https://github.com/web-casa/divemakeup",
-      "summary": "",
-      "published": "2026-12-18T05:30:04.000Z"
+      "published": "2026-12-18T10:44:25.000Z"
     },
     {
       "cat": "World",
@@ -44,52 +116,7 @@
       "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
       "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
       "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-      "published": "2026-12-18T05:18:13.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The Hacker News community in your city",
-      "link": "https://meet.hn",
-      "summary": "",
-      "published": "2026-12-18T04:55:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "link": "https://www.gr.inc/releases/relic",
-      "summary": "",
-      "published": "2026-12-18T04:32:10.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "My first hardware project in Shenzhen",
-      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "summary": "",
-      "published": "2026-12-18T03:26:32.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "published": "2026-12-18T02:02:10.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "published": "2026-12-18T00:32:48.000Z"
+      "published": "2026-12-18T08:22:27.000Z"
     },
     {
       "cat": "Business",
@@ -144,15 +171,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
       "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
       "published": "2026-12-17T19:18:22.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
-      "published": "2026-12-17T18:46:25.000Z"
     },
     {
       "cat": "Business",
@@ -216,15 +234,6 @@
       "link": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
       "summary": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
       "published": "2026-12-16T22:50:52.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-      "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
-      "published": "2026-12-16T18:37:36.000Z"
     },
     {
       "cat": "World",
@@ -297,15 +306,6 @@
       "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
       "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert…",
       "published": "2026-12-14T14:50:19.000Z"
-    },
-    {
-      "cat": "Curiosity",
-      "hue": 280,
-      "source": "Aeon",
-      "title": "Do forests feel?",
-      "link": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
-      "summary": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon",
-      "published": "2026-12-14T11:01:00.000Z"
     },
     {
       "cat": "Science",
