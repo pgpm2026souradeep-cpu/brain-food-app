@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
-      "id": "fb_0_1vbn93x",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "id": "fb_0_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
       "source": {
         "n": "Wikipedia",
         "u": "https://en.wikipedia.org"
@@ -13,33 +13,18 @@
       "isLive": false
     },
     {
-      "id": "live_1_zba4ke",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs”",
-      "summary": "Centuries before social media popularized doomscrolling, Thomas Lupton's \"A Thousand Notable Things\" captivated readers with its short, easily digestible nuggets of wisdom",
-      "aiSummary": false,
+      "id": "fb_1_52cf02",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read about a legendary rivalry or record in sports history.",
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/"
+        "n": "ESPN",
+        "u": "https://www.espn.com"
       },
-      "isLive": true
+      "isLive": false
     },
     {
-      "id": "live_2_6zk30g",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem”",
-      "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory,…",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_3_1aqqjjn",
+      "id": "fb_2_1aqqjjn",
       "cat": "Medical",
       "hue": 345,
       "text": "Read about one disease you know by name but not by mechanism.",
@@ -50,29 +35,44 @@
       "isLive": false
     },
     {
-      "id": "live_4_31u7bm",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “I don't want your goddamn Claude output”",
-      "summary": "",
+      "id": "live_3_14aw96c",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “The search for dark matter”",
+      "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
       "aiSummary": false,
       "source": {
-        "n": "Hacker News",
-        "u": "https://news.ycombinator.com/item?id=50927814"
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
       },
       "isLive": true
     },
     {
-      "id": "fb_5_est6y2",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "id": "live_4_2c1l7u",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II”",
+      "summary": "Lorenz Hemicker learned that his paternal grandfather, Ernst, had overseen the digging of the pits where the Nazis and their Latvian collaborators shot the victims of the 1941 Rumbula Massacre",
+      "aiSummary": false,
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/"
       },
-      "isLive": false
+      "isLive": true
+    },
+    {
+      "id": "live_5_12z2tfo",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Mathocalypse Tracker”",
+      "summary": "",
+      "aiSummary": false,
+      "source": {
+        "n": "Hacker News",
+        "u": "https://defensesindepth.bio/mathocalypse-tracker/"
+      },
+      "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-17T01:29:52.616Z"
+  "fetchedAt": "2026-12-18T01:59:33.507Z"
 }
