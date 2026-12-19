@@ -1,6 +1,52 @@
 {
-  "fetchedAt": "2026-12-19T20:47:26.581Z",
+  "fetchedAt": "2026-12-19T23:40:51.400Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Don't Pay Claude API Rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "summary": "",
+      "published": "2026-12-19T22:47:07.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "SSHush – a policy-aware SSH agent",
+      "link": "https://sshu.sh/",
+      "summary": "",
+      "published": "2026-12-19T22:27:57.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "published": "2026-12-19T21:46:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "summary": "",
+      "published": "2026-12-19T20:49:45.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "summary": "Mateo Fl",
+      "published": "2026-12-19T20:02:01.000Z",
+      "aiSummary": true
+    },
     {
       "cat": "Tech",
       "hue": 205,
@@ -9,15 +55,6 @@
       "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
       "summary": "",
       "published": "2026-12-19T19:26:41.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "link": "https://news.ycombinator.com/item?id=50968901",
-      "summary": "",
-      "published": "2026-12-19T19:18:21.000Z"
     },
     {
       "cat": "World",
@@ -36,33 +73,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
       "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
       "published": "2026-12-19T19:07:20.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "link": "https://news.ycombinator.com/item?id=50968353",
-      "summary": "",
-      "published": "2026-12-19T18:29:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-      "summary": "",
-      "published": "2026-12-19T18:23:30.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Brilliant Computer Chip Diné Weaving",
-      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "summary": "",
-      "published": "2026-12-19T17:58:06.000Z"
     },
     {
       "cat": "World",
@@ -145,15 +155,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
       "published": "2026-12-18T21:59:31.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-      "published": "2026-12-18T21:06:44.000Z"
     },
     {
       "cat": "World",
