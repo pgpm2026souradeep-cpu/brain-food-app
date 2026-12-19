@@ -1,21 +1,75 @@
 {
-  "fetchedAt": "2026-12-19T07:18:50.789Z",
+  "fetchedAt": "2026-12-19T13:28:02.244Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Beijing premiere and advance",
+      "published": "2026-12-19T12:37:58.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
+      "summary": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
+      "published": "2026-12-19T12:37:30.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Consumer expert Katie Thomas on what holiday spending says about the economy",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy",
+      "summary": "NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.",
+      "published": "2026-12-19T12:37:28.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "The internet didn't get worse, you just got old",
-      "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
-      "summary": "Nostalgia for the early",
-      "published": "2026-12-19T06:11:26.000Z",
-      "aiSummary": true
+      "source": "Ars Technica",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "published": "2026-12-19T12:15:32.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "link": "https://news.ycombinator.com/item?id=50962809",
+      "summary": "",
+      "published": "2026-12-19T08:04:59.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US says thousands of Somali refugees could be deported",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "published": "2026-12-19T07:27:23.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "link": "https://mlnews.fyi/",
+      "summary": "",
+      "published": "2026-12-19T07:25:36.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
       "link": "https://opendingo.com/research/2026-11-popular-websites",
       "summary": "",
       "published": "2026-12-19T05:17:10.000Z"
@@ -28,16 +82,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "published": "2026-12-19T05:13:33.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "summary": "According to a report by the",
-      "published": "2026-12-19T03:33:24.000Z",
-      "aiSummary": true
     },
     {
       "cat": "Tech",
@@ -58,22 +102,13 @@
       "published": "2026-12-19T03:07:18.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Pomona College, once a great academic institution, is now run by zombies",
-      "link": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
-      "summary": "",
-      "published": "2026-12-19T02:24:14.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "published": "2026-12-19T00:12:39.000Z"
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "published": "2026-12-19T00:33:50.000Z"
     },
     {
       "cat": "World",
@@ -121,15 +156,6 @@
       "published": "2026-12-18T21:06:44.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "published": "2026-12-18T20:48:59.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "The Guardian",
@@ -137,15 +163,6 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
       "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is…",
       "published": "2026-12-18T20:06:26.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "published": "2026-12-18T19:55:02.000Z"
     },
     {
       "cat": "Business",
@@ -202,15 +219,6 @@
       "published": "2026-12-17T21:58:47.000Z"
     },
     {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-      "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-      "published": "2026-12-17T18:25:13.000Z"
-    },
-    {
       "cat": "History",
       "hue": 30,
       "source": "Smithsonian",
@@ -236,15 +244,6 @@
       "link": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
       "summary": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon",
       "published": "2026-12-17T11:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-      "summary": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-      "published": "2026-12-17T10:00:00.000Z"
     },
     {
       "cat": "World",
