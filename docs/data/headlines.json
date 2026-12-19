@@ -1,32 +1,70 @@
 {
-  "fetchedAt": "2026-12-19T01:55:23.568Z",
+  "fetchedAt": "2026-12-19T07:18:50.789Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "summary": "",
-      "published": "2026-12-19T01:31:44.000Z"
+      "title": "The internet didn't get worse, you just got old",
+      "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "summary": "Nostalgia for the early",
+      "published": "2026-12-19T06:11:26.000Z",
+      "aiSummary": true
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Muse Video 2",
-      "link": "https://dev.meta.ai/models/muse-video",
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "link": "https://opendingo.com/research/2026-11-popular-websites",
       "summary": "",
-      "published": "2026-12-19T01:23:13.000Z"
+      "published": "2026-12-19T05:17:10.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "published": "2026-12-19T00:33:50.000Z"
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "published": "2026-12-19T05:13:33.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "summary": "According to a report by the",
+      "published": "2026-12-19T03:33:24.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "summary": "",
+      "published": "2026-12-19T03:32:27.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Ask HN: How can one help improve open models?",
+      "link": "https://news.ycombinator.com/item?id=50960937",
+      "summary": "",
+      "published": "2026-12-19T03:07:18.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Pomona College, once a great academic institution, is now run by zombies",
+      "link": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+      "summary": "",
+      "published": "2026-12-19T02:24:14.000Z"
     },
     {
       "cat": "World",
@@ -58,24 +96,6 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "summary": "",
-      "published": "2026-12-18T23:17:24.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-      "link": "https://arxiv.org/abs/2612.14168",
-      "summary": "",
-      "published": "2026-12-18T23:14:46.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
@@ -85,29 +105,11 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "link": "https://arxiv.org/abs/2612.28930",
-      "summary": "",
-      "published": "2026-12-18T22:32:29.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
       "published": "2026-12-18T21:59:31.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "published": "2026-12-18T21:45:15.000Z"
     },
     {
       "cat": "Tech",
