@@ -1,6 +1,69 @@
 {
-  "fetchedAt": "2026-12-19T17:47:17.902Z",
+  "fetchedAt": "2026-12-19T20:47:26.581Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "summary": "",
+      "published": "2026-12-19T19:26:41.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "link": "https://news.ycombinator.com/item?id=50968901",
+      "summary": "",
+      "published": "2026-12-19T19:18:21.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "published": "2026-12-19T19:12:38.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "published": "2026-12-19T19:07:20.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "link": "https://news.ycombinator.com/item?id=50968353",
+      "summary": "",
+      "published": "2026-12-19T18:29:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "summary": "",
+      "published": "2026-12-19T18:23:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "summary": "",
+      "published": "2026-12-19T17:58:06.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -12,34 +75,6 @@
       "aiSummary": true
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "summary": "",
-      "published": "2026-12-19T16:58:16.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Low Tech Webring Directory",
-      "link": "https://emreed.net/LowTech_Directory",
-      "summary": "The Low Tech Webring was",
-      "published": "2026-12-19T16:16:56.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "link": "https://github.com/the-shop/mitnc",
-      "summary": "",
-      "published": "2026-12-19T16:14:51.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
@@ -47,33 +82,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
       "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
       "published": "2026-12-19T15:59:59.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "summary": "",
-      "published": "2026-12-19T15:58:33.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
-      "link": "https://m.slashdot.org/story/459730",
-      "summary": "",
-      "published": "2026-12-19T15:15:45.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "published": "2026-12-19T13:01:23.000Z"
     },
     {
       "cat": "Business",
@@ -106,19 +114,10 @@
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "published": "2026-12-19T05:13:33.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "published": "2026-12-18T23:54:54.000Z"
+      "title": "US says thousands of Somali refugees could be deported",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "published": "2026-12-19T07:27:23.000Z"
     },
     {
       "cat": "Tech",
