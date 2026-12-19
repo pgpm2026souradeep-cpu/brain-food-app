@@ -1,15 +1,79 @@
 {
-  "fetchedAt": "2026-12-19T13:28:02.244Z",
+  "fetchedAt": "2026-12-19T17:47:17.902Z",
   "items": [
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "summary": "The Beijing premiere and advance",
-      "published": "2026-12-19T12:37:58.000Z",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Romania has formally accused Russia of launching drone",
+      "published": "2026-12-19T17:22:40.000Z",
       "aiSummary": true
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "summary": "",
+      "published": "2026-12-19T16:58:16.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Low Tech Webring Directory",
+      "link": "https://emreed.net/LowTech_Directory",
+      "summary": "The Low Tech Webring was",
+      "published": "2026-12-19T16:16:56.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "link": "https://github.com/the-shop/mitnc",
+      "summary": "",
+      "published": "2026-12-19T16:14:51.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "published": "2026-12-19T15:59:59.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "summary": "",
+      "published": "2026-12-19T15:58:33.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+      "link": "https://m.slashdot.org/story/459730",
+      "summary": "",
+      "published": "2026-12-19T15:15:45.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "published": "2026-12-19T13:01:23.000Z"
     },
     {
       "cat": "Business",
@@ -39,42 +103,6 @@
       "published": "2026-12-19T12:15:32.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "link": "https://news.ycombinator.com/item?id=50962809",
-      "summary": "",
-      "published": "2026-12-19T08:04:59.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US says thousands of Somali refugees could be deported",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "published": "2026-12-19T07:27:23.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "link": "https://mlnews.fyi/",
-      "summary": "",
-      "published": "2026-12-19T07:25:36.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-      "link": "https://opendingo.com/research/2026-11-popular-websites",
-      "summary": "",
-      "published": "2026-12-19T05:17:10.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
@@ -82,33 +110,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "published": "2026-12-19T05:13:33.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "summary": "",
-      "published": "2026-12-19T03:32:27.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Ask HN: How can one help improve open models?",
-      "link": "https://news.ycombinator.com/item?id=50960937",
-      "summary": "",
-      "published": "2026-12-19T03:07:18.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "published": "2026-12-19T00:33:50.000Z"
     },
     {
       "cat": "World",
