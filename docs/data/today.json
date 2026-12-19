@@ -1,30 +1,56 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
-      "id": "fb_0_est6y2",
+      "id": "live_0_1qh5yov",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “From a $190 Million Vincent van Gogh Painting to a 535-Pound Fish, These Objects Shattered Auction Records in 2026”",
+      "summary": "Iconic artworks, \"Star Wars\" props and more sold for eye-popping sums this year",
+      "aiSummary": false,
+      "source": {
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_1_6zk30g",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem”",
+      "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory,…",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_2_4b6g1y",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_3_1pesh10",
       "cat": "Geography",
       "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
       },
       "isLive": false
     },
     {
-      "id": "fb_1_52cf02",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read about a legendary rivalry or record in sports history.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_2_1aqqjjn",
+      "id": "fb_4_1aqqjjn",
       "cat": "Medical",
       "hue": 345,
       "text": "Read about one disease you know by name but not by mechanism.",
@@ -35,44 +61,18 @@
       "isLive": false
     },
     {
-      "id": "live_3_14aw96c",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “The search for dark matter”",
-      "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_4_2c1l7u",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II”",
-      "summary": "Lorenz Hemicker learned that his paternal grandfather, Ernst, had overseen the digging of the pits where the Nazis and their Latvian collaborators shot the victims of the 1941 Rumbula Massacre",
-      "aiSummary": false,
-      "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_5_12z2tfo",
+      "id": "live_5_ug0few",
       "cat": "Tech",
       "hue": 205,
-      "text": "Read: “Mathocalypse Tracker”",
+      "text": "Read: “Muse Video 2”",
       "summary": "",
       "aiSummary": false,
       "source": {
         "n": "Hacker News",
-        "u": "https://defensesindepth.bio/mathocalypse-tracker/"
+        "u": "https://dev.meta.ai/models/muse-video"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-18T01:59:33.507Z"
+  "fetchedAt": "2026-12-19T01:55:23.568Z"
 }
