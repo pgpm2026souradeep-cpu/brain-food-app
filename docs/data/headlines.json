@@ -1,6 +1,42 @@
 {
-  "fetchedAt": "2026-12-20T19:30:33.562Z",
+  "fetchedAt": "2026-12-20T22:59:51.955Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "published": "2026-12-20T22:19:15.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "An Unneccessary Number of Alphas",
+      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+      "summary": "",
+      "published": "2026-12-20T21:04:16.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "link": "https://github.com/wojfil/iskierka",
+      "summary": "",
+      "published": "2026-12-20T20:53:11.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "",
+      "published": "2026-12-20T19:52:05.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
@@ -29,42 +65,6 @@
       "published": "2026-12-20T17:57:08.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "link": "https://luxir.org/",
-      "summary": "",
-      "published": "2026-12-20T17:54:24.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "link": "https://loderunner2099.techpique.com",
-      "summary": "",
-      "published": "2026-12-20T17:41:43.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-      "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-      "summary": "",
-      "published": "2026-12-20T17:35:58.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "published": "2026-12-20T15:50:30.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
@@ -79,7 +79,7 @@
       "source": "Ars Technica",
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
       "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "published": "2026-12-20T12:05:36.000Z"
     },
     {
