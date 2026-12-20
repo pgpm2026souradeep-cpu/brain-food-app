@@ -1,6 +1,78 @@
 {
-  "fetchedAt": "2026-12-20T03:10:56.708Z",
+  "fetchedAt": "2026-12-20T09:38:02.433Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "published": "2026-12-20T09:24:29.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "summary": "",
+      "published": "2026-12-20T07:48:49.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been…",
+      "published": "2026-12-20T06:00:59.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "published": "2026-12-20T05:26:43.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "published": "2026-12-20T04:15:07.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "summary": "",
+      "published": "2026-12-20T03:36:13.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "summary": "",
+      "published": "2026-12-20T02:44:21.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "summary": "",
+      "published": "2026-12-20T02:43:03.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
@@ -12,23 +84,13 @@
       "aiSummary": true
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-      "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "summary": "OpenAI has published a preprint claiming a",
-      "published": "2026-12-20T01:22:26.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "summary": "",
-      "published": "2026-12-20T00:59:15.000Z"
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "published": "2026-12-20T02:00:53.000Z"
     },
     {
       "cat": "Business",
@@ -38,24 +100,6 @@
       "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
       "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
       "published": "2026-12-20T00:38:41.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "link": "https://mrbruh.com/zoom/#exploitation",
-      "summary": "",
-      "published": "2026-12-19T23:40:53.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Don't pay Claude API rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "summary": "",
-      "published": "2026-12-19T22:47:07.000Z"
     },
     {
       "cat": "Tech",
@@ -74,34 +118,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
       "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
       "published": "2026-12-19T19:12:38.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "published": "2026-12-19T19:07:20.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Romania has formally accused Russia of launching drone",
-      "published": "2026-12-19T17:22:40.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "published": "2026-12-19T15:59:59.000Z"
     },
     {
       "cat": "Business",
@@ -129,15 +145,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
       "published": "2026-12-19T12:15:32.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US says thousands of Somali refugees could be deported",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "published": "2026-12-19T07:27:23.000Z"
     },
     {
       "cat": "Tech",
@@ -300,15 +307,6 @@
       "link": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
       "summary": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon",
       "published": "2026-12-15T11:00:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the…",
-      "published": "2026-12-15T05:00:12.000Z"
     },
     {
       "cat": "Science",
