@@ -1,34 +1,43 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
-      "id": "live_0_1qh5yov",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “From a $190 Million Vincent van Gogh Painting to a 535-Pound Fish, These Objects Shattered Auction Records in 2026”",
-      "summary": "Iconic artworks, \"Star Wars\" props and more sold for eye-popping sums this year",
+      "id": "fb_0_1vbn93x",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_1_178l6vq",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “The afterlife of certainty”",
+      "summary": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon",
       "aiSummary": false,
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+        "n": "Aeon",
+        "u": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
       },
       "isLive": true
     },
     {
-      "id": "live_1_6zk30g",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem”",
-      "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory,…",
-      "aiSummary": false,
+      "id": "fb_2_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
       "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
       },
-      "isLive": true
+      "isLive": false
     },
     {
-      "id": "fb_2_4b6g1y",
+      "id": "fb_3_4b6g1y",
       "cat": "Movies",
       "hue": 5,
       "text": "Read one in-depth review of a classic film you haven't seen.",
@@ -39,40 +48,29 @@
       "isLive": false
     },
     {
-      "id": "fb_3_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_4_1aqqjjn",
+      "id": "fb_4_rh4h4f",
       "cat": "Medical",
       "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
+      "text": "Read one current public-health brief.",
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "NIH News",
+        "u": "https://www.nih.gov/news-events"
       },
       "isLive": false
     },
     {
-      "id": "live_5_ug0few",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Muse Video 2”",
-      "summary": "",
+      "id": "live_5_11x2l51",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “A Protein-Folding Expert Would Like a Word With Mathematicians”",
+      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert…",
       "aiSummary": false,
       "source": {
-        "n": "Hacker News",
-        "u": "https://dev.meta.ai/models/muse-video"
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-19T01:55:23.568Z"
+  "fetchedAt": "2026-12-20T03:10:56.708Z"
 }
