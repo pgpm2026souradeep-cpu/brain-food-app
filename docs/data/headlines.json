@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-20T15:30:10.619Z",
+  "fetchedAt": "2026-12-20T19:30:33.562Z",
   "items": [
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "published": "2026-12-20T14:42:11.000Z"
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "summary": "",
+      "published": "2026-12-20T18:22:56.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "link": "https://github.com/hitxueliang/cancel-without-pain",
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
       "summary": "",
-      "published": "2026-12-20T14:40:15.000Z"
+      "published": "2026-12-20T18:11:16.000Z"
     },
     {
       "cat": "World",
@@ -26,25 +26,43 @@
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "published": "2026-12-20T14:38:23.000Z"
+      "published": "2026-12-20T17:57:08.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Future of AI",
-      "link": "https://news.ycombinator.com/item?id=50977135",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "link": "https://luxir.org/",
       "summary": "",
-      "published": "2026-12-20T14:12:38.000Z"
+      "published": "2026-12-20T17:54:24.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "What RLHF and human in the loop mean",
-      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "link": "https://loderunner2099.techpique.com",
       "summary": "",
-      "published": "2026-12-20T13:27:42.000Z"
+      "published": "2026-12-20T17:41:43.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+      "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+      "summary": "",
+      "published": "2026-12-20T17:35:58.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "published": "2026-12-20T15:50:30.000Z"
     },
     {
       "cat": "World",
@@ -54,15 +72,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
       "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
       "published": "2026-12-20T13:11:23.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Block Anthropic traffic from your websites",
-      "link": "https://github.com/LEXUGE/robotic",
-      "summary": "",
-      "published": "2026-12-20T12:37:23.000Z"
     },
     {
       "cat": "Tech",
@@ -86,25 +95,16 @@
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "published": "2026-12-20T11:14:22.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "summary": "",
-      "published": "2026-12-20T11:13:15.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
-      "title": "What to know about Trump Accounts — and its $1,000 gift",
+      "title": "What to know about Trump Accounts — and their $1,000 gift",
       "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
       "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
       "published": "2026-12-20T10:00:00.000Z"
