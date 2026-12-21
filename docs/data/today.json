@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
-      "id": "fb_0_1vbn93x",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "id": "fb_0_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
       "source": {
         "n": "Wikipedia",
         "u": "https://en.wikipedia.org"
@@ -13,34 +13,49 @@
       "isLive": false
     },
     {
-      "id": "live_1_178l6vq",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “The afterlife of certainty”",
-      "summary": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon",
+      "id": "live_1_1gqswud",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?”",
+      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on…",
       "aiSummary": false,
       "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
       },
       "isLive": true
     },
     {
-      "id": "fb_2_est6y2",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "id": "live_2_kxkfq1",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “Maldives says it has documents showing historic claim to Chagos Islands”",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "aiSummary": false,
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "BBC World",
+        "u": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
       },
-      "isLive": false
+      "isLive": true
     },
     {
-      "id": "fb_3_4b6g1y",
+      "id": "live_3_2c1l7u",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II”",
+      "summary": "Lorenz Hemicker learned that his paternal grandfather, Ernst, had overseen the digging of the pits where the Nazis and their Latvian collaborators shot the victims of the 1941 Rumbula Massacre",
+      "aiSummary": false,
+      "source": {
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_11fzkfo",
       "cat": "Movies",
       "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "text": "Learn one director's signature style and why critics keep talking about it.",
       "source": {
         "n": "RogerEbert.com",
         "u": "https://www.rogerebert.com"
@@ -48,29 +63,16 @@
       "isLive": false
     },
     {
-      "id": "fb_4_rh4h4f",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read one current public-health brief.",
+      "id": "fb_5_1dk0ror",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read one feature on a current storyline in a sport you actually follow.",
       "source": {
-        "n": "NIH News",
-        "u": "https://www.nih.gov/news-events"
+        "n": "ESPN",
+        "u": "https://www.espn.com"
       },
       "isLive": false
-    },
-    {
-      "id": "live_5_11x2l51",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “A Protein-Folding Expert Would Like a Word With Mathematicians”",
-      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert…",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
-      },
-      "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-20T03:10:56.708Z"
+  "fetchedAt": "2026-12-21T01:56:19.085Z"
 }
