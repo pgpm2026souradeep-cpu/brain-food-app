@@ -1,15 +1,77 @@
 {
-  "fetchedAt": "2026-12-22T00:55:26.593Z",
+  "fetchedAt": "2026-12-22T07:14:43.598Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "published": "2026-12-22T06:54:51.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "We are entering the software singularity",
-      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "summary": "Software development has",
-      "published": "2026-12-22T00:22:44.000Z",
-      "aiSummary": true
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "summary": "",
+      "published": "2026-12-22T06:05:14.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+      "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools…",
+      "published": "2026-12-22T05:00:56.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "link": "https://jason.today/radiance-sweeping-post",
+      "summary": "",
+      "published": "2026-12-22T04:53:09.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "published": "2026-12-22T03:49:39.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "summary": "",
+      "published": "2026-12-22T03:39:25.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "link": "https://news.ycombinator.com/item?id=51000903",
+      "summary": "",
+      "published": "2026-12-22T02:25:42.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "summary": "",
+      "published": "2026-12-22T02:18:16.000Z"
     },
     {
       "cat": "Business",
@@ -20,53 +82,6 @@
       "summary": "A recent merger between",
       "published": "2026-12-22T00:05:31.000Z",
       "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Apple Container",
-      "link": "https://github.com/apple/container",
-      "summary": "key points:**",
-      "published": "2026-12-21T23:42:42.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Opus 5.6 can't write a tokenizer",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "summary": "The provided text does not contain an",
-      "published": "2026-12-21T23:34:20.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "An Update from the GameMaker Team",
-      "link": "https://gamemaker.io/en/blog/gamemaker-team-update",
-      "summary": "",
-      "published": "2026-12-21T23:26:51.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "link": "https://iacr.org/policy/ai_statement.html",
-      "summary": "",
-      "published": "2026-12-21T22:56:11.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "published": "2026-12-21T22:52:24.000Z"
     },
     {
       "cat": "World",
@@ -112,15 +127,6 @@
       "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
       "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
       "published": "2026-12-21T21:08:03.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "published": "2026-12-21T20:29:59.000Z"
     },
     {
       "cat": "World",
@@ -274,15 +280,6 @@
       "link": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
       "summary": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon",
       "published": "2026-12-18T11:00:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt…",
-      "published": "2026-12-17T21:58:47.000Z"
     },
     {
       "cat": "History",
