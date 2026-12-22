@@ -1,6 +1,132 @@
 {
-  "fetchedAt": "2026-12-22T15:12:08.234Z",
+  "fetchedAt": "2026-12-22T20:56:20.317Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Blood – Programming Language",
+      "link": "https://github.com/anomalyco/blood",
+      "summary": "",
+      "published": "2026-12-22T20:37:35.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "summary": "",
+      "published": "2026-12-22T20:33:31.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "summary": "The privilege escalation flaw dates back to December 2018.",
+      "published": "2026-12-22T20:30:45.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "summary": "",
+      "published": "2026-12-22T20:30:35.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "published": "2026-12-22T20:04:03.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Anthropic's Crypto-Notes",
+      "link": "https://github.com/anthropics/crypto-notes",
+      "summary": "",
+      "published": "2026-12-22T19:56:29.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+      "published": "2026-12-22T19:55:05.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "published": "2026-12-22T19:51:49.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Starship Caught",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "summary": "",
+      "published": "2026-12-22T19:46:26.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "published": "2026-12-22T19:30:18.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "published": "2026-12-22T17:58:06.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "published": "2026-12-22T17:20:26.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+      "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+      "published": "2026-12-22T15:22:25.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "published": "2026-12-22T15:18:27.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -9,87 +135,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "published": "2026-12-22T14:38:28.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-      "published": "2026-12-22T14:12:21.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Endometriosis: A Cancer-Like Phenomenon",
-      "link": "https://www.intechopen.com/chapters/1241764",
-      "summary": "",
-      "published": "2026-12-22T14:08:25.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "published": "2026-12-22T14:07:48.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-      "link": "https://apollo.rokas.dev/",
-      "summary": "",
-      "published": "2026-12-22T14:07:34.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Linux on Apple Silicon M1-M6",
-      "link": "https://aurorasilicon.org/",
-      "summary": "",
-      "published": "2026-12-22T13:38:26.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-      "link": "https://lwn.net/Articles/1115634/",
-      "summary": "",
-      "published": "2026-12-22T13:37:05.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "published": "2026-12-22T12:57:35.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "published": "2026-12-22T11:56:42.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "A Language Model Built by Hand",
-      "link": "https://www.vals.ai/research/hand-built-language-model",
-      "summary": "",
-      "published": "2026-12-22T11:50:33.000Z"
     },
     {
       "cat": "Business",
@@ -121,29 +166,11 @@
     {
       "cat": "World",
       "hue": 190,
-      "source": "BBC World",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "published": "2026-12-22T06:00:17.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
       "source": "The Guardian",
       "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
       "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
       "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools…",
       "published": "2026-12-22T05:00:56.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
-      "published": "2026-12-22T03:49:39.000Z"
     },
     {
       "cat": "Business",
@@ -154,33 +181,6 @@
       "summary": "A recent merger between",
       "published": "2026-12-22T00:05:31.000Z",
       "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "published": "2026-12-21T22:11:56.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "summary": "Developers are turning free data export into shareable cards.",
-      "published": "2026-12-21T21:44:38.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-      "published": "2026-12-21T21:31:05.000Z"
     },
     {
       "cat": "World",
