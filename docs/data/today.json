@@ -1,54 +1,34 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
-      "id": "fb_0_est6y2",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_1_1ny0hiq",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one Ars Technica piece tagged AI.",
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/ai/"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_2_1rdcayv",
+      "id": "live_0_75wph8",
       "cat": "Tech",
       "hue": 205,
-      "text": "Read: “Vibe coders take on Strava's $80 \"Year in Sport\" paywall”",
-      "summary": "Developers are turning free data export into shareable cards.",
+      "text": "Read: “What made Bell Labs special? (2012) [pdf]”",
+      "summary": "",
       "aiSummary": false,
       "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
+        "n": "Hacker News",
+        "u": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf"
       },
       "isLive": true
     },
     {
-      "id": "fb_3_rh4h4f",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read one current public-health brief.",
+      "id": "live_1_14aw96c",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “The search for dark matter”",
+      "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
+      "aiSummary": false,
       "source": {
-        "n": "NIH News",
-        "u": "https://www.nih.gov/news-events"
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
       },
-      "isLive": false
+      "isLive": true
     },
     {
-      "id": "fb_4_52cf02",
+      "id": "fb_2_52cf02",
       "cat": "Sports",
       "hue": 220,
       "text": "Read about a legendary rivalry or record in sports history.",
@@ -59,18 +39,40 @@
       "isLive": false
     },
     {
-      "id": "live_5_1gqswud",
+      "id": "fb_3_11fzkfo",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Learn one director's signature style and why critics keep talking about it.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_4_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_5_11x2l51",
       "cat": "Science",
       "hue": 160,
-      "text": "Read: “These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?”",
-      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on…",
+      "text": "Read: “A Protein-Folding Expert Would Like a Word With Mathematicians”",
+      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert…",
       "aiSummary": false,
       "source": {
         "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+        "u": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-22T00:55:26.593Z"
+  "fetchedAt": "2026-12-23T00:59:19.438Z"
 }
