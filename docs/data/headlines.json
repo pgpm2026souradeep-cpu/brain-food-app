@@ -1,23 +1,140 @@
 {
-  "fetchedAt": "2026-12-23T14:40:20.636Z",
+  "fetchedAt": "2026-12-23T20:22:35.474Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "link": "https://github.com/erfanzar/inferrex",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "link": "https://gpumart.com/listings",
       "summary": "",
-      "published": "2026-12-23T13:43:24.000Z"
+      "published": "2026-12-23T19:34:22.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali…",
+      "published": "2026-12-23T19:33:50.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "The Technobenedictine Way",
+      "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+      "summary": "",
+      "published": "2026-12-23T19:21:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "published": "2026-12-23T19:00:10.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "published": "2026-12-23T13:37:26.000Z"
+      "published": "2026-12-23T18:43:15.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "published": "2026-12-23T18:30:32.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "No human or AI has collected our security bounty yet",
+      "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "summary": "",
+      "published": "2026-12-23T18:20:05.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "What happened to SkyMall's IP addresses?",
+      "link": "https://quin.fyi/posts/skymall.html",
+      "summary": "",
+      "published": "2026-12-23T17:58:39.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Hundreds of papers include randomly generated data",
+      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "published": "2026-12-23T17:50:51.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "summary": "",
+      "published": "2026-12-23T17:46:50.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "published": "2026-12-23T17:22:03.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "summary": "Users can opt out of recommendations.",
+      "published": "2026-12-23T17:20:38.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "published": "2026-12-23T16:56:28.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "published": "2026-12-23T16:02:19.000Z"
+    },
+    {
+      "cat": "Science",
+      "hue": 160,
+      "source": "Quanta Magazine",
+      "title": "The Year Mathematics Changed Forever",
+      "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+      "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta…",
+      "published": "2026-12-23T15:18:59.000Z"
     },
     {
       "cat": "History",
@@ -29,42 +146,6 @@
       "published": "2026-12-23T13:30:00.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
-      "link": "https://sunfield.dev/alexandria",
-      "summary": "",
-      "published": "2026-12-23T13:25:58.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The Great AI Freakout Is Coming",
-      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "summary": "",
-      "published": "2026-12-23T13:24:42.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "summary": "",
-      "published": "2026-12-23T13:19:20.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Undocumented Hacker News Features",
-      "link": "https://github.com/minimaxir/hacker-news-undocumented",
-      "summary": "",
-      "published": "2026-12-23T13:18:34.000Z"
-    },
-    {
       "cat": "History",
       "hue": 30,
       "source": "Smithsonian",
@@ -74,22 +155,13 @@
       "published": "2026-12-23T12:45:00.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-      "published": "2026-12-23T12:00:55.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Ars Technica's top video games of 2026",
-      "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "summary": "Wait, were there games released this year that weren't GTA VI?",
-      "published": "2026-12-23T12:00:48.000Z"
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "published": "2026-12-23T12:36:17.000Z"
     },
     {
       "cat": "Curiosity",
@@ -99,33 +171,6 @@
       "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
       "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
       "published": "2026-12-23T11:01:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "published": "2026-12-23T10:59:03.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "published": "2026-12-23T10:54:54.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "published": "2026-12-23T10:18:51.000Z"
     },
     {
       "cat": "World",
@@ -155,24 +200,6 @@
       "published": "2026-12-23T00:55:17.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "published": "2026-12-22T23:14:44.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-      "published": "2026-12-22T22:30:19.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -180,15 +207,6 @@
       "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
       "summary": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
       "published": "2026-12-22T22:05:39.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "published": "2026-12-22T20:54:28.000Z"
     },
     {
       "cat": "Business",
@@ -291,15 +309,6 @@
       "published": "2026-12-21T10:00:00.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Storm Diane batters Spain with 20-metre waves",
-      "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-      "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend,…",
-      "published": "2026-12-21T09:28:17.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -352,15 +361,6 @@
       "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
       "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert…",
       "published": "2026-12-14T14:50:19.000Z"
-    },
-    {
-      "cat": "Science",
-      "hue": 160,
-      "source": "Quanta Magazine",
-      "title": "The AI Avalanche Continues to Sweep Over Math",
-      "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-      "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta…",
-      "published": "2026-12-11T16:15:03.000Z"
     }
   ],
   "failed": 0
