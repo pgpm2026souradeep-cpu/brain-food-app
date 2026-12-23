@@ -1,50 +1,86 @@
 {
-  "fetchedAt": "2026-12-23T00:59:19.438Z",
+  "fetchedAt": "2026-12-23T06:57:55.276Z",
   "items": [
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "summary": "",
-      "published": "2026-12-23T00:28:03.000Z"
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "published": "2026-12-23T06:15:28.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "letting go of an identity",
-      "link": "https://jaronpate.com/writing/2026/letting-go",
+      "title": "Happy Birthday, London Underground",
+      "link": "https://plus.maths.org/happy-birthday-london-underground",
       "summary": "",
-      "published": "2026-12-23T00:22:09.000Z"
+      "published": "2026-12-23T06:14:19.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "What made Bell Labs special? (2012) [pdf]",
-      "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+      "title": "A simple trick to fix the data center debate",
+      "link": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/",
       "summary": "",
-      "published": "2026-12-23T00:16:32.000Z"
+      "published": "2026-12-23T06:05:09.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be…",
+      "published": "2026-12-23T06:00:25.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "A woman who mapped the moon",
-      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "title": "JP Morgan AI Tracker report [pdf]",
+      "link": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
       "summary": "",
-      "published": "2026-12-23T00:08:06.000Z"
+      "published": "2026-12-23T05:03:17.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "I love you, William Morris",
-      "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "summary": "",
-      "published": "2026-12-23T00:06:52.000Z"
+      "published": "2026-12-23T04:46:16.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "summary": "",
+      "published": "2026-12-23T04:44:21.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "published": "2026-12-23T03:54:52.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "published": "2026-12-23T01:18:57.000Z"
     },
     {
       "cat": "World",
@@ -53,7 +89,25 @@
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "published": "2026-12-22T23:41:27.000Z"
+      "published": "2026-12-23T01:08:35.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "US homeland security orders Somali refugees to leave country or be deported",
+      "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.…",
+      "published": "2026-12-23T00:55:17.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "published": "2026-12-23T00:36:26.000Z"
     },
     {
       "cat": "Tech",
@@ -83,15 +137,6 @@
       "published": "2026-12-22T22:05:39.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "published": "2026-12-22T21:32:03.000Z"
-    },
-    {
       "cat": "Tech",
       "hue": 205,
       "source": "Ars Technica",
@@ -110,24 +155,6 @@
       "published": "2026-12-22T20:30:45.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "published": "2026-12-22T20:13:34.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "published": "2026-12-22T20:04:03.000Z"
-    },
-    {
       "cat": "Tech",
       "hue": 205,
       "source": "Ars Technica",
@@ -135,15 +162,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
       "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
       "published": "2026-12-22T19:55:05.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "published": "2026-12-22T17:58:06.000Z"
     },
     {
       "cat": "Business",
@@ -253,24 +271,6 @@
       "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
       "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend,…",
       "published": "2026-12-21T09:28:17.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-      "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-      "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been…",
-      "published": "2026-12-20T06:00:59.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is…",
-      "published": "2026-12-18T20:06:26.000Z"
     },
     {
       "cat": "Science",
