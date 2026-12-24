@@ -1,14 +1,95 @@
 {
-  "fetchedAt": "2026-12-23T20:22:35.474Z",
+  "fetchedAt": "2026-12-24T00:36:53.284Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "published": "2026-12-23T23:54:02.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "link": "https://gpumart.com/listings",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus",
       "summary": "",
-      "published": "2026-12-23T19:34:22.000Z"
+      "published": "2026-12-23T23:51:07.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "published": "2026-12-23T23:35:36.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "In Memoriam: Clint Eastwood",
+      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "published": "2026-12-23T23:10:59.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "I Stand with ASML",
+      "link": "https://lithowar.com/stand-with-asml/",
+      "summary": "",
+      "published": "2026-12-23T23:10:10.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Ono-Sendai Model 7",
+      "link": "https://runbeyondreality.com/",
+      "summary": "",
+      "published": "2026-12-23T23:06:06.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "The Tragedy of WebRTC",
+      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "summary": "",
+      "published": "2026-12-23T22:12:22.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
+      "summary": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
+      "published": "2026-12-23T22:08:51.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Ironies of Automation [pdf]",
+      "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+      "summary": "",
+      "published": "2026-12-23T21:53:41.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "published": "2026-12-23T21:00:50.000Z"
     },
     {
       "cat": "World",
@@ -17,16 +98,7 @@
       "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
       "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali…",
-      "published": "2026-12-23T19:33:50.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The Technobenedictine Way",
-      "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "summary": "",
-      "published": "2026-12-23T19:21:30.000Z"
+      "published": "2026-12-23T20:55:41.000Z"
     },
     {
       "cat": "Tech",
@@ -58,56 +130,11 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "No human or AI has collected our security bounty yet",
-      "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "summary": "",
-      "published": "2026-12-23T18:20:05.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "What happened to SkyMall's IP addresses?",
-      "link": "https://quin.fyi/posts/skymall.html",
-      "summary": "",
-      "published": "2026-12-23T17:58:39.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "Hundreds of papers include randomly generated data",
       "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
       "summary": "Only a subset of cases present the random data as genuine, though.",
       "published": "2026-12-23T17:50:51.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "",
-      "published": "2026-12-23T17:46:50.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "published": "2026-12-23T17:22:03.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "summary": "Users can opt out of recommendations.",
-      "published": "2026-12-23T17:20:38.000Z"
     },
     {
       "cat": "World",
@@ -155,15 +182,6 @@
       "published": "2026-12-23T12:45:00.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "published": "2026-12-23T12:36:17.000Z"
-    },
-    {
       "cat": "Curiosity",
       "hue": 280,
       "source": "Aeon",
@@ -173,13 +191,13 @@
       "published": "2026-12-23T11:01:00.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "published": "2026-12-23T08:03:46.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+      "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
+      "published": "2026-12-23T09:40:59.000Z"
     },
     {
       "cat": "World",
@@ -245,16 +263,6 @@
       "published": "2026-12-22T05:00:56.000Z"
     },
     {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Merger of two banks creates largest Black-owned bank in the U.S.",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
-      "summary": "A recent merger between",
-      "published": "2026-12-22T00:05:31.000Z",
-      "aiSummary": true
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "The Guardian",
@@ -298,15 +306,6 @@
       "link": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
       "summary": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on Aeon",
       "published": "2026-12-21T11:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-      "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-      "published": "2026-12-21T10:00:00.000Z"
     },
     {
       "cat": "Science",

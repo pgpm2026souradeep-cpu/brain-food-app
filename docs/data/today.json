@@ -1,56 +1,8 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
-      "id": "live_0_75wph8",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “What made Bell Labs special? (2012) [pdf]”",
-      "summary": "",
-      "aiSummary": false,
-      "source": {
-        "n": "Hacker News",
-        "u": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_1_14aw96c",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “The search for dark matter”",
-      "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_2_52cf02",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read about a legendary rivalry or record in sports history.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_3_11fzkfo",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Learn one director's signature style and why critics keep talking about it.",
-      "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_4_est6y2",
+      "id": "fb_0_est6y2",
       "cat": "Geography",
       "hue": 150,
       "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
@@ -61,18 +13,68 @@
       "isLive": false
     },
     {
-      "id": "live_5_11x2l51",
+      "id": "live_1_1f2r9r6",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Hundreds of papers include randomly generated data”",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "aiSummary": false,
+      "source": {
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_2_zgdio6",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
+      "source": {
+        "n": "The Batch",
+        "u": "https://www.deeplearning.ai/the-batch/"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_3_rqd004",
       "cat": "Science",
       "hue": 160,
-      "text": "Read: “A Protein-Folding Expert Would Like a Word With Mathematicians”",
-      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert…",
+      "text": "Read: “Why Does Nature Rhyme?”",
+      "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
       "aiSummary": false,
       "source": {
         "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+        "u": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_4_1qh5yov",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “From a $190 Million Vincent van Gogh Painting to a 535-Pound Fish, These Objects Shattered Auction Records in 2026”",
+      "summary": "Iconic artworks, \"Star Wars\" props and more sold for eye-popping sums this year",
+      "aiSummary": false,
+      "source": {
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_5_1uxtwov",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Penny, here”",
+      "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-23T00:59:19.438Z"
+  "fetchedAt": "2026-12-24T00:36:53.284Z"
 }
