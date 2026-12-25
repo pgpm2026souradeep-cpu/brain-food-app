@@ -1,43 +1,19 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
-      "id": "fb_0_est6y2",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "id": "fb_0_rh4h4f",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read one current public-health brief.",
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "NIH News",
+        "u": "https://www.nih.gov/news-events"
       },
       "isLive": false
     },
     {
-      "id": "live_1_1f2r9r6",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Hundreds of papers include randomly generated data”",
-      "summary": "Only a subset of cases present the random data as genuine, though.",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_2_zgdio6",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
-      "source": {
-        "n": "The Batch",
-        "u": "https://www.deeplearning.ai/the-batch/"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_3_rqd004",
+      "id": "live_1_rqd004",
       "cat": "Science",
       "hue": 160,
       "text": "Read: “Why Does Nature Rhyme?”",
@@ -50,31 +26,53 @@
       "isLive": true
     },
     {
-      "id": "live_4_1qh5yov",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “From a $190 Million Vincent van Gogh Painting to a 535-Pound Fish, These Objects Shattered Auction Records in 2026”",
-      "summary": "Iconic artworks, \"Star Wars\" props and more sold for eye-popping sums this year",
+      "id": "fb_2_4b6g1y",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_3_hwld3j",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “In Memoriam: Our top 12 Clint Eastwood films”",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
       "aiSummary": false,
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
       },
       "isLive": true
     },
     {
-      "id": "live_5_1uxtwov",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Penny, here”",
-      "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
+      "id": "fb_4_1vbn93x",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_5_1m28kbz",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “During Prohibition, the U.S. Government Laced Industrial Alcohol With Toxic Chemicals. Around 10,000 Americans Died From Drinking the Poisoned Booze”",
+      "summary": "The denaturing process was designed to discourage bootleggers from selling alcohol that wasn't meant for human consumption. But many illicit manufacturers simply passed the tainted liquid off as drinkable liquor",
       "aiSummary": false,
       "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/during-prohibition-the-us-government-laced-industrial-alcohol-with-toxic-chemicals-around-10000-americans-died-from-drinking-the-poisoned-booze-180989991/"
       },
       "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-24T00:36:53.284Z"
+  "fetchedAt": "2026-12-25T00:30:49.947Z"
 }
