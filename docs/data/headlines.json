@@ -1,68 +1,95 @@
 {
-  "fetchedAt": "2026-12-25T07:18:07.531Z",
+  "fetchedAt": "2026-12-25T14:58:41.129Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "CollectWise (YC F24) Is Hiring",
-      "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
       "summary": "",
-      "published": "2026-12-25T07:01:20.000Z"
+      "published": "2026-12-25T14:24:43.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "link": "https://github.com/cl3m/swift-native",
+      "summary": "",
+      "published": "2026-12-25T14:02:29.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "title": "China warns of global economic chaos over US chip law",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "published": "2026-12-25T14:01:20.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+      "summary": "",
+      "published": "2026-12-25T14:00:12.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "The Grug Brained Developer",
+      "link": "https://grugbrain.dev/",
+      "summary": "",
+      "published": "2026-12-25T13:35:44.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "published": "2026-12-25T13:26:26.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Ruby 4.1.0 Released",
+      "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "summary": "",
+      "published": "2026-12-25T13:10:21.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "published": "2026-12-25T05:56:40.000Z"
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "published": "2026-12-25T13:03:48.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "How AI companies can avoid paying their fair share",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+      "published": "2026-12-25T12:00:00.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "summary": "",
-      "published": "2026-12-25T05:34:38.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "summary": "",
-      "published": "2026-12-25T04:43:34.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-      "link": "https://github.com/Ionavel/WPSplinter-askey",
-      "summary": "",
-      "published": "2026-12-25T03:09:24.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Anacron was backdoored, what now",
-      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "summary": "",
-      "published": "2026-12-25T03:05:17.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "published": "2026-12-25T01:21:15.000Z"
+      "source": "Ars Technica",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "summary": "This holiday season, give the gift of repairability.",
+      "published": "2026-12-25T11:00:28.000Z"
     },
     {
       "cat": "World",
@@ -91,15 +118,6 @@
       "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
       "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
       "published": "2026-12-24T18:44:38.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "published": "2026-12-24T15:31:12.000Z"
     },
     {
       "cat": "Tech",
@@ -163,15 +181,6 @@
       "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
       "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles…",
       "published": "2026-12-24T06:33:05.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "published": "2026-12-23T23:10:59.000Z"
     },
     {
       "cat": "Business",
@@ -253,15 +262,6 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
       "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.…",
       "published": "2026-12-23T00:55:17.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Nvidia to hire first-ever compliance officer after scandal",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
-      "summary": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
-      "published": "2026-12-22T22:05:39.000Z"
     },
     {
       "cat": "Curiosity",
