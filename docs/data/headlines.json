@@ -1,59 +1,95 @@
 {
-  "fetchedAt": "2026-12-26T06:23:44.404Z",
+  "fetchedAt": "2026-12-26T13:34:12.006Z",
   "items": [
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-      "published": "2026-12-26T04:59:12.000Z"
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "published": "2026-12-26T13:05:14.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Goodbye, Indie Hacking",
-      "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "title": "A Year of GrapheneOS",
+      "link": "https://mossward.li/articles/a-year-of-grapheneos/",
       "summary": "",
-      "published": "2026-12-26T04:40:48.000Z"
+      "published": "2026-12-26T12:09:13.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states…",
+      "published": "2026-12-26T12:00:22.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "FTLC is a _fast_ C and C++ compiler",
-      "link": "https://github.com/rysana-os/ftlc",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "link": "https://9mothers.com/careers",
       "summary": "",
-      "published": "2026-12-26T02:35:56.000Z"
+      "published": "2026-12-26T12:00:09.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "link": "https://mindstalk.net/vinge/vinge-sing.html",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
       "summary": "",
-      "published": "2026-12-26T02:23:44.000Z"
+      "published": "2026-12-26T11:10:31.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
       "summary": "",
-      "published": "2026-12-26T01:53:14.000Z"
+      "published": "2026-12-26T10:26:18.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "title": "Glibc cbrt is not monotonic",
+      "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
       "summary": "",
-      "published": "2026-12-26T00:39:14.000Z"
+      "published": "2026-12-26T08:55:13.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "published": "2026-12-26T08:34:20.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the…",
+      "published": "2026-12-26T07:15:27.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "published": "2026-12-26T05:10:00.000Z"
     },
     {
       "cat": "Business",
@@ -74,33 +110,6 @@
       "published": "2026-12-25T21:15:05.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "published": "2026-12-25T19:26:38.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-      "published": "2026-12-25T16:09:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "China warns of global economic chaos over US chip law",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "published": "2026-12-25T14:01:20.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -117,6 +126,15 @@
       "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
       "summary": "This holiday season, give the gift of repairability.",
       "published": "2026-12-25T11:00:28.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "published": "2026-12-25T00:22:28.000Z"
     },
     {
       "cat": "Tech",
@@ -270,24 +288,6 @@
       "link": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
       "summary": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
       "published": "2026-12-22T11:00:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-      "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-      "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools…",
-      "published": "2026-12-22T05:00:56.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music…",
-      "published": "2026-12-21T16:37:32.000Z"
     },
     {
       "cat": "Science",
