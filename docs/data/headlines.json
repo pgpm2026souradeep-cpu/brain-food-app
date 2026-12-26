@@ -1,6 +1,60 @@
 {
-  "fetchedAt": "2026-12-26T00:23:43.184Z",
+  "fetchedAt": "2026-12-26T06:23:44.404Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "published": "2026-12-26T04:59:12.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Goodbye, Indie Hacking",
+      "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "summary": "",
+      "published": "2026-12-26T04:40:48.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "link": "https://github.com/rysana-os/ftlc",
+      "summary": "",
+      "published": "2026-12-26T02:35:56.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "link": "https://mindstalk.net/vinge/vinge-sing.html",
+      "summary": "",
+      "published": "2026-12-26T02:23:44.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "summary": "",
+      "published": "2026-12-26T01:53:14.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "summary": "",
+      "published": "2026-12-26T00:39:14.000Z"
+    },
     {
       "cat": "Business",
       "hue": 80,
@@ -14,64 +68,10 @@
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "published": "2026-12-25T23:21:36.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "150 Years of the Telephone",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "summary": "",
-      "published": "2026-12-25T22:34:07.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "End of an Era",
-      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "summary": "",
-      "published": "2026-12-25T21:29:57.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "link": "https://github.com/ryanseys/zr",
-      "summary": "",
-      "published": "2026-12-25T21:17:37.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
       "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
       "published": "2026-12-25T21:15:05.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "link": "https://heartofthelake.art/",
-      "summary": "",
-      "published": "2026-12-25T20:44:57.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "link": "https://github.com/daedlock/hyperbox",
-      "summary": "",
-      "published": "2026-12-25T20:26:59.000Z"
     },
     {
       "cat": "World",
