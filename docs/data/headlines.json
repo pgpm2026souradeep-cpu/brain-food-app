@@ -1,6 +1,69 @@
 {
-  "fetchedAt": "2026-12-26T18:35:25.317Z",
+  "fetchedAt": "2026-12-26T22:34:32.300Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Reflections on Gandhi (1949)",
+      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+      "summary": "",
+      "published": "2026-12-26T21:38:21.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "published": "2026-12-26T21:38:10.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "summary": "",
+      "published": "2026-12-26T21:18:28.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Embrace the suck",
+      "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
+      "summary": "",
+      "published": "2026-12-26T21:16:53.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "link": "https://github.com/RavenscarAI/WholeChip",
+      "summary": "",
+      "published": "2026-12-26T21:03:07.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "link": "https://ukpirateradio.co.uk/",
+      "summary": "",
+      "published": "2026-12-26T20:44:20.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "published": "2026-12-26T19:03:59.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -14,73 +77,10 @@
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
-      "published": "2026-12-26T18:18:43.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "summary": "",
-      "published": "2026-12-26T17:35:31.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-      "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-      "summary": "",
-      "published": "2026-12-26T17:32:50.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Why doesn't the compiler do that?",
-      "link": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
-      "summary": "",
-      "published": "2026-12-26T17:00:32.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "My blog does not have DNSSEC any more",
-      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "summary": "",
-      "published": "2026-12-26T16:48:44.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "published": "2026-12-26T16:48:08.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "link": "https://news.ycombinator.com/item?id=51063238",
-      "summary": "",
-      "published": "2026-12-26T16:42:17.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "published": "2026-12-26T16:14:23.000Z"
     },
     {
       "cat": "World",
