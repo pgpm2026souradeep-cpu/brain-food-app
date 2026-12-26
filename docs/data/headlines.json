@@ -1,59 +1,86 @@
 {
-  "fetchedAt": "2026-12-25T20:27:13.384Z",
+  "fetchedAt": "2026-12-26T00:23:43.184Z",
   "items": [
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "I Built a Ruby Compiler",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "summary": "",
-      "published": "2026-12-25T20:05:39.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "summary": "",
-      "published": "2026-12-25T19:58:31.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Jev 1.16 Released",
-      "link": "https://typesafe.ai/blog/jev-1-16",
-      "summary": "",
-      "published": "2026-12-25T19:15:02.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Challenging projects every programmer should try (2019)",
-      "link": "https://austinhenley.com/blog/challengingprojects.html",
-      "summary": "",
-      "published": "2026-12-25T18:26:27.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "LiveWhere: What is it like to live there?",
-      "link": "https://livewhere.ilias.in/",
-      "summary": "",
-      "published": "2026-12-25T18:06:58.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+      "summary": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+      "published": "2026-12-26T00:01:13.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "published": "2026-12-25T23:21:36.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "summary": "",
+      "published": "2026-12-25T22:34:07.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "End of an Era",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "summary": "",
+      "published": "2026-12-25T21:29:57.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "link": "https://github.com/ryanseys/zr",
+      "summary": "",
+      "published": "2026-12-25T21:17:37.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-      "published": "2026-12-25T17:30:13.000Z"
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "published": "2026-12-25T21:15:05.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "link": "https://heartofthelake.art/",
+      "summary": "",
+      "published": "2026-12-25T20:44:57.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "summary": "",
+      "published": "2026-12-25T20:26:59.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "published": "2026-12-25T19:26:38.000Z"
     },
     {
       "cat": "World",
@@ -74,15 +101,6 @@
       "published": "2026-12-25T14:01:20.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-      "published": "2026-12-25T13:03:48.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -99,16 +117,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
       "summary": "This holiday season, give the gift of repairability.",
       "published": "2026-12-25T11:00:28.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "summary": "Context:* Frontline residents and",
-      "published": "2026-12-24T20:56:02.000Z",
-      "aiSummary": true
     },
     {
       "cat": "Tech",
@@ -235,15 +243,6 @@
       "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
       "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
       "published": "2026-12-23T11:01:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-      "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
-      "published": "2026-12-23T09:40:59.000Z"
     },
     {
       "cat": "World",

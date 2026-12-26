@@ -1,56 +1,8 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
-      "id": "fb_0_rh4h4f",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read one current public-health brief.",
-      "source": {
-        "n": "NIH News",
-        "u": "https://www.nih.gov/news-events"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_1_rqd004",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “Why Does Nature Rhyme?”",
-      "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_2_4b6g1y",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
-      "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_3_hwld3j",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “In Memoriam: Our top 12 Clint Eastwood films”",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_4_1vbn93x",
+      "id": "fb_0_1vbn93x",
       "cat": "AI",
       "hue": 265,
       "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
@@ -61,18 +13,64 @@
       "isLive": false
     },
     {
-      "id": "live_5_1m28kbz",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “During Prohibition, the U.S. Government Laced Industrial Alcohol With Toxic Chemicals. Around 10,000 Americans Died From Drinking the Poisoned Booze”",
-      "summary": "The denaturing process was designed to discourage bootleggers from selling alcohol that wasn't meant for human consumption. But many illicit manufacturers simply passed the tainted liquid off as drinkable liquor",
+      "id": "fb_1_4b6g1y",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_2_wzwh8q",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “US storms leave thousands without power and travel disrupted on Christmas Day”",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
       "aiSummary": false,
       "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/during-prohibition-the-us-government-laced-industrial-alcohol-with-toxic-chemicals-around-10000-americans-died-from-drinking-the-poisoned-booze-180989991/"
+        "n": "BBC World",
+        "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
       },
       "isLive": true
+    },
+    {
+      "id": "fb_3_1dk0ror",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read one feature on a current storyline in a sport you actually follow.",
+      "source": {
+        "n": "ESPN",
+        "u": "https://www.espn.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_4_f6p3uo",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows”",
+      "summary": "",
+      "aiSummary": false,
+      "source": {
+        "n": "Hacker News",
+        "u": "https://github.com/daedlock/hyperbox"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_5_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-25T00:30:49.947Z"
+  "fetchedAt": "2026-12-26T00:23:43.184Z"
 }
