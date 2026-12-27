@@ -1,50 +1,77 @@
 {
-  "fetchedAt": "2026-12-27T09:08:20.947Z",
+  "fetchedAt": "2026-12-27T16:26:32.096Z",
   "items": [
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "published": "2026-12-27T08:33:11.000Z"
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "summary": "",
+      "published": "2026-12-27T15:05:27.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "published": "2026-12-27T15:01:07.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Rust's LLM policy doesn't work",
+      "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "summary": "",
+      "published": "2026-12-27T14:29:52.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/",
+      "summary": "",
+      "published": "2026-12-27T13:45:12.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "published": "2026-12-27T07:45:52.000Z"
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "published": "2026-12-27T13:34:38.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "summary": "",
+      "published": "2026-12-27T13:29:24.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "published": "2026-12-27T06:48:17.000Z"
+      "published": "2026-12-27T12:53:59.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "published": "2026-12-26T16:48:08.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "published": "2026-12-26T13:05:14.000Z"
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "published": "2026-12-27T12:01:12.000Z"
     },
     {
       "cat": "World",
@@ -53,7 +80,25 @@
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
       "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
       "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states…",
-      "published": "2026-12-26T12:00:22.000Z"
+      "published": "2026-12-27T11:27:19.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "published": "2026-12-27T09:13:58.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "published": "2026-12-27T08:33:11.000Z"
     },
     {
       "cat": "World",
@@ -317,5 +362,5 @@
       "published": "2026-12-14T14:50:19.000Z"
     }
   ],
-  "failed": 1
+  "failed": 0
 }
