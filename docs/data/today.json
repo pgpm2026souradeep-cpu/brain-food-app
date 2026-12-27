@@ -1,43 +1,54 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
-      "id": "fb_0_1vbn93x",
+      "id": "fb_0_zgdio6",
       "cat": "AI",
       "hue": 265,
-      "text": "Pick one AI concept (transformers, reinforcement learning, diffusion models) and read its overview.",
+      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
       "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
+        "n": "The Batch",
+        "u": "https://www.deeplearning.ai/the-batch/"
       },
       "isLive": false
     },
     {
-      "id": "fb_1_4b6g1y",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "id": "fb_1_1pesh10",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
       "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
       },
       "isLive": false
     },
     {
-      "id": "live_2_wzwh8q",
+      "id": "live_2_1aq2j2k",
       "cat": "World",
       "hue": 190,
-      "text": "Read: “US storms leave thousands without power and travel disrupted on Christmas Day”",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "text": "Read: “Finland accuses Russia of new airspace violation, days after shooting down suspected missile”",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "aiSummary": false,
       "source": {
         "n": "BBC World",
-        "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+        "u": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
       },
       "isLive": true
     },
     {
-      "id": "fb_3_1dk0ror",
+      "id": "fb_3_rh4h4f",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read one current public-health brief.",
+      "source": {
+        "n": "NIH News",
+        "u": "https://www.nih.gov/news-events"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_4_1dk0ror",
       "cat": "Sports",
       "hue": 220,
       "text": "Read one feature on a current storyline in a sport you actually follow.",
@@ -48,29 +59,18 @@
       "isLive": false
     },
     {
-      "id": "live_4_f6p3uo",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows”",
-      "summary": "",
+      "id": "live_5_1gqswud",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?”",
+      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on…",
       "aiSummary": false,
       "source": {
-        "n": "Hacker News",
-        "u": "https://github.com/daedlock/hyperbox"
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
       },
       "isLive": true
-    },
-    {
-      "id": "fb_5_1aqqjjn",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-26T00:23:43.184Z"
+  "fetchedAt": "2026-12-27T02:10:19.702Z"
 }
