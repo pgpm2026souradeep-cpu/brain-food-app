@@ -1,6 +1,15 @@
 {
-  "fetchedAt": "2026-12-27T02:10:19.702Z",
+  "fetchedAt": "2026-12-27T09:08:20.947Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "published": "2026-12-27T08:33:11.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -8,71 +17,16 @@
       "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
       "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "published": "2026-12-27T00:40:13.000Z"
+      "published": "2026-12-27T07:45:52.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "published": "2026-12-27T00:38:41.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
-      "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-      "summary": "",
-      "published": "2026-12-27T00:26:40.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "US bill would require identity checks to download certain AI models",
-      "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "summary": "",
-      "published": "2026-12-26T23:38:35.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The Art of the Holzhausen",
-      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "summary": "Heating with a woodstove",
-      "published": "2026-12-26T23:19:56.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "State of Obsidian 2026",
-      "link": "https://obsidian.md/2026/",
-      "summary": "",
-      "published": "2026-12-26T21:54:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Reflections on Gandhi (1949)",
-      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-      "summary": "",
-      "published": "2026-12-26T21:38:21.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "published": "2026-12-26T19:03:59.000Z"
+      "published": "2026-12-27T06:48:17.000Z"
     },
     {
       "cat": "World",
@@ -363,5 +317,5 @@
       "published": "2026-12-14T14:50:19.000Z"
     }
   ],
-  "failed": 0
+  "failed": 1
 }
