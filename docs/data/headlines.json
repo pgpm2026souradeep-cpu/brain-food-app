@@ -1,6 +1,78 @@
 {
-  "fetchedAt": "2026-12-28T07:15:12.966Z",
+  "fetchedAt": "2026-12-28T18:00:15.305Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Why zombie-ant corpses linger longer",
+      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "published": "2026-12-28T17:05:07.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "published": "2026-12-28T15:13:05.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "published": "2026-12-28T14:00:34.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "published": "2026-12-28T13:00:38.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and…",
+      "published": "2026-12-28T13:00:20.000Z"
+    },
+    {
+      "cat": "History",
+      "hue": 30,
+      "source": "Smithsonian",
+      "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
+      "link": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
+      "summary": "The magazine's most-read articles of the year included a feature about a French couple's failed plot to steal Cambodian antiquities, a book excerpt that reveals new truths about a founding father and a profile of a…",
+      "published": "2026-12-28T12:45:00.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+      "published": "2026-12-28T12:00:05.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "published": "2026-12-28T10:58:53.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -8,7 +80,7 @@
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "published": "2026-12-28T07:07:03.000Z"
+      "published": "2026-12-28T08:29:23.000Z"
     },
     {
       "cat": "World",
@@ -20,42 +92,6 @@
       "published": "2026-12-28T05:00:10.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Do we need a cloud for small software?",
-      "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
-      "summary": "",
-      "published": "2026-12-28T04:52:40.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "FM Radio Cartridge for Game Boy",
-      "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "summary": "",
-      "published": "2026-12-28T04:39:26.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Time for Anthropic to Build the Tower",
-      "link": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
-      "summary": "",
-      "published": "2026-12-28T03:57:44.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "link": "https://it.arizona.edu/incident",
-      "summary": "",
-      "published": "2026-12-28T03:45:35.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
@@ -65,15 +101,6 @@
       "published": "2026-12-28T03:37:58.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Show HN: Multiplayer ADE for Teams Alignment",
-      "link": "https://chord.xerus.ai",
-      "summary": "",
-      "published": "2026-12-28T03:23:34.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
@@ -81,15 +108,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "published": "2026-12-28T03:10:33.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "published": "2026-12-28T01:13:42.000Z"
     },
     {
       "cat": "World",
@@ -146,51 +164,6 @@
       "published": "2026-12-25T12:00:00.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "summary": "This holiday season, give the gift of repairability.",
-      "published": "2026-12-25T11:00:28.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "published": "2026-12-24T18:44:38.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "published": "2026-12-24T15:00:23.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "published": "2026-12-24T13:00:41.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "published": "2026-12-24T12:00:10.000Z"
-    },
-    {
       "cat": "Curiosity",
       "hue": 280,
       "source": "Aeon",
@@ -234,15 +207,6 @@
       "link": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
       "summary": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
       "published": "2026-12-23T22:08:51.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali…",
-      "published": "2026-12-23T20:55:41.000Z"
     },
     {
       "cat": "Science",
@@ -344,15 +308,6 @@
       "published": "2026-12-16T14:55:43.000Z"
     },
     {
-      "cat": "History",
-      "hue": 30,
-      "source": "Smithsonian",
-      "title": "During Prohibition, the U.S. Government Laced Industrial Alcohol With Toxic Chemicals. Around 10,000 Americans Died From Drinking the Poisoned Booze",
-      "link": "https://www.smithsonianmag.com/history/during-prohibition-the-us-government-laced-industrial-alcohol-with-toxic-chemicals-around-10000-americans-died-from-drinking-the-poisoned-booze-180989991/",
-      "summary": "The denaturing process was designed to discourage bootleggers from selling alcohol that wasn't meant for human consumption. But many illicit manufacturers simply passed the tainted liquid off as drinkable liquor",
-      "published": "2026-12-15T12:45:00.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -362,5 +317,5 @@
       "published": "2026-12-14T14:50:19.000Z"
     }
   ],
-  "failed": 0
+  "failed": 1
 }
