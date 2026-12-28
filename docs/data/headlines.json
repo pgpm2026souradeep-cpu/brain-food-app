@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T04:57:12.106Z",
+  "fetchedAt": "2026-12-28T07:15:12.966Z",
   "items": [
     {
       "cat": "World",
@@ -7,17 +7,44 @@
       "source": "BBC World",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "published": "2026-12-28T04:52:41.000Z"
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "published": "2026-12-28T07:07:03.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+      "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+      "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered…",
+      "published": "2026-12-28T05:00:10.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
-      "link": "https://xxcancel.com/mgrczyk/status/2136614860826067238",
+      "title": "Do we need a cloud for small software?",
+      "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
       "summary": "",
-      "published": "2026-12-28T03:56:36.000Z"
+      "published": "2026-12-28T04:52:40.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "FM Radio Cartridge for Game Boy",
+      "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "summary": "",
+      "published": "2026-12-28T04:39:26.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Time for Anthropic to Build the Tower",
+      "link": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "summary": "",
+      "published": "2026-12-28T03:57:44.000Z"
     },
     {
       "cat": "Tech",
@@ -54,24 +81,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "published": "2026-12-28T03:10:33.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Writing Leads to Thinking (and Not the Other Way Around)",
-      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "summary": "",
-      "published": "2026-12-28T02:59:06.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "My Little Software Factory",
-      "link": "https://obryant.dev/p/little-software-factory/",
-      "summary": "",
-      "published": "2026-12-28T02:42:00.000Z"
     },
     {
       "cat": "World",
@@ -270,15 +279,6 @@
       "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
       "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
       "published": "2026-12-23T11:01:00.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be…",
-      "published": "2026-12-23T06:00:25.000Z"
     },
     {
       "cat": "Curiosity",
