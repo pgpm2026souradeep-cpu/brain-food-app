@@ -1,32 +1,41 @@
 {
-  "fetchedAt": "2026-12-27T20:51:41.836Z",
+  "fetchedAt": "2026-12-28T00:29:03.547Z",
   "items": [
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "published": "2026-12-27T22:37:54.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "link": "https://hackerdude.tech/vault/Anubis/",
+      "summary": "",
+      "published": "2026-12-27T21:31:43.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "summary": "",
+      "published": "2026-12-27T21:24:28.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Serbia's student-led movement declares victory in presidential election",
       "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
-      "published": "2026-12-27T20:01:39.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "You Had No Taste Before AI",
-      "link": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
-      "summary": "",
-      "published": "2026-12-27T19:57:12.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The anime girl blocking bots from websites",
-      "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-      "summary": "",
-      "published": "2026-12-27T19:34:00.000Z"
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "published": "2026-12-27T21:08:48.000Z"
     },
     {
       "cat": "Tech",
@@ -45,15 +54,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "summary": "",
       "published": "2026-12-27T18:46:34.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "published": "2026-12-27T18:18:37.000Z"
     },
     {
       "cat": "World",

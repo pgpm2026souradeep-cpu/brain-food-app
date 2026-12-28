@@ -1,54 +1,21 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
-      "id": "fb_0_zgdio6",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one issue of The Batch — AI news explained in plain language, fully free.",
-      "source": {
-        "n": "The Batch",
-        "u": "https://www.deeplearning.ai/the-batch/"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_1_1pesh10",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Read one National Geographic feature on a place or natural phenomenon.",
-      "source": {
-        "n": "Nat Geo",
-        "u": "https://www.nationalgeographic.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_2_1aq2j2k",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “Finland accuses Russia of new airspace violation, days after shooting down suspected missile”",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "id": "live_0_qxsjye",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “New stool test detects 90% of colorectal cancer cases”",
+      "summary": "",
       "aiSummary": false,
       "source": {
-        "n": "BBC World",
-        "u": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+        "n": "Hacker News",
+        "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
       },
       "isLive": true
     },
     {
-      "id": "fb_3_rh4h4f",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read one current public-health brief.",
-      "source": {
-        "n": "NIH News",
-        "u": "https://www.nih.gov/news-events"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_4_1dk0ror",
+      "id": "fb_1_1dk0ror",
       "cat": "Sports",
       "hue": 220,
       "text": "Read one feature on a current storyline in a sport you actually follow.",
@@ -59,7 +26,31 @@
       "isLive": false
     },
     {
-      "id": "live_5_1gqswud",
+      "id": "live_2_sui7xb",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Gatorville”",
+      "summary": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_3_1ny0hiq",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Read one Ars Technica piece tagged AI.",
+      "source": {
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/ai/"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_4_1gqswud",
       "cat": "Science",
       "hue": 160,
       "text": "Read: “These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?”",
@@ -70,7 +61,18 @@
         "u": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
       },
       "isLive": true
+    },
+    {
+      "id": "fb_5_4b6g1y",
+      "cat": "Movies",
+      "hue": 5,
+      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "source": {
+        "n": "RogerEbert.com",
+        "u": "https://www.rogerebert.com"
+      },
+      "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-27T02:10:19.702Z"
+  "fetchedAt": "2026-12-28T00:29:03.547Z"
 }
