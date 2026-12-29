@@ -1,33 +1,77 @@
 {
-  "fetchedAt": "2026-12-29T01:41:28.757Z",
+  "fetchedAt": "2026-12-29T08:59:33.812Z",
   "items": [
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-      "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-      "summary": "European creators have launched an open-source",
-      "published": "2026-12-29T01:12:08.000Z",
-      "aiSummary": true
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "published": "2026-12-29T07:58:59.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Springer Nature websites offline for days after cyberattack",
-      "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "title": "Building a joyful and extensive font-testing machine",
+      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
       "summary": "",
-      "published": "2026-12-29T01:05:50.000Z"
+      "published": "2026-12-29T07:39:35.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Inference Cooperative",
-      "link": "https://inference.coop/",
+      "title": "rm -rf /usr (2011)",
+      "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
       "summary": "",
-      "published": "2026-12-29T00:18:46.000Z"
+      "published": "2026-12-29T05:28:12.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "link": "https://github.com/JacksonDam/32Silicon",
+      "summary": "",
+      "published": "2026-12-29T05:21:30.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "published": "2026-12-29T05:11:42.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "summary": "",
+      "published": "2026-12-29T04:13:21.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Gratitude in the Time of Private Equity",
+      "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "summary": "",
+      "published": "2026-12-29T03:48:08.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "published": "2026-12-29T01:41:10.000Z"
     },
     {
       "cat": "World",
@@ -41,29 +85,20 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Progress in the slow removal of high memory",
-      "link": "https://lwn.net/Articles/1111617/",
-      "summary": "",
-      "published": "2026-12-28T23:09:32.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-      "link": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
-      "summary": "",
-      "published": "2026-12-28T22:25:55.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "Trump's attempts to prop up coal aren't working",
       "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
       "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
       "published": "2026-12-28T21:06:04.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "published": "2026-12-28T20:03:17.000Z"
     },
     {
       "cat": "Tech",
@@ -122,47 +157,11 @@
     {
       "cat": "World",
       "hue": 190,
-      "source": "BBC World",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "published": "2026-12-28T08:29:23.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
       "source": "The Guardian",
       "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
       "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
       "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered…",
       "published": "2026-12-28T05:00:10.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "published": "2026-12-28T03:37:58.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "published": "2026-12-28T03:10:33.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "published": "2026-12-27T23:05:52.000Z"
     },
     {
       "cat": "World",
