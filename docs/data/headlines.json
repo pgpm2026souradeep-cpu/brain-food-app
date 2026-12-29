@@ -1,6 +1,79 @@
 {
-  "fetchedAt": "2026-12-28T18:00:15.305Z",
+  "fetchedAt": "2026-12-29T01:41:28.757Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+      "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+      "summary": "European creators have launched an open-source",
+      "published": "2026-12-29T01:12:08.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "summary": "",
+      "published": "2026-12-29T01:05:50.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Inference Cooperative",
+      "link": "https://inference.coop/",
+      "summary": "",
+      "published": "2026-12-29T00:18:46.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "published": "2026-12-29T00:02:30.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Progress in the slow removal of high memory",
+      "link": "https://lwn.net/Articles/1111617/",
+      "summary": "",
+      "published": "2026-12-28T23:09:32.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
+      "link": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+      "summary": "",
+      "published": "2026-12-28T22:25:55.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "published": "2026-12-28T21:06:04.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Scientists turned fish cells into lasers",
+      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "published": "2026-12-28T19:35:02.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
@@ -29,15 +102,6 @@
       "published": "2026-12-28T14:00:34.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "2026 was the year that AI changed security forever",
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "published": "2026-12-28T13:00:38.000Z"
-    },
-    {
       "cat": "World",
       "hue": 190,
       "source": "The Guardian",
@@ -54,24 +118,6 @@
       "link": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
       "summary": "The magazine's most-read articles of the year included a feature about a French couple's failed plot to steal Cambodian antiquities, a book excerpt that reveals new truths about a founding father and a profile of a…",
       "published": "2026-12-28T12:45:00.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-      "published": "2026-12-28T12:00:05.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "published": "2026-12-28T10:58:53.000Z"
     },
     {
       "cat": "World",
@@ -317,5 +363,5 @@
       "published": "2026-12-14T14:50:19.000Z"
     }
   ],
-  "failed": 1
+  "failed": 0
 }

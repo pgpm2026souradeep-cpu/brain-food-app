@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
-      "id": "live_0_qxsjye",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “New stool test detects 90% of colorectal cancer cases”",
-      "summary": "",
+      "id": "live_0_1djl22g",
+      "cat": "World",
+      "hue": 190,
+      "text": "Read: “At least 21 die in Cameroon stadium crush before show by French rapper Tiakola”",
+      "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the…",
       "aiSummary": false,
       "source": {
-        "n": "Hacker News",
-        "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+        "n": "The Guardian",
+        "u": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
       },
       "isLive": true
     },
     {
-      "id": "fb_1_1dk0ror",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read one feature on a current storyline in a sport you actually follow.",
+      "id": "fb_1_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
       "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
       },
       "isLive": false
     },
     {
-      "id": "live_2_sui7xb",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Gatorville”",
-      "summary": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_3_1ny0hiq",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one Ars Technica piece tagged AI.",
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/ai/"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_4_1gqswud",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?”",
-      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on…",
-      "aiSummary": false,
-      "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_5_4b6g1y",
+      "id": "fb_2_11fzkfo",
       "cat": "Movies",
       "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "text": "Learn one director's signature style and why critics keep talking about it.",
       "source": {
         "n": "RogerEbert.com",
         "u": "https://www.rogerebert.com"
       },
       "isLive": false
+    },
+    {
+      "id": "live_3_p1cw88",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling”",
+      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis…",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_5_1gvk0pl",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Springer Nature websites offline for days after cyberattack”",
+      "summary": "",
+      "aiSummary": false,
+      "source": {
+        "n": "Hacker News",
+        "u": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+      },
+      "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-28T00:29:03.547Z"
+  "fetchedAt": "2026-12-29T01:41:28.757Z"
 }
