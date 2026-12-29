@@ -1,50 +1,104 @@
 {
-  "fetchedAt": "2026-12-29T17:01:48.800Z",
+  "fetchedAt": "2026-12-29T22:46:44.834Z",
   "items": [
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Building language models from scratch [video]",
-      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "summary": "",
-      "published": "2026-12-29T16:30:26.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Why are there so many Yemeni coffeeshops popping up?",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
+      "summary": "Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
+      "published": "2026-12-29T21:44:59.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "published": "2026-12-29T21:34:32.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "link": "https://github.com/simeronAI/marlin",
+      "title": "String operations are evil, pick a better data structure instead",
+      "link": "https://boppreh.com/strings",
       "summary": "",
-      "published": "2026-12-29T15:45:09.000Z"
+      "published": "2026-12-29T21:29:12.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-      "link": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "title": "Simulation of Gravitation",
+      "link": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
       "summary": "",
-      "published": "2026-12-29T15:20:13.000Z"
+      "published": "2026-12-29T21:01:40.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
       "summary": "",
-      "published": "2026-12-29T15:18:47.000Z"
+      "published": "2026-12-29T20:50:58.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "published": "2026-12-29T20:41:40.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "published": "2026-12-29T20:40:58.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "link": "https://kantiai.com/",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
       "summary": "",
-      "published": "2026-12-29T14:34:56.000Z"
+      "published": "2026-12-29T20:17:47.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "How Postgres Gets Developed",
+      "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "summary": "",
+      "published": "2026-12-29T20:16:18.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "published": "2026-12-29T18:10:01.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "published": "2026-12-29T17:54:00.000Z"
     },
     {
       "cat": "World",
@@ -54,15 +108,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
       "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
       "published": "2026-12-29T14:27:41.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US strike on Havana in maps and images",
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-      "published": "2026-12-29T13:34:52.000Z"
     },
     {
       "cat": "Tech",
@@ -92,15 +137,6 @@
       "published": "2026-12-29T12:00:15.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "published": "2026-12-29T11:19:52.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -128,15 +164,6 @@
       "published": "2026-12-29T01:41:10.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "published": "2026-12-29T00:02:30.000Z"
-    },
-    {
       "cat": "Tech",
       "hue": 205,
       "source": "Ars Technica",
@@ -144,24 +171,6 @@
       "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
       "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
       "published": "2026-12-28T21:06:04.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Scientists turned fish cells into lasers",
-      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-      "published": "2026-12-28T19:35:02.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Why zombie-ant corpses linger longer",
-      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-      "published": "2026-12-28T17:05:07.000Z"
     },
     {
       "cat": "World",
@@ -252,15 +261,6 @@
       "link": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
       "summary": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard Read on Aeon",
       "published": "2026-12-24T11:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Diesel falls below $5 a gallon for the first time in months",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-      "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
-      "published": "2026-12-24T08:43:50.000Z"
     },
     {
       "cat": "Science",
