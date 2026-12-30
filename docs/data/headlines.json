@@ -1,23 +1,131 @@
 {
-  "fetchedAt": "2026-12-30T11:01:52.530Z",
+  "fetchedAt": "2026-12-30T18:37:49.723Z",
   "items": [
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "published": "2026-12-30T10:47:35.000Z"
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "We studied the passwords everyone picks. Here's what we'd pick instead",
+      "link": "https://totemkeys.com/password-patterns/",
+      "summary": "",
+      "published": "2026-12-30T18:16:55.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "title": "All Oru woodburning stove monitors recalled",
+      "link": "https://www.getoru.com/recall#refund",
       "summary": "",
-      "published": "2026-12-30T10:37:45.000Z"
+      "published": "2026-12-30T18:06:46.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "summary": "",
+      "published": "2026-12-30T17:52:33.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+      "link": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+      "summary": "",
+      "published": "2026-12-30T17:47:11.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "published": "2026-12-30T17:46:28.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "published": "2026-12-30T17:35:51.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
+      "link": "https://www.gq.com/story/artificial-movie-the-social-network",
+      "summary": "",
+      "published": "2026-12-30T17:35:24.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "AWS Machine Learning",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "published": "2026-12-30T16:32:47.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "AWS Machine Learning",
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+      "published": "2026-12-30T16:30:52.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "published": "2026-12-30T16:27:31.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "published": "2026-12-30T16:12:12.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "published": "2026-12-30T15:35:16.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "published": "2026-12-30T13:00:27.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "published": "2026-12-30T12:00:04.000Z"
     },
     {
       "cat": "Business",
@@ -29,69 +137,6 @@
       "published": "2026-12-30T10:00:00.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "published": "2026-12-30T08:25:19.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "link": "https://arxiv.org/abs/2612.42643",
-      "summary": "",
-      "published": "2026-12-30T07:55:12.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-      "published": "2026-12-30T07:34:28.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Beating Neural Nets with Code",
-      "link": "https://trinkle23897.github.io/beating-neural-nets/",
-      "summary": "",
-      "published": "2026-12-30T06:35:19.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Beating Super Mario Bros. In Under 1 Minute",
-      "link": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-      "summary": "",
-      "published": "2026-12-30T05:06:33.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "summary": "",
-      "published": "2026-12-30T04:39:27.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "The end of the world? Why some experts are worried - and others aren't",
-      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-      "published": "2026-12-30T01:03:49.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -99,15 +144,6 @@
       "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
       "summary": "Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
       "published": "2026-12-29T21:44:59.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "published": "2026-12-29T21:34:32.000Z"
     },
     {
       "cat": "Tech",
@@ -182,15 +218,6 @@
       "published": "2026-12-29T12:45:00.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "published": "2026-12-29T12:00:15.000Z"
-    },
-    {
       "cat": "Business",
       "hue": 80,
       "source": "NPR Business",
@@ -209,15 +236,6 @@
       "published": "2026-12-29T10:00:00.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Trump's attempts to prop up coal aren't working",
-      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-      "published": "2026-12-28T21:06:04.000Z"
-    },
-    {
       "cat": "AI",
       "hue": 265,
       "source": "AWS Machine Learning",
@@ -225,24 +243,6 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
       "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
       "published": "2026-12-28T18:05:17.000Z"
-    },
-    {
-      "cat": "AI",
-      "hue": 265,
-      "source": "AWS Machine Learning",
-      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
-      "published": "2026-12-28T17:08:11.000Z"
-    },
-    {
-      "cat": "AI",
-      "hue": 265,
-      "source": "AWS Machine Learning",
-      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
-      "published": "2026-12-28T16:30:45.000Z"
     },
     {
       "cat": "AI",
