@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T04:30:06.958Z",
+  "fetchedAt": "2026-12-30T04:24:50.813Z",
   "items": [
     {
       "cat": "World",
@@ -9,6 +9,24 @@
       "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "published": "2026-12-30T03:43:45.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "summary": "",
+      "published": "2026-12-30T02:47:06.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "link": "https://github.com/Kaiyao-Ge/vg-api",
+      "summary": "",
+      "published": "2026-12-30T02:00:08.000Z"
     },
     {
       "cat": "World",
@@ -29,6 +47,15 @@
       "published": "2026-12-30T01:21:28.000Z"
     },
     {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "ChatGPT is not your friend",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "summary": "",
+      "published": "2026-12-30T01:09:28.000Z"
+    },
+    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
@@ -36,6 +63,24 @@
       "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
       "published": "2026-12-30T00:47:02.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "",
+      "published": "2026-12-29T23:33:38.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Why is everyone making the same game?",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "summary": "",
+      "published": "2026-12-29T22:09:08.000Z"
     },
     {
       "cat": "Business",
@@ -79,7 +124,7 @@
       "source": "AWS Machine Learning",
       "title": "Reuse Layer: What compounds when AI engineers leave the room",
       "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-      "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+      "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and…",
       "published": "2026-12-29T16:52:04.000Z"
     },
     {
@@ -88,7 +133,7 @@
       "source": "AWS Machine Learning",
       "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
       "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models…",
       "published": "2026-12-29T16:50:05.000Z"
     },
     {
@@ -169,7 +214,7 @@
       "source": "AWS Machine Learning",
       "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
       "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed,…",
       "published": "2026-12-28T18:05:17.000Z"
     },
     {
@@ -178,7 +223,7 @@
       "source": "AWS Machine Learning",
       "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state…",
       "published": "2026-12-28T17:08:11.000Z"
     },
     {
@@ -187,7 +232,7 @@
       "source": "AWS Machine Learning",
       "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
       "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build…",
       "published": "2026-12-28T16:30:45.000Z"
     },
     {
@@ -205,7 +250,7 @@
       "source": "The Guardian",
       "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
       "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
-      "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between…",
+      "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and…",
       "published": "2026-12-28T13:00:20.000Z"
     },
     {
@@ -214,7 +259,7 @@
       "source": "Smithsonian",
       "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
       "link": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
-      "summary": "The magazine's most-read articles of the year included a feature about a French couple's failed plot to steal Cambodian antiquities, a book excerpt that reveals new truths about a founding father and a profile of a teenage inventor",
+      "summary": "The magazine's most-read articles of the year included a feature about a French couple's failed plot to steal Cambodian antiquities, a book excerpt that reveals new truths about a founding father and a profile of a…",
       "published": "2026-12-28T12:45:00.000Z"
     },
     {
@@ -223,7 +268,7 @@
       "source": "The Guardian",
       "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
       "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-      "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors.…",
+      "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered…",
       "published": "2026-12-28T05:00:10.000Z"
     },
     {
@@ -232,7 +277,7 @@
       "source": "The Guardian",
       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
       "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-      "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on…",
+      "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the…",
       "published": "2026-12-27T16:48:23.000Z"
     },
     {
@@ -241,7 +286,7 @@
       "source": "The Guardian",
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
       "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was…",
+      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states…",
       "published": "2026-12-27T11:27:19.000Z"
     },
     {
@@ -250,7 +295,7 @@
       "source": "The Guardian",
       "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
       "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and…",
+      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the…",
       "published": "2026-12-26T07:15:27.000Z"
     },
     {
@@ -295,7 +340,7 @@
       "source": "Quanta Magazine",
       "title": "The Year Mathematics Changed Forever",
       "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
-      "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+      "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta…",
       "published": "2026-12-23T15:18:59.000Z"
     },
     {
@@ -340,7 +385,7 @@
       "source": "Quanta Magazine",
       "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
       "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
+      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis…",
       "published": "2026-12-21T16:25:56.000Z"
     },
     {
@@ -394,7 +439,7 @@
       "source": "Quanta Magazine",
       "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
       "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
+      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on…",
       "published": "2026-12-16T14:55:43.000Z"
     },
     {
@@ -403,9 +448,9 @@
       "source": "Quanta Magazine",
       "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
       "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
+      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert…",
       "published": "2026-12-14T14:50:19.000Z"
     }
   ],
-  "failed": 1
+  "failed": 0
 }
