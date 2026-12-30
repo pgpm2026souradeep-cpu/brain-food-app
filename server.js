@@ -5,6 +5,25 @@ const fs = require("fs");
 const content = require("./lib/content");
 const { enrichWithAiSummaries } = require("./lib/gemini-summarize");
 
+// loads a local, gitignored .env file (KEY=value per line) if present, without
+// pulling in a dependency — lets you set GEMINI_API_KEY for the local app
+// without ever typing it into chat or committing it
+function loadDotEnv() {
+  try {
+    const raw = fs.readFileSync(path.join(__dirname, ".env"), "utf8");
+    raw.split("\n").forEach((line) => {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith("#")) return;
+      const eq = trimmed.indexOf("=");
+      if (eq === -1) return;
+      const key = trimmed.slice(0, eq).trim();
+      const value = trimmed.slice(eq + 1).trim();
+      if (key && !(key in process.env)) process.env[key] = value;
+    });
+  } catch (e) { /* no .env file — fine, everything stays optional */ }
+}
+loadDotEnv();
+
 const app = express();
 const PORT = process.env.PORT || 3077;
 const DATA_FILE = path.join(__dirname, "data", "state.json");
