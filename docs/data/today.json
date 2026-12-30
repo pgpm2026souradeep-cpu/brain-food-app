@@ -1,56 +1,34 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "id": "live_0_1djl22g",
-      "cat": "World",
-      "hue": 190,
-      "text": "Read: “At least 21 die in Cameroon stadium crush before show by French rapper Tiakola”",
-      "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the…",
+      "id": "live_0_sui7xb",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Gatorville”",
+      "summary": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
       "aiSummary": false,
       "source": {
-        "n": "The Guardian",
-        "u": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
       },
       "isLive": true
     },
     {
-      "id": "fb_1_1aqqjjn",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_2_11fzkfo",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Learn one director's signature style and why critics keep talking about it.",
-      "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_3_p1cw88",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling”",
-      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis…",
+      "id": "live_1_1515z9r",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading”",
+      "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
       "aiSummary": false,
       "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
       },
       "isLive": true
     },
     {
-      "id": "fb_4_est6y2",
+      "id": "fb_2_est6y2",
       "cat": "Geography",
       "hue": 150,
       "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
@@ -61,18 +39,40 @@
       "isLive": false
     },
     {
-      "id": "live_5_1gvk0pl",
+      "id": "live_3_hd5tdc",
       "cat": "Tech",
       "hue": 205,
-      "text": "Read: “Springer Nature websites offline for days after cyberattack”",
-      "summary": "",
+      "text": "Read: “Eggs survive 13-meter drop thanks to sponge soaked in hydrogel”",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
       "aiSummary": false,
       "source": {
-        "n": "Hacker News",
-        "u": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
       },
       "isLive": true
+    },
+    {
+      "id": "fb_4_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_5_52cf02",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read about a legendary rivalry or record in sports history.",
+      "source": {
+        "n": "ESPN",
+        "u": "https://www.espn.com"
+      },
+      "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-29T01:41:28.757Z"
+  "fetchedAt": "2026-12-30T03:12:08.711Z"
 }
