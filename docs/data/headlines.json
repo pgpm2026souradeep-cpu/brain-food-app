@@ -1,14 +1,23 @@
 {
-  "fetchedAt": "2026-12-30T05:53:45.391Z",
+  "fetchedAt": "2026-12-30T07:54:44.217Z",
   "items": [
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
       "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-      "published": "2026-12-30T05:08:30.000Z"
+      "summary": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited.",
+      "published": "2026-12-30T07:34:28.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "summary": "",
+      "published": "2026-12-30T06:35:19.000Z"
     },
     {
       "cat": "World",
@@ -45,15 +54,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "published": "2026-12-30T03:43:45.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "summary": "",
-      "published": "2026-12-30T02:47:06.000Z"
     },
     {
       "cat": "World",
