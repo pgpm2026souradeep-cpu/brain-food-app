@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T04:21:42.434Z",
+  "fetchedAt": "2026-12-30T04:24:50.813Z",
   "items": [
     {
       "cat": "World",
@@ -9,6 +9,24 @@
       "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "published": "2026-12-30T03:43:45.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "summary": "",
+      "published": "2026-12-30T02:47:06.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "link": "https://github.com/Kaiyao-Ge/vg-api",
+      "summary": "",
+      "published": "2026-12-30T02:00:08.000Z"
     },
     {
       "cat": "World",
@@ -29,6 +47,15 @@
       "published": "2026-12-30T01:21:28.000Z"
     },
     {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "ChatGPT is not your friend",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "summary": "",
+      "published": "2026-12-30T01:09:28.000Z"
+    },
+    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
@@ -36,6 +63,24 @@
       "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
       "published": "2026-12-30T00:47:02.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "",
+      "published": "2026-12-29T23:33:38.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Why is everyone making the same game?",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "summary": "",
+      "published": "2026-12-29T22:09:08.000Z"
     },
     {
       "cat": "Business",
@@ -407,5 +452,5 @@
       "published": "2026-12-14T14:50:19.000Z"
     }
   ],
-  "failed": 1
+  "failed": 0
 }
