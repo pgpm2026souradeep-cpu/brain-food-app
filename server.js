@@ -54,22 +54,37 @@ function readJson(file) {
   try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { return null; }
 }
 
+let enrichmentInFlight = false;
+
+// AI summaries are slow by design (throttled, real network calls, retries) and can
+// take over a minute. Enrich in the background instead of making every page load
+// (and every /api/today poll) wait on it — the RSS-only data is published immediately
+// and upgraded with ✨ summaries once they're ready.
+function enrichInBackground(fetched) {
+  if (!GEMINI_API_KEY || enrichmentInFlight) return;
+  enrichmentInFlight = true;
+  const summaryCache = readJson(SUMMARY_CACHE_FILE) || {};
+  enrichWithAiSummaries(fetched.items, { apiKey: GEMINI_API_KEY, cache: summaryCache, maxNew: 5 })
+    .then(({ items, cache: nextCache, attempted, succeeded }) => {
+      // only apply if nothing fresher has already replaced this fetch
+      if (headlineCache.fetchedAt === fetched.fetchedAt) {
+        headlineCache = { ...fetched, items };
+        todayListCache = null;
+      }
+      fs.mkdirSync(path.dirname(SUMMARY_CACHE_FILE), { recursive: true });
+      fs.writeFileSync(SUMMARY_CACHE_FILE, JSON.stringify(nextCache, null, 2));
+      console.log(`[brain-food] AI summaries: ${succeeded}/${attempted} new, at ${fetched.fetchedAt}`);
+    })
+    .catch((e) => console.error("AI enrichment failed", e))
+    .finally(() => { enrichmentInFlight = false; });
+}
+
 async function refreshHeadlines() {
   const fetched = await content.fetchHeadlines(Parser);
-  const summaryCache = readJson(SUMMARY_CACHE_FILE) || {};
-  const { items, cache: nextCache, attempted, succeeded } = await enrichWithAiSummaries(fetched.items, {
-    apiKey: GEMINI_API_KEY,
-    cache: summaryCache,
-    maxNew: 5
-  });
-  fetched.items = items;
-  if (GEMINI_API_KEY) {
-    fs.mkdirSync(path.dirname(SUMMARY_CACHE_FILE), { recursive: true });
-    fs.writeFileSync(SUMMARY_CACHE_FILE, JSON.stringify(nextCache, null, 2));
-  }
   headlineCache = fetched;
   todayListCache = null; // invalidate so it's rebuilt with fresh headlines
-  console.log(`[brain-food] refreshed headlines: ${headlineCache.items.length} items, ${headlineCache.failed} feeds failed` + (GEMINI_API_KEY ? `, ${succeeded}/${attempted} new AI summaries` : "") + `, at ${headlineCache.fetchedAt}`);
+  console.log(`[brain-food] refreshed headlines: ${headlineCache.items.length} items, ${headlineCache.failed} feeds failed, at ${headlineCache.fetchedAt}`);
+  enrichInBackground(fetched);
 }
 refreshHeadlines().catch((e) => console.error("initial fetch failed", e));
 setInterval(() => refreshHeadlines().catch((e) => console.error("refresh failed", e)), 20 * 60 * 1000);
