@@ -1,77 +1,230 @@
 {
-  "fetchedAt": "2026-12-28T00:29:03.547Z",
+  "fetchedAt": "2026-12-30T04:21:42.434Z",
   "items": [
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "published": "2026-12-27T22:37:54.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Everything Wrong With Anubis('s default configuration)",
-      "link": "https://hackerdude.tech/vault/Anubis/",
-      "summary": "",
-      "published": "2026-12-27T21:31:43.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "summary": "",
-      "published": "2026-12-27T21:24:28.000Z"
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "published": "2026-12-30T03:43:45.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "published": "2026-12-27T21:08:48.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-      "summary": "",
-      "published": "2026-12-27T19:02:55.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "summary": "",
-      "published": "2026-12-27T18:46:34.000Z"
+      "title": "Cuba backlash puts distance between US and European allies",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "published": "2026-12-30T01:33:11.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "published": "2026-12-27T17:51:10.000Z"
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "published": "2026-12-30T01:21:28.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+      "published": "2026-12-30T00:47:02.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Why are there so many Yemeni coffeeshops popping up?",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
+      "summary": "Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
+      "published": "2026-12-29T21:44:59.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "published": "2026-12-29T21:34:32.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "Windows 3.1 source code leaked",
-      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-      "summary": "",
-      "published": "2026-12-27T16:58:30.000Z"
+      "source": "Ars Technica",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "published": "2026-12-29T20:41:40.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "published": "2026-12-29T18:10:01.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "AWS Machine Learning",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and…",
+      "published": "2026-12-29T16:52:04.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "AWS Machine Learning",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models…",
+      "published": "2026-12-29T16:50:05.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "Google AI Blog",
+      "title": "60 of our biggest announcements in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "published": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "Google AI Blog",
+      "title": "The latest AI news we announced in December 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "published": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "published": "2026-12-29T13:00:18.000Z"
+    },
+    {
+      "cat": "History",
+      "hue": 30,
+      "source": "Smithsonian",
+      "title": "How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry",
+      "link": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/",
+      "summary": "In December 1876, a luxury train fell into Ohio's Ashtabula River after the bridge it was crossing collapsed. The accident killed around 90 people, including the president-elect's cousin and a popular hymn composer",
+      "published": "2026-12-29T12:45:00.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "published": "2026-12-29T12:00:15.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+      "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+      "published": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+      "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+      "published": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "published": "2026-12-28T21:06:04.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "AWS Machine Learning",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed,…",
+      "published": "2026-12-28T18:05:17.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "AWS Machine Learning",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state…",
+      "published": "2026-12-28T17:08:11.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "AWS Machine Learning",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build…",
+      "published": "2026-12-28T16:30:45.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "Google AI Blog",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "published": "2026-12-28T16:00:00.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and…",
+      "published": "2026-12-28T13:00:20.000Z"
+    },
+    {
+      "cat": "History",
+      "hue": 30,
+      "source": "Smithsonian",
+      "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
+      "link": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
+      "summary": "The magazine's most-read articles of the year included a feature about a French couple's failed plot to steal Cambodian antiquities, a book excerpt that reveals new truths about a founding father and a profile of a…",
+      "published": "2026-12-28T12:45:00.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+      "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+      "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered…",
+      "published": "2026-12-28T05:00:10.000Z"
     },
     {
       "cat": "World",
@@ -85,29 +238,11 @@
     {
       "cat": "World",
       "hue": 190,
-      "source": "BBC World",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "published": "2026-12-27T13:34:38.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
       "source": "The Guardian",
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
       "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
       "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states…",
       "published": "2026-12-27T11:27:19.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "published": "2026-12-27T08:33:11.000Z"
     },
     {
       "cat": "World",
@@ -137,51 +272,6 @@
       "published": "2026-12-25T12:00:00.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "summary": "This holiday season, give the gift of repairability.",
-      "published": "2026-12-25T11:00:28.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "published": "2026-12-24T18:44:38.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "published": "2026-12-24T15:00:23.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "published": "2026-12-24T13:00:41.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "published": "2026-12-24T12:00:10.000Z"
-    },
-    {
       "cat": "Curiosity",
       "hue": 280,
       "source": "Aeon",
@@ -198,42 +288,6 @@
       "link": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
       "summary": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard Read on Aeon",
       "published": "2026-12-24T11:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Diesel falls below $5 a gallon for the first time in months",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-      "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
-      "published": "2026-12-24T08:43:50.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "U.S. and China agree to extend their trade truce for 6 months",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles…",
-      "published": "2026-12-24T06:33:05.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
-      "summary": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-      "published": "2026-12-23T22:08:51.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali…",
-      "published": "2026-12-23T20:55:41.000Z"
     },
     {
       "cat": "Science",
@@ -272,15 +326,6 @@
       "published": "2026-12-23T11:01:00.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be…",
-      "published": "2026-12-23T06:00:25.000Z"
-    },
-    {
       "cat": "Curiosity",
       "hue": 280,
       "source": "Aeon",
@@ -297,6 +342,15 @@
       "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis…",
       "published": "2026-12-21T16:25:56.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "Google AI Blog",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "published": "2026-12-21T16:00:00.000Z"
     },
     {
       "cat": "History",
@@ -317,6 +371,15 @@
       "published": "2026-12-21T11:01:00.000Z"
     },
     {
+      "cat": "AI",
+      "hue": 265,
+      "source": "Google AI Blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "published": "2026-12-18T16:00:00.000Z"
+    },
+    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -324,15 +387,6 @@
       "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
       "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
       "published": "2026-12-18T14:37:27.000Z"
-    },
-    {
-      "cat": "History",
-      "hue": 30,
-      "source": "Smithsonian",
-      "title": "From a $190 Million Vincent van Gogh Painting to a 535-Pound Fish, These Objects Shattered Auction Records in 2026",
-      "link": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/",
-      "summary": "Iconic artworks, \"Star Wars\" props and more sold for eye-popping sums this year",
-      "published": "2026-12-17T12:45:00.000Z"
     },
     {
       "cat": "Science",
@@ -344,15 +398,6 @@
       "published": "2026-12-16T14:55:43.000Z"
     },
     {
-      "cat": "History",
-      "hue": 30,
-      "source": "Smithsonian",
-      "title": "During Prohibition, the U.S. Government Laced Industrial Alcohol With Toxic Chemicals. Around 10,000 Americans Died From Drinking the Poisoned Booze",
-      "link": "https://www.smithsonianmag.com/history/during-prohibition-the-us-government-laced-industrial-alcohol-with-toxic-chemicals-around-10000-americans-died-from-drinking-the-poisoned-booze-180989991/",
-      "summary": "The denaturing process was designed to discourage bootleggers from selling alcohol that wasn't meant for human consumption. But many illicit manufacturers simply passed the tainted liquid off as drinkable liquor",
-      "published": "2026-12-15T12:45:00.000Z"
-    },
-    {
       "cat": "Science",
       "hue": 160,
       "source": "Quanta Magazine",
@@ -362,5 +407,5 @@
       "published": "2026-12-14T14:50:19.000Z"
     }
   ],
-  "failed": 0
+  "failed": 1
 }

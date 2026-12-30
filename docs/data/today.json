@@ -1,32 +1,8 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "items": [
     {
-      "id": "live_0_qxsjye",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “New stool test detects 90% of colorectal cancer cases”",
-      "summary": "",
-      "aiSummary": false,
-      "source": {
-        "n": "Hacker News",
-        "u": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_1_1dk0ror",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read one feature on a current storyline in a sport you actually follow.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_2_sui7xb",
+      "id": "live_0_sui7xb",
       "cat": "Curiosity",
       "hue": 280,
       "text": "Read: “Gatorville”",
@@ -39,40 +15,64 @@
       "isLive": true
     },
     {
-      "id": "fb_3_1ny0hiq",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read one Ars Technica piece tagged AI.",
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/ai/"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_4_1gqswud",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?”",
-      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on…",
+      "id": "live_1_1515z9r",
+      "cat": "Business",
+      "hue": 80,
+      "text": "Read: “Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading”",
+      "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
       "aiSummary": false,
       "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+        "n": "NPR Business",
+        "u": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
       },
       "isLive": true
     },
     {
-      "id": "fb_5_4b6g1y",
-      "cat": "Movies",
-      "hue": 5,
-      "text": "Read one in-depth review of a classic film you haven't seen.",
+      "id": "fb_2_est6y2",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
       "source": {
-        "n": "RogerEbert.com",
-        "u": "https://www.rogerebert.com"
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_3_hd5tdc",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “Eggs survive 13-meter drop thanks to sponge soaked in hydrogel”",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "aiSummary": false,
+      "source": {
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_4_1aqqjjn",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read about one disease you know by name but not by mechanism.",
+      "source": {
+        "n": "Wikipedia",
+        "u": "https://en.wikipedia.org"
+      },
+      "isLive": false
+    },
+    {
+      "id": "fb_5_52cf02",
+      "cat": "Sports",
+      "hue": 220,
+      "text": "Read about a legendary rivalry or record in sports history.",
+      "source": {
+        "n": "ESPN",
+        "u": "https://www.espn.com"
       },
       "isLive": false
     }
   ],
-  "fetchedAt": "2026-12-28T00:29:03.547Z"
+  "fetchedAt": "2026-12-30T04:21:01.966Z"
 }
