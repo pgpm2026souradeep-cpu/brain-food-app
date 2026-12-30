@@ -28,7 +28,8 @@ const app = express();
 const PORT = process.env.PORT || 3077;
 const DATA_FILE = path.join(__dirname, "data", "state.json");
 const SUMMARY_CACHE_FILE = path.join(__dirname, "data", "summary-cache.json");
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
+const RAW_GEMINI_KEY = process.env.GEMINI_API_KEY || "";
+const GEMINI_API_KEY = RAW_GEMINI_KEY === "paste_your_key_here" ? "" : RAW_GEMINI_KEY;
 
 // ---- optional password gate (set APP_PASSWORD env var to require it) ----
 const APP_PASSWORD = process.env.APP_PASSWORD || "";
