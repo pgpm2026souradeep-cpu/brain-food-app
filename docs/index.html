@@ -22,6 +22,11 @@
   --border:#e9e4d8; --done:#1c1a16;
   --font-display:'Fraunces',Georgia,'Times New Roman',serif;
   --font-body:'Work Sans',system-ui,-apple-system,Segoe UI,sans-serif;
+  --bg-glow:
+    radial-gradient(ellipse 620px 520px at 4% 6%, rgba(79,70,229,.1), transparent 58%),
+    radial-gradient(ellipse 580px 660px at 98% 90%, rgba(236,72,153,.11), transparent 58%),
+    radial-gradient(ellipse 560px 560px at 98% 6%, rgba(16,185,129,.1), transparent 58%),
+    radial-gradient(ellipse 580px 500px at 2% 96%, rgba(245,158,11,.1), transparent 58%);
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark){
@@ -30,13 +35,21 @@
     --fg:#f3efe5; --fg-muted:#9d9586;
     --accent:#a5b4fc; --accent-ink:#c7d2fe; --warm:#a5b4fc;
     --border:#2d2a22; --done:#f3efe5;
+    --bg-glow:
+      radial-gradient(ellipse 620px 520px at 4% 6%, rgba(127,156,240,.16), transparent 58%),
+      radial-gradient(ellipse 580px 660px at 98% 90%, rgba(236,72,153,.14), transparent 58%),
+      radial-gradient(ellipse 560px 560px at 98% 6%, rgba(16,185,129,.13), transparent 58%),
+      radial-gradient(ellipse 580px 500px at 2% 96%, rgba(245,158,11,.13), transparent 58%);
     color-scheme: dark;
   }
 }
 *{box-sizing:border-box}
 html,body{margin:0}
 body{
-  background:var(--bg); color:var(--fg); font-family:var(--font-body);
+  background:var(--bg-glow), var(--bg);
+  background-attachment:fixed;
+  min-height:100vh;
+  color:var(--fg); font-family:var(--font-body);
   padding:env(safe-area-inset-top,0px) max(20px,env(safe-area-inset-right,0px)) 56px max(20px,env(safe-area-inset-left,0px));
   -webkit-font-smoothing:antialiased;
 }

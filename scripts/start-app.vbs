@@ -24,13 +24,13 @@ If Not IsServerUp() Then
   WScript.Sleep 4000
 End If
 
-chromePath = "C:\Program Files\Google\Chrome\Application\chrome.exe"
 edgePath   = "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+chromePath = "C:\Program Files\Google\Chrome\Application\chrome.exe"
 
-If objFSO.FileExists(chromePath) Then
-  objShell.Run Chr(34) & chromePath & Chr(34) & " --app=" & appUrl, 1, False
-ElseIf objFSO.FileExists(edgePath) Then
+If objFSO.FileExists(edgePath) Then
   objShell.Run Chr(34) & edgePath & Chr(34) & " --app=" & appUrl, 1, False
+ElseIf objFSO.FileExists(chromePath) Then
+  objShell.Run Chr(34) & chromePath & Chr(34) & " --app=" & appUrl, 1, False
 Else
   objShell.Run appUrl, 1, False
 End If
