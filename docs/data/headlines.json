@@ -1,41 +1,77 @@
 {
-  "fetchedAt": "2026-12-31T15:09:50.657Z",
+  "fetchedAt": "2026-12-31T21:28:18.414Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "published": "2026-12-31T21:09:02.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "summary": "",
+      "published": "2026-12-31T20:43:39.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "published": "2026-12-31T14:55:56.000Z"
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
+      "published": "2026-12-31T20:15:31.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
       "summary": "",
-      "published": "2026-12-31T14:48:13.000Z"
+      "published": "2026-12-31T20:11:10.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
       "summary": "",
-      "published": "2026-12-31T14:04:36.000Z"
+      "published": "2026-12-31T19:27:22.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "link": "https://ghuntley.com/quine/",
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
       "summary": "",
-      "published": "2026-12-31T13:55:13.000Z"
+      "published": "2026-12-31T19:26:24.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "link": "https://orlp.net/blog/anchorsort/",
+      "summary": "",
+      "published": "2026-12-31T19:20:25.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "AWS Machine Learning",
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "published": "2026-12-31T17:56:15.000Z"
     },
     {
       "cat": "World",
@@ -44,25 +80,16 @@
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "published": "2026-12-31T13:29:33.000Z"
+      "published": "2026-12-31T17:53:40.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Kimi 3.2 Flash (332B)",
-      "link": "https://twitter.com/casper_hansen_/status/2138353458055131327",
-      "summary": "",
-      "published": "2026-12-31T13:13:51.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Maybe We're All a Bit Liable?",
-      "link": "https://leejo.github.io/2026/12/31/liability/",
-      "summary": "",
-      "published": "2026-12-31T13:07:42.000Z"
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+      "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+      "published": "2026-12-31T17:31:03.000Z"
     },
     {
       "cat": "Tech",
@@ -90,15 +117,6 @@
       "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
       "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
       "published": "2026-12-31T12:00:03.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "published": "2026-12-31T08:35:33.000Z"
     },
     {
       "cat": "World",
@@ -211,15 +229,6 @@
     {
       "cat": "AI",
       "hue": 265,
-      "source": "AWS Machine Learning",
-      "title": "Reuse Layer: What compounds when AI engineers leave the room",
-      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-      "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
-      "published": "2026-12-29T16:52:04.000Z"
-    },
-    {
-      "cat": "AI",
-      "hue": 265,
       "source": "Google AI Blog",
       "title": "60 of our biggest announcements in 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -306,15 +315,6 @@
       "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
       "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on…",
       "published": "2026-12-27T16:48:23.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
-      "summary": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
-      "published": "2026-12-26T00:01:13.000Z"
     },
     {
       "cat": "Curiosity",
