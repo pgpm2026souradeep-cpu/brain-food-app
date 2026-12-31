@@ -1,69 +1,8 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
-      "id": "live_0_sui7xb",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Gatorville”",
-      "summary": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_1_1515z9r",
-      "cat": "Business",
-      "hue": 80,
-      "text": "Read: “Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading”",
-      "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
-      "aiSummary": false,
-      "source": {
-        "n": "NPR Business",
-        "u": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_2_est6y2",
-      "cat": "Geography",
-      "hue": 150,
-      "text": "Pick a country you know almost nothing about and read its Wikipedia overview.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_3_hd5tdc",
-      "cat": "Tech",
-      "hue": 205,
-      "text": "Read: “Eggs survive 13-meter drop thanks to sponge soaked in hydrogel”",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "aiSummary": false,
-      "source": {
-        "n": "Ars Technica",
-        "u": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "fb_4_1aqqjjn",
-      "cat": "Medical",
-      "hue": 345,
-      "text": "Read about one disease you know by name but not by mechanism.",
-      "source": {
-        "n": "Wikipedia",
-        "u": "https://en.wikipedia.org"
-      },
-      "isLive": false
-    },
-    {
-      "id": "fb_5_52cf02",
+      "id": "fb_0_52cf02",
       "cat": "Sports",
       "hue": 220,
       "text": "Read about a legendary rivalry or record in sports history.",
@@ -72,7 +11,70 @@
         "u": "https://www.espn.com"
       },
       "isLive": false
+    },
+    {
+      "id": "live_1_rqd004",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “Why Does Nature Rhyme?”",
+      "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_2_rh4h4f",
+      "cat": "Medical",
+      "hue": 345,
+      "text": "Read one current public-health brief.",
+      "source": {
+        "n": "NIH News",
+        "u": "https://www.nih.gov/news-events"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_3_1lvmhb5",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Read: “60 of our biggest announcements in 2026”",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "aiSummary": false,
+      "source": {
+        "n": "Google AI Blog",
+        "u": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_4_4codr0",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry”",
+      "summary": "In December 1876, a luxury train fell into Ohio's Ashtabula River after the bridge it was crossing collapsed. The accident killed around 90 people, including the president-elect's cousin and a popular hymn composer",
+      "aiSummary": false,
+      "source": {
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_5_1uxtwov",
+      "cat": "Curiosity",
+      "hue": 280,
+      "text": "Read: “Penny, here”",
+      "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
+      "aiSummary": false,
+      "source": {
+        "n": "Aeon",
+        "u": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
+      },
+      "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-30T04:21:01.966Z"
+  "fetchedAt": "2026-12-31T00:15:35.297Z"
 }

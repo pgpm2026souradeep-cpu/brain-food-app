@@ -1,68 +1,113 @@
 {
-  "fetchedAt": "2026-12-30T18:37:49.723Z",
+  "fetchedAt": "2026-12-31T00:15:35.297Z",
   "items": [
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "We studied the passwords everyone picks. Here's what we'd pick instead",
-      "link": "https://totemkeys.com/password-patterns/",
+      "title": "What Are Humans Worth in a Post-AI World?",
+      "link": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
       "summary": "",
-      "published": "2026-12-30T18:16:55.000Z"
+      "published": "2026-12-30T23:47:53.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "AWS Machine Learning",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+      "published": "2026-12-30T23:30:18.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "All Oru woodburning stove monitors recalled",
-      "link": "https://www.getoru.com/recall#refund",
+      "title": "The Most Important Question of the Post-AI Era",
+      "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
       "summary": "",
-      "published": "2026-12-30T18:06:46.000Z"
+      "published": "2026-12-30T23:16:43.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "title": "How to Install Anubis on SteamOS",
+      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
       "summary": "",
-      "published": "2026-12-30T17:52:33.000Z"
+      "published": "2026-12-30T23:00:52.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
-      "link": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+      "title": "A Forge for Fossil Repositories",
+      "link": "https://zeitforge.app/r/dmestas/quarry",
       "summary": "",
-      "published": "2026-12-30T17:47:11.000Z"
+      "published": "2026-12-30T22:50:20.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "",
+      "published": "2026-12-30T22:47:32.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "published": "2026-12-30T21:07:58.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "published": "2026-12-30T17:46:28.000Z"
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "published": "2026-12-30T21:03:27.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Ars Technica",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "published": "2026-12-30T20:12:33.000Z"
+    },
+    {
+      "cat": "AI",
+      "hue": 265,
+      "source": "AWS Machine Learning",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "published": "2026-12-30T19:26:23.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "published": "2026-12-30T17:35:51.000Z"
+      "published": "2026-12-30T18:49:24.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
-      "link": "https://www.gq.com/story/artificial-movie-the-social-network",
-      "summary": "",
-      "published": "2026-12-30T17:35:24.000Z"
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "published": "2026-12-30T18:02:06.000Z"
     },
     {
       "cat": "AI",
@@ -99,15 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
       "published": "2026-12-30T16:12:12.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "published": "2026-12-30T15:35:16.000Z"
     },
     {
       "cat": "Tech",
@@ -155,15 +191,6 @@
       "published": "2026-12-29T20:41:40.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "published": "2026-12-29T18:10:01.000Z"
-    },
-    {
       "cat": "AI",
       "hue": 265,
       "source": "AWS Machine Learning",
@@ -171,15 +198,6 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
       "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
       "published": "2026-12-29T16:52:04.000Z"
-    },
-    {
-      "cat": "AI",
-      "hue": 265,
-      "source": "AWS Machine Learning",
-      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
-      "published": "2026-12-29T16:50:05.000Z"
     },
     {
       "cat": "AI",
@@ -198,15 +216,6 @@
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "summary": "Here are Google’s latest AI updates from December 2026",
       "published": "2026-12-29T15:00:00.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Ars Technica",
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-      "published": "2026-12-29T13:00:18.000Z"
     },
     {
       "cat": "History",
@@ -234,15 +243,6 @@
       "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
       "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
       "published": "2026-12-29T10:00:00.000Z"
-    },
-    {
-      "cat": "AI",
-      "hue": 265,
-      "source": "AWS Machine Learning",
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
-      "published": "2026-12-28T18:05:17.000Z"
     },
     {
       "cat": "AI",
