@@ -1,14 +1,104 @@
 {
-  "fetchedAt": "2026-12-31T00:15:35.297Z",
+  "fetchedAt": "2026-12-31T06:59:25.533Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "New year ceasefire between Russia and Ukraine appears to hold",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "published": "2026-12-31T06:49:42.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "published": "2026-12-31T06:32:41.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes…",
+      "published": "2026-12-31T06:00:44.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "What Are Humans Worth in a Post-AI World?",
-      "link": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "link": "https://www.hallattorneys.com/dockets/anthropic",
       "summary": "",
-      "published": "2026-12-30T23:47:53.000Z"
+      "published": "2026-12-31T05:56:02.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "published": "2026-12-31T05:26:06.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "The Guardian",
+      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them were supporting armed groups operating in the Lake Chad…",
+      "published": "2026-12-31T05:00:42.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Request Your Claude Data",
+      "link": "https://declauding.org/",
+      "summary": "",
+      "published": "2026-12-31T04:22:03.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "We live in a poorly written sci-fi movie",
+      "link": "https://galshaya.com/sci-fi",
+      "summary": "",
+      "published": "2026-12-31T04:10:11.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "published": "2026-12-31T01:52:39.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Computer, Please",
+      "link": "https://computerplease.dev/",
+      "summary": "",
+      "published": "2026-12-31T01:19:32.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "summary": "",
+      "published": "2026-12-31T01:14:32.000Z"
     },
     {
       "cat": "AI",
@@ -22,56 +112,11 @@
     {
       "cat": "Tech",
       "hue": 205,
-      "source": "Hacker News",
-      "title": "The Most Important Question of the Post-AI Era",
-      "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "summary": "",
-      "published": "2026-12-30T23:16:43.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "How to Install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "summary": "",
-      "published": "2026-12-30T23:00:52.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "A Forge for Fossil Repositories",
-      "link": "https://zeitforge.app/r/dmestas/quarry",
-      "summary": "",
-      "published": "2026-12-30T22:50:20.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "summary": "",
-      "published": "2026-12-30T22:47:32.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
       "source": "Ars Technica",
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
       "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
       "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
       "published": "2026-12-30T21:07:58.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "published": "2026-12-30T21:03:27.000Z"
     },
     {
       "cat": "Tech",
@@ -101,15 +146,6 @@
       "published": "2026-12-30T18:49:24.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "published": "2026-12-30T18:02:06.000Z"
-    },
-    {
       "cat": "AI",
       "hue": 265,
       "source": "AWS Machine Learning",
@@ -126,24 +162,6 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
       "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
       "published": "2026-12-30T16:30:52.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "published": "2026-12-30T16:27:31.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "published": "2026-12-30T16:12:12.000Z"
     },
     {
       "cat": "Tech",
@@ -288,24 +306,6 @@
       "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
       "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on…",
       "published": "2026-12-27T16:48:23.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was…",
-      "published": "2026-12-27T11:27:19.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "The Guardian",
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and…",
-      "published": "2026-12-26T07:15:27.000Z"
     },
     {
       "cat": "Business",
