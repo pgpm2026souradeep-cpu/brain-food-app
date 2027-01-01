@@ -1,68 +1,77 @@
 {
-  "fetchedAt": "2027-01-01T01:59:44.082Z",
+  "fetchedAt": "2027-01-01T09:31:18.053Z",
   "items": [
     {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "How is AI adoption impacting jobs?",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs",
+      "summary": "Adoption of AI hasn't led to a lot of job losses yet, only a slowdown in hiring for younger workers. Still, uncertainty about the future is driving a lot of anxiety.",
+      "published": "2027-01-01T09:12:44.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "summary": "",
+      "published": "2027-01-01T08:13:18.000Z"
+    },
+    {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
       "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "published": "2027-01-01T01:43:18.000Z"
+      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "published": "2027-01-01T07:50:49.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Interesting Research from 1926",
-      "link": "https://bcmullins.github.io/research-from-1926/",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902",
       "summary": "",
-      "published": "2027-01-01T01:27:11.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-      "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-      "summary": "",
-      "published": "2027-01-01T01:24:45.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-      "link": "https://opengamemaster.com/",
-      "summary": "",
-      "published": "2027-01-01T01:22:38.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "AI isn't out of control. Its CEOs are",
-      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "summary": "",
-      "published": "2027-01-01T01:20:18.000Z"
+      "published": "2027-01-01T07:21:10.000Z"
     },
     {
       "cat": "World",
       "hue": 190,
       "source": "BBC World",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "published": "2027-01-01T01:08:55.000Z"
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "published": "2027-01-01T06:13:43.000Z"
     },
     {
       "cat": "Tech",
       "hue": 205,
       "source": "Hacker News",
-      "title": "Wriston, Havelock, and the Return of Orality",
-      "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "link": "https://henrygetz.github.io/PhotoBomb3D/",
       "summary": "",
-      "published": "2027-01-01T00:47:08.000Z"
+      "published": "2027-01-01T06:00:27.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "summary": "",
+      "published": "2027-01-01T05:54:22.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Gemini Neon Nerfed",
+      "link": "https://www.nerfcheck.com",
+      "summary": "",
+      "published": "2027-01-01T05:53:23.000Z"
     },
     {
       "cat": "World",
@@ -71,7 +80,16 @@
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "published": "2026-12-31T23:49:15.000Z"
+      "published": "2027-01-01T04:10:27.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "published": "2027-01-01T02:52:11.000Z"
     },
     {
       "cat": "Business",
@@ -81,15 +99,6 @@
       "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
       "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
       "published": "2026-12-31T22:50:49.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "published": "2026-12-31T21:46:27.000Z"
     },
     {
       "cat": "Business",
@@ -234,15 +243,6 @@
       "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
       "summary": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
       "published": "2026-12-30T10:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Why are there so many Yemeni coffeeshops popping up?",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
-      "summary": "Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
-      "published": "2026-12-29T21:44:59.000Z"
     },
     {
       "cat": "AI",
