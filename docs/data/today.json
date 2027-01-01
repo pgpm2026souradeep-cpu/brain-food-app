@@ -1,32 +1,71 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-1-1",
   "items": [
     {
-      "id": "fb_0_52cf02",
-      "cat": "Sports",
-      "hue": 220,
-      "text": "Read about a legendary rivalry or record in sports history.",
-      "source": {
-        "n": "ESPN",
-        "u": "https://www.espn.com"
-      },
-      "isLive": false
-    },
-    {
-      "id": "live_1_rqd004",
-      "cat": "Science",
-      "hue": 160,
-      "text": "Read: “Why Does Nature Rhyme?”",
-      "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
+      "id": "live_0_1w6gbdq",
+      "cat": "Tech",
+      "hue": 205,
+      "text": "Read: “The best cars Ars Technica drove in 2026”",
+      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
       "aiSummary": false,
       "source": {
-        "n": "Quanta Magazine",
-        "u": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
+        "n": "Ars Technica",
+        "u": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
       },
       "isLive": true
     },
     {
-      "id": "fb_2_rh4h4f",
+      "id": "fb_1_1pesh10",
+      "cat": "Geography",
+      "hue": 150,
+      "text": "Read one National Geographic feature on a place or natural phenomenon.",
+      "source": {
+        "n": "Nat Geo",
+        "u": "https://www.nationalgeographic.com"
+      },
+      "isLive": false
+    },
+    {
+      "id": "live_2_1epg1i2",
+      "cat": "AI",
+      "hue": 265,
+      "text": "Read: “Dropbox transforms product launch process with AWS Quick”",
+      "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "aiSummary": false,
+      "source": {
+        "n": "AWS Machine Learning",
+        "u": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_3_1boejcg",
+      "cat": "History",
+      "hue": 30,
+      "text": "Read: “What Happened After George Washington Led His Men Across the Delaware River on Christmas Night in 1776?”",
+      "summary": "Emanuel Leutze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
+      "aiSummary": false,
+      "source": {
+        "n": "Smithsonian",
+        "u": "https://www.smithsonianmag.com/history/what-happened-after-george-washington-led-his-men-across-the-delaware-river-on-christmas-night-in-1776-180989974/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "live_4_5faqc3",
+      "cat": "Science",
+      "hue": 160,
+      "text": "Read: “The Year Mathematics Changed Forever”",
+      "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+      "aiSummary": false,
+      "source": {
+        "n": "Quanta Magazine",
+        "u": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
+      },
+      "isLive": true
+    },
+    {
+      "id": "fb_5_rh4h4f",
       "cat": "Medical",
       "hue": 345,
       "text": "Read one current public-health brief.",
@@ -35,46 +74,7 @@
         "u": "https://www.nih.gov/news-events"
       },
       "isLive": false
-    },
-    {
-      "id": "live_3_1lvmhb5",
-      "cat": "AI",
-      "hue": 265,
-      "text": "Read: “60 of our biggest announcements in 2026”",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "aiSummary": false,
-      "source": {
-        "n": "Google AI Blog",
-        "u": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_4_4codr0",
-      "cat": "History",
-      "hue": 30,
-      "text": "Read: “How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry”",
-      "summary": "In December 1876, a luxury train fell into Ohio's Ashtabula River after the bridge it was crossing collapsed. The accident killed around 90 people, including the president-elect's cousin and a popular hymn composer",
-      "aiSummary": false,
-      "source": {
-        "n": "Smithsonian",
-        "u": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/"
-      },
-      "isLive": true
-    },
-    {
-      "id": "live_5_1uxtwov",
-      "cat": "Curiosity",
-      "hue": 280,
-      "text": "Read: “Penny, here”",
-      "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
-      "aiSummary": false,
-      "source": {
-        "n": "Aeon",
-        "u": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
-      },
-      "isLive": true
     }
   ],
-  "fetchedAt": "2026-12-31T00:15:35.297Z"
+  "fetchedAt": "2027-01-01T01:59:44.082Z"
 }

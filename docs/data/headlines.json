@@ -1,6 +1,105 @@
 {
-  "fetchedAt": "2026-12-31T21:28:18.414Z",
+  "fetchedAt": "2027-01-01T01:59:44.082Z",
   "items": [
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "published": "2027-01-01T01:43:18.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Interesting Research from 1926",
+      "link": "https://bcmullins.github.io/research-from-1926/",
+      "summary": "",
+      "published": "2027-01-01T01:27:11.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "summary": "",
+      "published": "2027-01-01T01:24:45.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "link": "https://opengamemaster.com/",
+      "summary": "",
+      "published": "2027-01-01T01:22:38.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "AI isn't out of control. Its CEOs are",
+      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "summary": "",
+      "published": "2027-01-01T01:20:18.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "published": "2027-01-01T01:08:55.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Wriston, Havelock, and the Return of Orality",
+      "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+      "summary": "",
+      "published": "2027-01-01T00:47:08.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "published": "2026-12-31T23:49:15.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "published": "2026-12-31T22:50:49.000Z"
+    },
+    {
+      "cat": "World",
+      "hue": 190,
+      "source": "BBC World",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "published": "2026-12-31T21:46:27.000Z"
+    },
+    {
+      "cat": "Business",
+      "hue": 80,
+      "source": "NPR Business",
+      "title": "A Pennsylvania butcher shop gets creative to deal with high costs",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6092694/a-pennsylvania-butcher-shop-gets-creative-to-deal-with-high-costs",
+      "summary": "NPR makes a visit to Urbaniak Brothers Meats in Erie, Penn., to talk about the costs of feeding a family in 2026.",
+      "published": "2026-12-31T21:22:56.000Z"
+    },
     {
       "cat": "World",
       "hue": 190,
@@ -11,60 +110,6 @@
       "published": "2026-12-31T21:09:02.000Z"
     },
     {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5",
-      "summary": "",
-      "published": "2026-12-31T20:43:39.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
-      "published": "2026-12-31T20:15:31.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "summary": "",
-      "published": "2026-12-31T20:11:10.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "summary": "",
-      "published": "2026-12-31T19:27:22.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "summary": "",
-      "published": "2026-12-31T19:26:24.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "link": "https://orlp.net/blog/anchorsort/",
-      "summary": "",
-      "published": "2026-12-31T19:20:25.000Z"
-    },
-    {
       "cat": "AI",
       "hue": 265,
       "source": "AWS Machine Learning",
@@ -72,15 +117,6 @@
       "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
       "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
       "published": "2026-12-31T17:56:15.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "published": "2026-12-31T17:53:40.000Z"
     },
     {
       "cat": "Business",
@@ -101,15 +137,6 @@
       "published": "2026-12-31T13:00:55.000Z"
     },
     {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "published": "2026-12-31T12:33:17.000Z"
-    },
-    {
       "cat": "Tech",
       "hue": 205,
       "source": "Ars Technica",
@@ -117,15 +144,6 @@
       "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
       "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
       "published": "2026-12-31T12:00:03.000Z"
-    },
-    {
-      "cat": "World",
-      "hue": 190,
-      "source": "BBC World",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "published": "2026-12-31T07:20:23.000Z"
     },
     {
       "cat": "World",
@@ -252,24 +270,6 @@
       "link": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/",
       "summary": "In December 1876, a luxury train fell into Ohio's Ashtabula River after the bridge it was crossing collapsed. The accident killed around 90 people, including the president-elect's cousin and a popular hymn composer",
       "published": "2026-12-29T12:45:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-      "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-      "published": "2026-12-29T10:00:00.000Z"
-    },
-    {
-      "cat": "Business",
-      "hue": 80,
-      "source": "NPR Business",
-      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-      "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
-      "published": "2026-12-29T10:00:00.000Z"
     },
     {
       "cat": "AI",
