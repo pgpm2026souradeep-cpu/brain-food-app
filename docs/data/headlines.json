@@ -1,6 +1,43 @@
 {
-  "fetchedAt": "2027-01-01T23:07:15.484Z",
+  "fetchedAt": "2027-01-02T03:35:34.996Z",
   "items": [
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "summary": "Hours before US and Israeli forces launched joint airstrikes on Tehran at",
+      "published": "2027-01-02T01:59:26.000Z",
+      "aiSummary": true
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "",
+      "published": "2027-01-02T01:14:47.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
+      "summary": "",
+      "published": "2027-01-02T00:52:42.000Z"
+    },
+    {
+      "cat": "Tech",
+      "hue": 205,
+      "source": "Hacker News",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "summary": "",
+      "published": "2027-01-01T23:40:58.000Z"
+    },
     {
       "cat": "Tech",
       "hue": 205,
@@ -18,44 +55,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "published": "2027-01-01T22:20:53.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Weirdstuff Warehouse Reopens",
-      "link": "https://weirdstuff.com/",
-      "summary": "*in the source text*.\"",
-      "published": "2027-01-01T22:17:40.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-      "link": "https://www.heliosinc.ai/engineer",
-      "summary": "Boston-based health startup Helios, founded by",
-      "published": "2027-01-01T21:00:50.000Z",
-      "aiSummary": true
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "link": "https://arxiv.org/abs/2612.49265",
-      "summary": "",
-      "published": "2027-01-01T20:54:03.000Z"
-    },
-    {
-      "cat": "Tech",
-      "hue": 205,
-      "source": "Hacker News",
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "summary": "",
-      "published": "2027-01-01T20:14:16.000Z"
     },
     {
       "cat": "Tech",
